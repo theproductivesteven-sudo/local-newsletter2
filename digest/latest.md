@@ -1,687 +1,651 @@
-# Carpool Line news digest — Saturday, November 28, 2026
-Collected 11:41 AM CT · 108 news stories from the last 28 hours, plus 3 upcoming events and agenda items
+# Carpool Line news digest — Sunday, November 29, 2026
+Collected 12:01 PM CT · 102 news stories from the last 28 hours, plus 3 upcoming events and agenda items
 
 ## Tier 1 — Hyperlocal
 
-### S1. Chelsea celebrates four baseball signees
-- Outlet: Shelby County Reporter (via Shelby County Reporter)
-- Published: Fri Nov 27, 11:07 PM
-- Link: https://www.shelbycountyreporter.com/sports/chelsea-celebrates-four-baseball-signees-5af30dc6
-- Summary: Chelsea honored four baseball signees in Jordan Garcia to Oklahoma, Avery Floyd to Southern Union, Brandon Bousman to Coastal South and Cooper Morgan to Shelton State.
+### S1. Prince of Peace named one of 23 inaugural NCEA Catholic Schools of Distinction
+- Outlet: Hoover Sun (via Hoover Sun)
+- Published: Sat Nov 28, 5:00 PM
+- Link: https://hooversun.com/news/prince-of-peace-named-one-of-23-inaugural-ncea-catholic-scho/
+- Summary: Prince of Peace Catholic School in Hoover has been named one of 23 inaugural NCEA Catholic Schools of Distinction nationwide, recognizing excellence in academics, faith, leadership and operations.
 
-### S2. On cloud nine: Thompson marches past Central-Phenix City, punches ticket to ninth-straight state title game
-- Outlet: Shelby County Reporter (via Shelby County Reporter)
-- Published: Fri Nov 27, 11:03 PM
-- Link: https://www.shelbycountyreporter.com/sports/on-cloud-nine-thompson-marches-past-central-phenix-city-punches-ticket-to-ninth-straight-state-title-game-31c33a5e
-- Summary: The Thompson Warriors are heading to their ninth-straight state championship game after battling through illness to dominate Central-Phenix City in the semifinals.
+### S2. Barking Bubbles opens family-owned dog grooming business in Hoover
+- Outlet: Hoover Sun (via Hoover Sun)
+- Published: Sat Nov 28, 3:04 PM
+- Link: https://hooversun.com/businesses/barking-bubbles-opens-family-owned-dog-grooming-business-in-/
+- Summary: Barking Bubbles has opened on Lorna Road in Hoover, offering one-on-one dog grooming services from a groomer with more than 20 years of professional experience.
 
-### S3. Thompson-Central Prediction: Warriors look to continue win streak in Phenix City
+### S3. Ho Ho Hoover Weekend to benefit local students and families Dec. 5-6
+- Outlet: Hoover Sun (via Hoover Sun)
+- Published: Sat Nov 28, 2:55 PM
+- Link: https://hooversun.com/news/ho-ho-hoover-weekend-to-benefit-local-students-and-families-/
+- Summary: Hoover Helps will host its annual Ho Ho Hoover Weekend at the historic Hoover Randle Home &amp; Gardens, featuring a VIP cocktail party and family-friendly open house to support students and families in need.
+
+### S4. Recently sold homes along the 280 corridor: November 2026
+- Outlet: 280 Living (via 280 Living)
+- Published: Sat Nov 28, 2:47 PM
+- Link: https://280living.com/businesses/recently-sold-homes-along-the-280-corridor-november-2026/
+- Summary: See some recent real estate sales along the 280 corridor.
+
+### S5. Oak Mountain to host nature-inspired embroidery workshop Dec. 5
+- Outlet: 280 Living (via 280 Living)
+- Published: Sat Nov 28, 2:06 PM
+- Link: https://280living.com/news/oak-mountain-to-host-nature-inspired-embroidery-workshop-dec/
+- Summary: Oak Mountain State Park will offer a beginner-friendly embroidery workshop teaching participants basic stitching techniques through designs inspired by the natural world.
+
+### S6. Copper Star Coffee Co. aims to bring a little European café culture to Hoover
 - Outlet: Shelby County Reporter (via Shelby County Reporter)
-- Published: Fri Nov 27, 3:27 PM
-- Link: https://www.shelbycountyreporter.com/sports/thompson-central-prediction-warriors-look-to-continue-win-streak-in-phenix-city-f77570c0
-- Summary: Thompson gears up for a semifinal showdown with Central-Phenix City, one where the Warriors will look to extend their three-game win streak over one of their biggest rivals with a chance to win three in a row on the road.
+- Published: Sat Nov 28, 7:37 PM
+- Link: https://www.shelbycountyreporter.com/news/copper-star-coffee-co-aims-to-bring-a-little-european-caf-culture-to-hoover-97de9263
+- Summary: Copper Star Coffee Co. is now open in Hoover, aiming to bring European café culture to the Birmingham suburb.
+
+### S7. Shelby County Toy Drive seeks gifts for more than 220 children this Christmas
+- Outlet: Shelby County Reporter (via Shelby County Reporter)
+- Published: Sat Nov 28, 7:02 PM
+- Link: https://www.shelbycountyreporter.com/news/shelby-county-toy-drive-seeks-gifts-for-more-than-220-children-this-christmas-8e292ed0
+- Summary: With more than 220 children already identified as needing Christmas assistance this year, organizers of the Shelby County Toy Drive are counting on the generosity of residents, businesses and organizations throughout the county to help make the holiday season a little brighter.
+
+### S8. Hotel Wildemont cooking class pairs holiday cookies with seasonal cocktails
+- Outlet: Village Living (via Village Living)
+- Published: Sat Nov 28, 2:02 PM
+- Link: https://www.villagelivingonline.com/news/hotel-wildemont-cooking-class-pairs-holiday-cookies-with-sea/
+- Summary: Hotel Wildemont’s Habitat Feed &amp; Social Cooking School will host a hands-on holiday cookie and cocktail class featuring instruction from chef Joshua Towey and recipes incorporating Maker’s Mark.
+
+### S9. Graze Craze opens charcuterie shop in Mountain Brook Plaza
+- Outlet: Village Living (via Village Living)
+- Published: Sat Nov 28, 9:26 AM
+- Link: https://www.villagelivingonline.com/business/restaurants/graze-craze-opens-112026/
+- Summary: Graze Craze, a charcuterie and grazing board franchise, has opened in Mountain Brook Plaza under owner Oliver Walton, a 2018 Mountain Brook High School graduate.
+
+### S10. AmFirst receives national financial education grant, names new construction executive
+- Outlet: Vestavia Voice (via Vestavia Voice)
+- Published: Sat Nov 28, 1:09 PM
+- Link: https://vestaviavoice.com/businesses/amfirst-receives-national-financial-education-grant-names-ne/
+- Summary: AmFirst has received a national grant to expand financial education programming for at-risk youth and named Alan Walker to lead construction and facilities management.
+
+### S11. Mountaintop Church to host annual Jingle Jam celebration Dec. 4
+- Outlet: Vestavia Voice (via Vestavia Voice)
+- Published: Sat Nov 28, 12:56 PM
+- Link: https://vestaviavoice.com/news/mountaintop-church-to-host-annual-jingle-jam-celebration-dec/
+- Summary: Mountaintop Church will kick off the Christmas season with its annual Jingle Jam, featuring a family entertainment program followed by a holiday party with cookies, hot chocolate and karaoke.
+
+### S12. Homewood school board approves 2027-28 calendar, hears record report card grades
+- Outlet: The Homewood Star (via The Homewood Star)
+- Published: Sat Nov 28, 3:59 PM
+- Link: https://thehomewoodstar.com/schools/homewood-approves-2027-28-calendar-112326/
+- Summary: The Homewood Board of Education approved a 2027-28 calendar that starts classes Aug. 12 and moves spring break to the last week of March.
+
+### S13. Homewood Christmas Parade to feature Lighting of the Star and downtown pre-party
+- Outlet: The Homewood Star (via The Homewood Star)
+- Published: Sat Nov 28, 12:35 PM
+- Link: https://thehomewoodstar.com/news/homewood-christmas-parade-to-feature-lighting-of-the-star-an/
+- Summary: Homewood will celebrate the holiday season Dec. 3 with its annual Christmas Parade, the lighting of its historic Christmas star and Christmas tree and a pre-parade gathering at Tina’s Market.
 
 ## Tier 2 — Local search (Google News)
 
-### S4. Fire crews respond to blaze at Central Alabama apartment complex
-- Outlet: wvtm (via Google News: Hoover)
-- Published: Fri Nov 27, 1:39 PM
-- Link: https://news.google.com/rss/articles/CBMijAFBVV95cUxNRWwxRzN2TG93U1lqTFQ1UnJvejVaV2JRX2xWM1IwUTZfVGdHaWc3R0VjWmY3eVRUWGd3X2cyZ2ZjeWwxWVU2QXF4U011bDhGVEhUdnJjRkFIbm0zdnVpakJrMjlPbmZ4MUVlSEZSUGhYbHIzRF9CRVpCQ0M4U281eGhIMUI0WXpFWXhsVw?oc=5
-- Summary: Fire crews respond to blaze at Central Alabama apartment complex &nbsp;&nbsp; wvtm
-
-### S5. 2027 college football recruiting rankings: Breaking down Nos. 6-15
-- Outlet: USA Today (via Google News: Hoover)
-- Published: Sat Nov 28, 11:30 AM
-- Link: https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc3d6dEFuWkh1bXJHQ0VEYjVZYlZJNzh3V3Z4OVJpNHVCSTF5RXpwYTh4NEtMRVdpRUVzbUpmSmFUNGhCaWRzYXBsVG1kdVI4UTFrM2RLLUxKc0xrN25mNXVNSkpLSmp4Y3BZREtaLWtkZklsS3I0Vk55Sk5ISkRVVnkxVDl2YjJ6QnBDdlVOZGdKeHFnZEhHWm1JSjdrZnNWNk9ONUU1Tm5TVWVaWk1mZzBaRi11SjFxMGdfbFRHVkNxZ21XbVJwNFI2UGNURGtPRUJrVGx4bUdibnJY?oc=5
-- Summary: 2027 college football recruiting rankings: Breaking down Nos. 6-15 &nbsp;&nbsp; USA Today
-
-### S6. Harold Wayne Brown Obituary (2026) - New Castle, IN - Hinsey-Brown Funeral Service - New Castle
-- Outlet: Legacy obituary (via Google News: Hoover)
-- Published: Sat Nov 28, 7:34 AM
-- Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxQRWhqRVpKeGVrWUxmdnNxeDlacEhwMEpsMHBjNXE4VEdwRFNqVWEycFNraDdPQUt5al90blc2b2gta05SdjAzSm4welRROEJZbjlKLU9LUFFucEF5U2tSTV9BcGRWd2o4UU1tLVBLbzk0NGRmdGVrV3FCMTJZTHdGSw?oc=5
-- Summary: Harold Wayne Brown Obituary (2026) - New Castle, IN - Hinsey-Brown Funeral Service - New Castle &nbsp;&nbsp; Legacy obituary
-
-### S7. Shoppers fill Hoover’s Riverchase Galleria on Black Friday looking for deals, gifts
-- Outlet: WBRC 6 News (via Google News: Hoover)
-- Published: Fri Nov 27, 3:36 PM
-- Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxNQnVRY3FaVjVEOEVIVUpIWEVlWkJOa1BXcnEwc1dvaVc4Q0NnaDNQNmFHVERidnpXTDcwVmVSbGZMcG82S1JlSGx3NjJucVh3V1ZleWNoU0ZKTGowaFhkTWNwSkx1U0hZbDZWbFFBcWhxcW5yNkdIcUxzbG9rQy1nOWZwcXF1eWxKUmlVYlNxaUhwaDZ2cElIOURTRXZmTGZzTDhCMVYxRWduX2fSAb8BQVVfeXFMTmFTRDRBTkNLZEZnVkh0VG0xNFd4czc5UGRxZk8xSFFadG9kdXZOTEl1LWZoNlFmV2ZDZzV6Yi0yRnA0Rzc5a0s3MDYzTm1OeXVtZGdhaldiMXJlWVkwMG85UEl2N2VBbW9BcnNTbUpobW9zNTAyT19hdTR2M3BUV0YzRnVFVkFtUzdtMEx4ekEwdXpNRDdRMGd6dUVobXI5S3o5Y3ROaEh3WGt3RkRQRmhMb1dlNGFPWUc1ay1oRFU?oc=5
-- Summary: Shoppers fill Hoover’s Riverchase Galleria on Black Friday looking for deals, gifts &nbsp;&nbsp; WBRC 6 News
-
-### S8. Northport Man Killed In Thanksgiving Day Crash In Hale County
-- Outlet: Patch (via Google News: Hoover)
-- Published: Fri Nov 27, 8:59 PM
-- Link: https://news.google.com/rss/articles/CBMilwFBVV95cUxOSDdmV0FQcExUd0VhUnZwRkM3U3kxNWlKcUwxUzhPSF9QaFYxQjE0YUJDWnRyT0V6bWNnOVQ1YVc3d0ZadzVPbWhsUzNVVndzaTlWMDZTZXhWMXF3MVlGdUxqVHA5ZUE0MkVZeEF4OW9zZDlRLTVWRGdoVHU3M3NOa0JVM25FbmZfTXBnbU5GNEprZmVBeDFV0gGwAUFVX3lxTE9remx4NjJ0OG5oUjUxLW0zZ0FPZ2RCeVQwVW8zZC0xd1NHSS1QVXNOQmVxcUVvMmJzekFRZGRSaEhFVENiNjdVOWlwQlgweTBnVHhwYW1HUDBnbmpFd25fcmZ2Ty1CSnBtUE5KbzNxZG0yQ0ZzbW1lb1pPR19ybklCMFZaX2JiZDNTd2FBYkN6X3lMTUdfazhTbnhLNFNlT2dEUlZLZjVLTEJFYjdBZ0JX?oc=5
-- Summary: Northport Man Killed In Thanksgiving Day Crash In Hale County &nbsp;&nbsp; Patch
-
-### S9. Report: Indiana expected to start Josh Hoover at QB vs. Purdue
-- Outlet: On3 (via Google News: Hoover)
-- Published: Fri Nov 27, 4:55 PM
-- Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE1FcDdsM0o1UVotZjF1UnpGMGFjY0hLSVNIQWZkSFk5WWE5UllHNFNlWmpsQlZJRWlxWFZFal9XNDd2aEdxc0NtOUJiczdBcWFDZ1hTVElISGNHUUJQTkxfdzgwZHdiNXk0M1lrbDRMVHBlZGlJeV83SzNYekQ?oc=5
-- Summary: Report: Indiana expected to start Josh Hoover at QB vs. Purdue &nbsp;&nbsp; On3
-
-### S10. How to Watch No. 15 Alabama Basketball at 2026 Players Era
-- Outlet: Yahoo Sports (via Google News: Hoover)
-- Published: Fri Nov 27, 12:16 PM
-- Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxOd2dZN3p6eDZSeFI4MjA3Y3RqWmxYaDZWWFRHa01FSzNzQnJLb3YxeDAzMS1WNEkweloxdWhUc05Gc19wbzZXblZLZEZxV3hXa01Qb0tpUDNnZTZSZzhrUmY2M2E1ODkyVGRoWUhJUVZ6NC1aSnh4Rks1TkY5LW81UHU0R1Njdw?oc=5
-- Summary: How to Watch No. 15 Alabama Basketball at 2026 Players Era &nbsp;&nbsp; Yahoo Sports
-
-### S11. Hoover Girls Varsity Basketball @ Albertville
-- Outlet: MaxPreps (via Google News: Hoover)
-- Published: Fri Nov 27, 3:19 PM
-- Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxOZWUxemhEdzBEdGVxbElxVVMtNTFuOWJlcWY4WWVpMFdjcFpKVVJkSmw4R182YTZ6SWdqYVV5WTY1QVRsbDFBRDIwM0FWelViWWlxNmtkeHBXMHc3djNTQzcwYmZFMFRKQXhRLU50X3dqVWZUTmlUaEtRYjg3dkZlblNuSTF4Q1VvWnd2NTNpa284Wm1sQ1U1VlBwME5wazZWNWZENm5oZkl1dzNLS2NUemZUa3dVUzZaQjAtOFVyMA?oc=5
-- Summary: Hoover Girls Varsity Basketball @ Albertville &nbsp;&nbsp; MaxPreps
-
-### S12. ‘Either jump or succumb to the fire’: Woman, niece escape Shelby County Thanksgiving apartment fire
+### S14. ‘Either jump or succumb to the fire’: Woman, niece escape Shelby County Thanksgiving apartment fire
 - Outlet: wvtm (via Google News: Shelby County)
-- Published: Fri Nov 27, 10:46 PM
+- Published: Sat Nov 28, 1:07 PM
 - Link: https://news.google.com/rss/articles/CBMingFBVV95cUxQZVVwMEtEQ1cwRTlYMzVxZlZsTnZUQVhrbVFNQjU4ejhwYjliOHk4QjFXTDl5c0R2cThnT1k4YWhLT0dwa3BxZl9OTDVvRk5FSmFscmRxQjl1SkowSkJRby04cFVWUGpHSThHeWdMazN3VGl1ZnRfZ2U0ZXo1bU43d2NoRmlncVMzbUhkcC1NZXNXNkdWVFh5LU5CQ3FZdw?oc=5
 - Summary: ‘Either jump or succumb to the fire’: Woman, niece escape Shelby County Thanksgiving apartment fire &nbsp;&nbsp; wvtm
 
-### S13. Steve Flowers: National Democratic tidal wave dramatically changes Washington and Alabama politics
-- Outlet: Yellowhammer News (via Google News: Shelby County)
-- Published: Sat Nov 28, 6:00 AM
-- Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxPU1Ytam10WUhNem5pODdsVm5Dbi0xZjByeG1YQmRnUWlGUmQydGlHVWRDLVNxNmI5M3Ffa3FKMnBESElWb0FTMGlqNld2bHVoZ0RJclk4WmhmVDFLZkxHVlpMd3BvcDBPaXVKWk9lRHVMS2FJeEFrZ1ZaUjFleW1vaEFrTEo3T0RPMlV1c2lPdFZ4X2t5OFR2Wk5kZHVZaUNPeThqbmlhd1F2RnJoY3ZKTmRyYlc3Sm9KQTdtQ3QxZlFtYm1odlE?oc=5
-- Summary: Steve Flowers: National Democratic tidal wave dramatically changes Washington and Alabama politics &nbsp;&nbsp; Yellowhammer News
+### S15. Michael J. Brooks: More than the final score
+- Outlet: Yellowhammer News (via Google News: Pelham/Alabaster/Helena)
+- Published: Sun Nov 29, 6:00 AM
+- Link: https://news.google.com/rss/articles/CBMifEFVX3lxTE5nMDFkVTZhNkhGaFNTcDJfZXJNMzd3cTJCMGticzB6aTBHbUJTWC0tNXR5MDdTeFVuNWszZEt2LWRqaVFxNjh4V2NfWnNsU29oV0d5VmpacjZiSkthNXhMMEhnMmc5VHc1dGN3amhwNmtpblIwMUltMS1hNjc?oc=5
+- Summary: Michael J. Brooks: More than the final score &nbsp;&nbsp; Yellowhammer News
 
-### S14. He fought for voting rights for 40 years. Then his party stopped listening.
-- Outlet: The Washington Post (via Google News: Shelby County)
-- Published: Sat Nov 28, 11:32 AM
-- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUktpY2twUng1MEhObXBJd29FUy1tb01WR3VPM0RRNHBxYzJyd2RSVzd5bGZOR2dDeWlzdGRCOUEydnlvcDF4NTlCZnpBWmVZdFFSOG0yS2xoWGJyWXFWeEJZem9fOFZwMmFzdUZxcnZpT1B4Q2V0NG1hYW02akU0YlVqWFNhY0ZQR2dnYmJvUFhvVVhsZ1JrYTRUVEhqc2tvNEhZUWhncnhubnlEQWI5eW1PdWV2T3E1M0tDZVI1WVJpYzg?oc=5
-- Summary: He fought for voting rights for 40 years. Then his party stopped listening. &nbsp;&nbsp; The Washington Post
-
-### S15. QB Brock Purdy to miss the 49ers’ game vs. the Seahawks. Mac Jones will start in his place
-- Outlet: Alabama's 42 (via Google News: Shelby County)
-- Published: Fri Nov 27, 5:38 PM
-- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxOWldKV1gwZXQ5TXZ4ZVRqWFZYYlZVSWFEZEIxWTAtQ1dwLWlaNEpnekFOa05iYnZWaFJ6TkMtdmxlOFNiV2NCT3hiR0U1cUhUd1JWenZSYzc5aThkdzUxZlE1Uy1YRm5oS2dFSXZlWHRkYTdpMG9GUV9GN190V0VXS0dLSURJdjIzTDNlemNQNGNHRFpwQnZxOVhCWHVfYnVJX0ZpTDhUZ0V0ZVpMV3p0UllJMXhVWThLOFRXbmg1OEhFUEHSAcgBQVVfeXFMTW1XMElNVTRSa0dJaGdXN1Y2Q2Z3RkJGazBnM2JjcDZ3OE1URmRSZHZ0Y1FpUmxnQmhOeXlabFF0SVd0QUN0WUR1T2tMWExDM0o4T0x2UTR4Yi1EQjZBM0hUV21JWUV0cVFySlZUaWtab012MURmZ1FwTzRJSnBGRi1Ic3hhWjJsbzNCSFQxRnNuMDlTenh1aEx3QXV1NTFwZnpNZ3BwaFQ3aUlRYlEydjJ0YlpIOTFoRzNiZHBxTmRza1RScDNXNGY?oc=5
-- Summary: QB Brock Purdy to miss the 49ers’ game vs. the Seahawks. Mac Jones will start in his place &nbsp;&nbsp; Alabama's 42
-
-### S16. Following the future: Which Alabama commits face off in Week 14?
-- Outlet: 247Sports (via Google News: Pelham/Alabaster/Helena)
-- Published: Sat Nov 28, 8:55 AM
-- Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNYXRwT2ZPb0hSbFh4UGxIeTF1Q2FFUWg0Ulc4MWUtd0dCNk1iRnowNXNGdjZ1d1RId0tlYXB1ZVp2N1pNSDFaYnNoUUc0cGFOLWxfS0R0MEs2VXE4SGNJMHhZMGZzWnBOMlRvaGI3VUxVa0JNTU1YN1lwbU5uSEl0cVlLZUVsZHV5eUhsMUlabU9Wcl83V2hSMThjUWVZbUo2MllxWHVjOVNRNVVIS1FDOEszVGQzV3ptT1lWWktYNkpIZmJDVThZ?oc=5
-- Summary: Following the future: Which Alabama commits face off in Week 14? &nbsp;&nbsp; 247Sports
-
-### S17. Pell City Boys Varsity Basketball @ Helena
-- Outlet: MaxPreps (via Google News: Pelham/Alabaster/Helena)
-- Published: Sat Nov 28, 9:06 AM
-- Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxOYmRmSkNRbEhjQzNKNG90bWVVY05UM1I0aHZvLWdITy1VMmdPdXNpOHMxQ08xVk9oMHgwamhHYlhlRlBVQkpjYTdlRzhDc0tiSTBWclVVVG5pUjBlck1kWHNkbVFTTVZSaHNFZUJzdms3QnZQUm8xNUZWLXdhMFQyOF80TkVBSkE5bjk1b21qN19hUkw0Tk02ZWhDTS1rUThzSkdVRnU4WEFHRkZUMGpRMEFMNA?oc=5
-- Summary: Pell City Boys Varsity Basketball @ Helena &nbsp;&nbsp; MaxPreps
-
-### S18. Helena vs Oak Mountain Boys Soccer - Feb 17, 2027
-- Outlet: Sports Illustrated (via Google News: Pelham/Alabaster/Helena)
-- Published: Fri Nov 27, 4:58 PM
-- Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxOd3Z6ZVJDc2dwMzc2cUZ2UkNkUEVRUHVwbGJVZzE0LVlBRUw3SFFvMUhNN2lLeGEzXzNTUjVBSUY1S2Z5NU9UV3hocVFlQmlhc2dvRFVCWUZPV0dNQXJZeDVoUHMzWk9yUEhXaDVSLWZPRVV6UkNxRFZhTGVibFZnZ3pWR1A4N24wcVloMHhjWDlpQQ?oc=5
-- Summary: Helena vs Oak Mountain Boys Soccer - Feb 17, 2027 &nbsp;&nbsp; Sports Illustrated
-
-### S19. Ronnie I. Green Obituary (2026) - Calera, AL - Charter Funeral Home
-- Outlet: Legacy obituary (via Google News: Pelham/Alabaster/Helena)
-- Published: Fri Nov 27, 3:20 PM
-- Link: https://news.google.com/rss/articles/CBMigAFBVV95cUxPQ2FicnluaUJMWjRSVV9oY1o1eS03Z2gyaS1QcndnTEtXMjgxbFM5SEVSUGVaX0hHN1pEUjdkSFVKb1dxazNTRENoSl9EUm5HRUFnVHEySzRHWTV3ODhNc281S3AtN2RxQjVtNXdva1ppX1hoUzZyM3h4cVVDbWd3Yw?oc=5
-- Summary: Ronnie I. Green Obituary (2026) - Calera, AL - Charter Funeral Home &nbsp;&nbsp; Legacy obituary
-
-### S20. Fultondale Boys Varsity Soccer @ Pelham
-- Outlet: MaxPreps (via Google News: Pelham/Alabaster/Helena)
-- Published: Sat Nov 28, 8:39 AM
-- Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxQenIweExkNlltNlJpS0R3bTVBbGJRQnhTdkZmV29CaktFXzBKMjI1eTFsbGNYVXpJZk15S0ZpZjJOMWYtZi1Qb0Vxa0htWl9hcWlLV2I0T1dMbUE0MHFQWXhrNW4xajhLdm9FZFR3RmxCcXdXX2FnSS1oVzdEZGh3anBXVV9BXzM5UHJ6cF93UE4xSERHbE5DV0NsY0dsb2NFNG9uWEpfN2RhN3lmSXliOVBpRzg4WXFWQnVWVzFJUQ?oc=5
-- Summary: Fultondale Boys Varsity Soccer @ Pelham &nbsp;&nbsp; MaxPreps
-
-### S21. Alabama vs. Auburn guest list preview: 4 OVs, lots of Top247 prospects headline regular-season finale
-- Outlet: 247Sports (via Google News: Pelham/Alabaster/Helena)
-- Published: Fri Nov 27, 4:40 PM
-- Link: https://news.google.com/rss/articles/CBMihAJBVV95cUxNYjZWbXlLRFJKYlRuUzdlQm9oZElKR2lBb3JNb3E2VERiLWVheXVpQWZjZFRtaF9Ja0l6YVN5ZTZlR2IxV2tpT25OZ0c1TkVacUtrVXA5MEVOWE1MTXBfWUEtSkFSZFRSTGJiVmJ4MTNydF8zZTNmRHdha2xnWS14ZTJuQVE1bV85QzJJS0oxZVJrOHlNMVRpWExYZnhTb0tMdm95RktYLURxTXI4d2Q0c2xDMjZ3eEpSbjhNcDd2bG5lS1dndXNlX2c2VGJZSEQwenlabE5iVXdIT1RMcmdqZFN4c1Exbi1VaUFMTTlJTGE1UEpONXk5Rlp6MFk1aE5hN3h0dA?oc=5
-- Summary: Alabama vs. Auburn guest list preview: 4 OVs, lots of Top247 prospects headline regular-season finale &nbsp;&nbsp; 247Sports
-
-### S22. Bronx apartment fire injures 3, leaves 1 person critically hurt
-- Outlet: ABC7 New York (via Google News: Pelham/Alabaster/Helena)
-- Published: Sat Nov 28, 6:42 AM
-- Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGlfWnA3M2NtRTREazNlRXFLUkZMQjlpVzNjTHVqOVN0SkRCbmtGVXVZMUgyWkNzNHNhQnllWkVLbFVHWDROamZPQThUZk9GOGhlNE5zZ213aWlvbFRiYjA2OURqcHNkNHdaOEF0QlpYX0oxNF92UjhfQWx3cEFUN3JOdWVqLTNqM3FYaGNHbWNPTXVKaGNSNC11UjbSAaIBQVVfeXFMTlFMU29LSC1ZRHhVUTRvdWRURU12Z3ctOVBTS04wTjNjcVg0VzN3dVRFTUJoYmR2UFNVM09yQzBnTjZRc3VleFpENVZMdzVfZEZiajl5TTJFUDlKOVlJdTBuVFVsRnI4ZUE2bHdjcmFkclhhM1R3S0xUOV9XX2tXVU5TR004UUE3amNvSEJHV3B5Ti0zME0wMDNrb01HVnEtYnRB?oc=5
-- Summary: Bronx apartment fire injures 3, leaves 1 person critically hurt &nbsp;&nbsp; ABC7 New York
-
-### S23. First Warning Impact Day Sunday: Strong winds and heavy storms
+### S16. First Warning Impact Day Sunday: Strong winds and heavy storms
 - Outlet: wvtm (via Google News: Pelham/Alabaster/Helena)
-- Published: Sat Nov 28, 9:36 AM
+- Published: Sun Nov 29, 10:19 AM
 - Link: https://news.google.com/rss/articles/CBMiiwFBVV95cUxQV1VxS0FIcGlVSXdQN3BiSmI3LW8ydU9BbmRLYlo4M190Sm04VjNUaEVPNkNIY3AyaVppcGJ4MkgyeHd5MVRFZGdtUjNnTDQwM2tzeTJoQ0JNMDFacUxsMmN0b1VRZmhfdU5DUWw2RTNlY19wU3IzamhSQ1JLNmFwM3JobWNvWW1yQldR?oc=5
 - Summary: First Warning Impact Day Sunday: Strong winds and heavy storms &nbsp;&nbsp; wvtm
 
-### S24. Oak Mountain Boys JV Basketball @ Tuscaloosa County
+### S17. High school football scores: USA TODAY Sports Super 15 regional playoff results for Week 15
+- Outlet: Central Oregon Daily (via Google News: Pelham/Alabaster/Helena)
+- Published: Sat Nov 28, 10:18 PM
+- Link: https://news.google.com/rss/articles/CBMijwJBVV95cUxPazVFNk1yaWNzMWxxaHY3MHFJNk1BNEIwSVNmSXc5bFVBRExpTzBvYzVaOW43V3ZzQXlvVTdubnZoTHVsb3BXdmgzV0xRZ3YyaXc3MGFTTU9ldXZLUDhHektnUmVHLUVDSVNYMU5pWmdMc2tYTzdWU0RGVEs0T0dnSG4xc0VreE0xa2pjUmdNT2QxVzNDVVY5amwtT2llWXF3QkpRUV9BRDN5ejJlSVd3dk16T2pPbVpMVkRSOEY1T1FGVGJSTDNHV0pnSGQ1Vkc4d2ZxWkd4Y2N2ZFRpQ1lzSjdNMHBUcER1eXc3Tk56QlZXS3Y0Wl9UbEFfVWdzcTdiTEwwZWVEOXVjajRKOS04?oc=5
+- Summary: High school football scores: USA TODAY Sports Super 15 regional playoff results for Week 15 &nbsp;&nbsp; Central Oregon Daily
+
+### S18. Helena vs Pell City - Boys Junior Varsity Basketball 12/04/2026 | Watch Live & On Demand
+- Outlet: NFHS Network (via Google News: Pelham/Alabaster/Helena)
+- Published: Sat Nov 28, 1:21 PM
+- Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxQdlhXcnhWcnpEaVpyM1JPSEstVGRtQ0dMM3BXaDZqNHA5NmpWVVdHS3VjTkxsNzFvYXhTQVRpblNDdkotV2w1TV85U0dfOEVWRlNidlpMaHY1WThqSGUwSmFXaGJ0ODQ5UG9WbHM1OGtVZ21IVTBldHF3eXBsaVh4bDhXcw?oc=5
+- Summary: Helena vs Pell City - Boys Junior Varsity Basketball 12/04/2026 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
+
+### S19. WSAOM Girls Varsity Basketball @ Oakman
 - Outlet: MaxPreps (via Google News: Oak Mountain/280)
-- Published: Sat Nov 28, 3:27 AM
-- Link: https://news.google.com/rss/articles/CBMi5gFBVV95cUxQTHBva2ZTbkl3Mm5RWnBOdHVtWUtadTJ6TkJOSGxjNUZnczI2cFpjWFFULXBZck5pSWZFU0hCOUttRjFKUmJ3UTZ2cnlEU3ppT0Q1SGRweFZVMUt1LWxjNFJCT3RmLUIxSmVtaE9TeHNuUi1oNTFRY1VHMk4xN3B1SWcwalVsS2diVEVodmdiY0RoV0Z0a2l4THpxU2x0X2FaSGE3TkVQUnlaOHNJc3RtZ21ueHowM3hUeWlvVWxyams4YlNLSl9KMzlQVmRVOXozQWVGbERMQmZZVnowUzRaYmVQZjFuQQ?oc=5
-- Summary: Oak Mountain Boys JV Basketball @ Tuscaloosa County &nbsp;&nbsp; MaxPreps
+- Published: Sun Nov 29, 7:07 AM
+- Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxNVGh5T0lSSlRLQWhSajhXbzE3OHVYUHRBMWxHbFNRUlMxbkg5bk5FVldSN25YaEl3VDdJZXB1Q2FqWDFzV0l1V0x4UEZudGMzcnE2RmRnd205UjBDTFVuUzVvZHlzYlVGRkVEbUswVl8xVFZpbEk4bVpVdUdZSk4teWQxRlVLVDhIR2xTU25qWldMRGVIWDF3N0FMVFNBNUhLUFNYSGxWRDBxS3hLQ2FpanZ3ekZFMUU5MFdKMDNiSU9TSFJmY1ZfWTljNWtVaC1VSWVqLW96Q3V6N2VhNWoycTh0RjhPaGN4bmFz?oc=5
+- Summary: WSAOM Girls Varsity Basketball @ Oakman &nbsp;&nbsp; MaxPreps
 
-### S25. Westminster vs Thorsby - Girls Varsity Basketball 12/29/2026 | Watch Live & On Demand
-- Outlet: NFHS Network (via Google News: Oak Mountain/280)
-- Published: Fri Nov 27, 2:27 PM
-- Link: https://news.google.com/rss/articles/CBMingFBVV95cUxOOUhVNjItRUNsTnJkUXRBakVIU1ZHZG94V1c5WmYwTUxwUzFfZ25nc1JzMldLekhha0t2SFEyVUhydnZ3bDhSQ0ZuZ3RTTmRIa04yaXRBWTg5dnNLYlY4RTBzYmpGTFNlWmFqVUNDMlNCWFFPQ3lJNDZVeDZMQ3JvNXlzczBZTURpRktnQW1oY0pTVWc2SUhnMzJMOTBJUQ?oc=5
-- Summary: Westminster vs Thorsby - Girls Varsity Basketball 12/29/2026 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
-
-### S26. Death investigation underway in Vestavia Hills
-- Outlet: WBRC 6 News (via Google News: Vestavia/Mountain Brook)
-- Published: Fri Nov 27, 11:26 PM
-- Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxQT3BMNXhzcEE5dTVMT0pLNFFxbTBKcENnV1hyaWp5QUxEdFRvM2ppalVfVl8yYzd2ZE5oY1g0ZHV4aUxZYVVjY05OUnRybjB4QXUxaklJNm5HMGVaRjl2dlVrRzNQZU9wQ2wxTDhQZ0xWNkJPeGNTMDIyRDh4cXpjRFFOUDhVTmh4Vmc?oc=5
-- Summary: Death investigation underway in Vestavia Hills &nbsp;&nbsp; WBRC 6 News
-
-### S27. Mountain Brook Boys Varsity Basketball @ Vestavia Hills
-- Outlet: MaxPreps (via Google News: Vestavia/Mountain Brook)
-- Published: Sat Nov 28, 4:08 AM
-- Link: https://news.google.com/rss/articles/CBMi0wFBVV95cUxQYTUxNGd5cmxlMFRxOUpUZDNTcVJsYzNUcEdEeXNWQmV2Q3JrWGp3LTBrbUY0Nm1iVkhOWG1YeFdoNEdYTjR6dkRVYjFZQW9LQ3J2V0hSZmtGTVY1aUxfY2VLcWxUTnUwQ1MxUE1aY2w3UWNGSlB6M1NqM05tY2JPVkNaWFFOUlYyNUFTUTdZcWtXeGJRVjlidTNqaGpxYjJuNFJPdGhNUi0xdzMyZG9oOXBMOE9XTzA4ZVBfeDhBcVZRVDdBY3h5ODRVd0hwMVNxRDRN?oc=5
-- Summary: Mountain Brook Boys Varsity Basketball @ Vestavia Hills &nbsp;&nbsp; MaxPreps
-
-### S28. SEC Found Orchestrating 'Anti-LSU' Media Campaign Amid Federal Lawsuit for RJ Luis' Eligibility
-- Outlet: NewsBreak: Local News & Alerts (via Google News: Vestavia/Mountain Brook)
-- Published: Fri Nov 27, 5:49 PM
-- Link: https://news.google.com/rss/articles/CBMi8wFBVV95cUxPTTViOU1hZGRSZmtCbFZTTTE5SnI3S2czQV9namFXbWQ4QndCMnRmTDkydk4ySU1YajNodWxCR1lJdXp5eFljNDhhR29HLXBlQkNUX0ZsUjBNWk92eTdQT3JDaXBEVmczQWVId1k0OF9UaWR0ZlBQeDdSSFdQTC1EOUlEQWZUczBPSWxKcUQ3Z250aFZyTkMwNDF1QUZZSDdMYnZmcmZrdV9zVHczcDBnd1Q5Yi1hN0x3VnljUG5hcWlhMk5FOTJIcG1wTGV3V19CMGpZLThKbDhqb1JUcURlUExvWUxkbUlfS3N2b3E4NGJIOTg?oc=5
-- Summary: SEC Found Orchestrating 'Anti-LSU' Media Campaign Amid Federal Lawsuit for RJ Luis' Eligibility &nbsp;&nbsp; NewsBreak: Local News & Alerts
-
-### S29. Basketball roundup: Friendly lifts Montgomery Academy boys to tourney title
+### S20. Body of missing Birmingham boater found after 8-day Logan Martin search
 - Outlet: AL.com (via Google News: Vestavia/Mountain Brook)
-- Published: Fri Nov 27, 1:00 PM
-- Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWtxYzM2bTgtUEZmc3E4QlR1WFg4V0VHVVhwRzRVLWxsYkxtNFVzTVFXQ1JmYWQ4VEU3OWpNc1FCOGdrREo5NW80a01XMUNCdmhvTDllT1doUHlpUERVeHFZVVcxdFlhbXJfczFvNXVXWWtQbF95NFdObm9Pb0NDdm9ONzI5REZQNkhHZEFuOHhGV3hweTNjbXFZbHFvMnFiVV9DRVAtX2ZGaV9xZmlmamhBZkgtV205dkk2aDlUNXY?oc=5
-- Summary: Basketball roundup: Friendly lifts Montgomery Academy boys to tourney title &nbsp;&nbsp; AL.com
+- Published: Sun Nov 29, 10:51 AM
+- Link: https://news.google.com/rss/articles/CBMirAFBVV95cUxNM3NrNmRXNm9fa1lZT0thTktTX1VGNGQxYzR5WDZMcWFMdjlXeFl1UGZMTWdLNmtrbGtibnI1bUNCaGhkQTdCbEpWLXNCaW1nbnc2a21KeGZfSl9JXzY5ZEtFdkE4T2pPYmxBbjQyQm8yZUMxQmU0RG1tUUNiMkk4Sk93MUFRSll4bGpKWDNJTGdCLTQxS21vVVBiQ3ltOTJXSmlTZF9PVEZBdC040gHAAUFVX3lxTFByakk3NDE4RlhlR1VQX2RCdzVJcUpvakh5VmRtZ3J6QlJlTVRiR3g3bWFXd01SQmVEWmRzbmtWTm5zQ2Q1Tk9MRkVsZlZVRUVMdy1Wb1hnTnhucldNZmhUVFEwMExBYWRTMHQyVG1hdU15Mm0zaGhUOWlwOUlGUG5SbTlXSUcxcktCTUtvWFhBbXdleG1MT2VoQnVZZmJ6Vkg3MWkya1FPVDVZX085bDRZdFN5TWp6ZlJsQ3UzVGwycw?oc=5
+- Summary: Body of missing Birmingham boater found after 8-day Logan Martin search &nbsp;&nbsp; AL.com
 
-### S30. Hoover Boys Freshman Soccer @ Mountain Brook
-- Outlet: MaxPreps (via Google News: Vestavia/Mountain Brook)
-- Published: Fri Nov 27, 11:30 PM
-- Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxNbDUxSWRJaENlQWxCTzR5RWVwM1lfOVJBQ3dFbU5FY01GS0ZHTEtURDJlZVZ1WTU3S096TXNLMFhmTGRCSnJSN1IwS0tRcmtBU0ZYYWRfOUNFMjR5MUxuWTNQOWlkM0lIVnVWb0x6c0VHTUdVaGkxTndGcXV1Yll3SUc2X2Y4T3dTRWJRNEVNLThKNEVIamhfTHU5TUFfZmI1ZkxEcmI2bDJCUkRfWGVsQy1IakVhRFhnM3lWQnZPbURLY0VFQ2NWSzMyMDJtQTVFeG9McDlwbWcxZTExd1p4eng2by1FMnE0cDRB?oc=5
-- Summary: Hoover Boys Freshman Soccer @ Mountain Brook &nbsp;&nbsp; MaxPreps
+### S21. Spain Park vs Vestavia Hills - Boys Varsity Soccer 04/20/2027 | Live & On Demand
+- Outlet: NFHS Network (via Google News: Vestavia/Mountain Brook)
+- Published: Sat Nov 28, 4:14 PM
+- Link: https://news.google.com/rss/articles/CBMi8AFBVV95cUxQVU5NeWVzakVacE5Ea0pBYjlfTWFtUWVfMXQ3RUtZUmtld2xYb2FCVlJGcEt6c0JLV2dRYXA2elJwZ01yeXFBM1hVeWJOdDE5R1R3TXY2UnZEdTlSYXZ2VFZFUk9tVV9WOHdETXMwbUxjYTFkSi0tUmxsY0pTWEpRQVpmRzFlVmMtS2dpX24tU1R3R29tTnU0eEZ5V1c1WW9jQmVieUxUOVliM2RDMTRvNENyLUJ0Rmx3N0lVb25fd2tTRVktTlVvbkVudE55UV8wel9YX25wV1FsRXFMYUxFaWNfRVB0a1BoWlkzQmxCVkE?oc=5
+- Summary: Spain Park vs Vestavia Hills - Boys Varsity Soccer 04/20/2027 | Live & On Demand &nbsp;&nbsp; NFHS Network
+
+### S22. Mountain Brook vs CHHS - Boys Varsity Basketball 11/24/2025 | Live & On Demand
+- Outlet: NFHS Network (via Google News: Vestavia/Mountain Brook)
+- Published: Sat Nov 28, 12:02 PM
+- Link: https://news.google.com/rss/articles/CBMilgJBVV95cUxQYUk1SXdRdWJhakd6RVJvVlpkS1BoQ3kwS0ZiZ1hHN2YxUk9ONVN2MERGQUg3cm1KZG9xY1lrRWo0OHdqb2hLMFJNa2xEdUZkOUZDVWd0Q3ZqbnNyWGRYTDFtZWV0MXQtUVFfdkdobUlMbXQzQ2hjWUFRc0FhMnFIQUxTblZHS0t6R3ltQkxRMnZJWHJBSE1IOE52c1FjMHpySWIxdW5PWkpUNkdOOExzUFp1ZFlPR0Vkb1I1VkplMjh3MDVJeXZFcnlqVks3eUsyMjhEOXN5cURxTVhXaWhGcmd3TDdTcGhwNk16SS1HUGRJUVdTRzcwT2Z4WTJmeEt0UjU1blRyNGlBMVg1eDFHWld2akpjZw?oc=5
+- Summary: Mountain Brook vs CHHS - Boys Varsity Basketball 11/24/2025 | Live & On Demand &nbsp;&nbsp; NFHS Network
+
+### S23. Carver-B'ham vs Away - Boys Varsity Basketball 01/18/2027 | Watch Live & On Demand
+- Outlet: NFHS Network (via Google News: Vestavia/Mountain Brook)
+- Published: Sun Nov 29, 8:59 AM
+- Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxPSWx3VkNna1pOYW9SY2dsTF9NZ05nR3hYc0k0NXRqcWoyNHVlcVBRRkl5dDd1Q3dMaTVObHV0b2Q1MzN3UFZnd1h5MkR3Tm84eHgxTks2RDJOU1RhMHRLeEJPMWQxOXNNc1JJazczWUJJNVg2ZUo4bnV6aXZsSXFvaEc5WDNTd0VFdUYtNXpzTTNjelNZNUE?oc=5
+- Summary: Carver-B'ham vs Away - Boys Varsity Basketball 01/18/2027 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
+
+### S24. What happened to Natalee Holloway? The case behind Netflix's new documentary
+- Outlet: NewsBreak: Local News & Alerts (via Google News: Vestavia/Mountain Brook)
+- Published: Sun Nov 29, 7:38 AM
+- Link: https://news.google.com/rss/articles/CBMi4AFBVV95cUxORjI5eVhETFR0aTA0MDRIZC1RSnZlSV84YkhRZUF4MDhwT0I5M3RkTDE1NDNkUXJCZTh3anlBV3R5dUFQTEh0MGRyTGhyWmw1WXlwaUlfWTJTWngxSktkTFVzV20xb2ZFdlhaaDhtdHFCNG16WXFyZEVGTTc3TmtRT2JKOWt6WlMwN0g4bE5EZHU5WlNBUWhGdkdkRGhvOEE3STROaGwxOV9BMFVEN2ZDM0dKMGFkdnB0T3dZcld6NUcwUkJDS1NuVklIR3QxVTF3cURSTDdXcVVuS0RnOHZRRQ?oc=5
+- Summary: What happened to Natalee Holloway? The case behind Netflix's new documentary &nbsp;&nbsp; NewsBreak: Local News & Alerts
 
 ## Tier 3 — Birmingham metro (use only with a clear local angle)
 
-### S31. Fugitive wanted for murder arrested at US-Canadian border
+### S25. ALEA: Man recovered from Logan Martin Lake after falling from boat
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Sat Nov 28, 11:36 AM
-- Link: https://www.wbrc.com/2026/11/28/fugitive-wanted-murder-arrested-us-canadian-border/
-- Summary: A man wanted for murder in Illinois has been arrested in Vermont after trying to reenter the U.S.
+- Published: Sun Nov 29, 10:34 AM
+- Link: https://www.wbrc.com/2026/11/29/alea-man-recovered-logan-martin-lake-after-falling-boat/
+- Summary: Has found at around 6:57 a.m. Sunday.
 
-### S32. Mother of Colombian triplets detained by ICE dies as sons remain in Louisiana detention center
+### S26. Sheriff warns parents about GTA6
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Sat Nov 28, 11:35 AM
-- Link: https://www.wbrc.com/2026/11/28/mother-colombian-triplets-detained-by-ice-dies-sons-remain-louisiana-detention-center/
-- Summary: Nancy Mirella Velásquez was battling stomach cancer in Colombia while her three sons remained in immigration custody following their arrests in Bessemer, Alabama.
+- Published: Sun Nov 29, 10:23 AM
+- Link: https://www.wbrc.com/2026/11/29/sheriff-warns-parents-about-gta6/
+- Summary: He’s urging parents to watch what kids play behind closed doors.
 
-### S33. Mega Millions jackpot rises to $700 million following Friday’s drawing
+### S27. Federal inmate captured after escaping east Alabama facility
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Sat Nov 28, 10:14 AM
-- Link: https://www.wbrc.com/2026/11/28/mega-millions-jackpot-rises-700-million-following-fridays-drawing/
-- Summary: Mega Millions jackpot rises to $700 million following Friday’s drawing
+- Published: Sun Nov 29, 8:50 AM
+- Link: https://www.wbrc.com/2026/11/29/federal-inmate-captured-after-escaping-east-alabama-facility/
+- Summary: Wadley Police said Tramarcus Lamar Fomby, a federal inmate, escaped the facility at 3:20 p.m. Saturday, Nov. 28.
 
-### S34. High school teacher under investigation after being mentioned in note from student who died by suicide
+### S28. First Alert Weather Day: Windy conditions, threat for severe storms Sunday
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Sat Nov 28, 8:13 AM
-- Link: https://www.wbrc.com/2026/11/28/high-school-teacher-under-investigation-after-being-mentioned-note-student-who-died-by-suicide/
-- Summary: Leonard police investigator Billy Ivy called it a breakthrough in the case.
+- Published: Sun Nov 29, 7:47 AM
+- Link: https://www.wbrc.com/2026/11/29/first-alert-weather-day-windy-conditions-threat-severe-storms-sunday/
+- Summary: Plan for showers this morning, increasing winds and a low-end threat for severe storms.
 
-### S35. EPA releases preliminary results on lead levels in water supplies following Iowa detonation
+### S29. Toddler in need of new kidney, parents asking for help finding one
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Sat Nov 28, 7:50 AM
-- Link: https://www.wbrc.com/2026/11/28/epa-releases-preliminary-results-lead-levels-water-supplies-following-iowa-detonation/
-- Summary: Days after the Army’s controlled detonation of lead azide in Middletown, Iowa, the Environmental Protection Agency has released a new update on the aftermath of the blast.
+- Published: Sun Nov 29, 6:17 AM
+- Link: https://www.wbrc.com/2026/11/29/toddler-need-new-kidney-parents-asking-help-finding-one/
+- Summary: As families across western Massachusetts get ready to celebrate the holiday season, one East Longmeadow family is hoping for a life-changing gift.
 
-### S36. First Alert Weather: Cold start to Iron Bowl Saturday; severe storms possible Sunday
+### S30. 4-year-old girl kicked in the head by horse while visiting family for Thanksgiving
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Sat Nov 28, 6:58 AM
-- Link: https://www.wbrc.com/2026/11/28/first-alert-weather-cold-start-iron-bowl-saturday-severe-storms-possible-sunday/
-- Summary: The weather should be fantastic for tailgating Saturday.
+- Published: Sun Nov 29, 5:19 AM
+- Link: https://www.wbrc.com/2026/11/29/4-year-old-girl-kicked-head-by-horse-while-visiting-family-thanksgiving/
+- Summary: A 4-year-old girl underwent emergency surgery after authorities say a horse kicked her in the head while she was visiting relatives for Thanksgiving.
 
-### S37. 7 shot at art center during teen birthday party, police say
+### S31. Toddler drowns in pool on Thanksgiving after father falls asleep, police say
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Sat Nov 28, 4:25 AM
-- Link: https://www.wbrc.com/2026/11/28/7-shot-art-center-during-teen-birthday-party-police-say/
-- Summary: According to police, a birthday party was believed to be taking place when an altercation broke out.
+- Published: Sun Nov 29, 4:19 AM
+- Link: https://www.wbrc.com/2026/11/29/toddler-drowns-pool-thanksgiving-after-father-falls-asleep-police-say/
+- Summary: Police arrested a father after his toddler drowned in a backyard pool on Thanksgiving Day.
 
-### S38. Woman killed after walking into plane propeller blades, troopers say
+### S32. Auburn defeats Alabama, wins 91st Iron Bowl
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Nov 27, 11:49 PM
-- Link: https://www.wbrc.com/2026/11/28/woman-killed-after-walking-into-plane-propeller-blades-troopers-say/
-- Summary: A woman was killed after walking into plane propeller blades, Alaska State Troopers said.
+- Published: Sun Nov 29, 12:11 AM
+- Link: https://www.wbrc.com/2026/11/29/auburn-defeats-alabama-wins-91st-iron-bowl/
+- Summary: Auburn wins the Iron Bowl for the first time since 2019.
 
-### S39. ‘Bama Mama’ hosts Thanksgiving dinner for University of Alabama students away from home
+### S33. Tuscaloosa Police offer safety tips as holiday shopping season begins
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Nov 27, 10:15 PM
-- Link: https://www.wbrc.com/2026/11/28/bama-mama-hosts-thanksgiving-dinner-university-alabama-students-away-home/
-- Summary: The meals are meant as comfort food for students and as comfort for parents who cannot see their children for the holidays.
+- Published: Sat Nov 28, 10:56 PM
+- Link: https://www.wbrc.com/2026/11/29/tuscaloosa-police-offer-safety-tips-holiday-shopping-season-begins/
+- Summary: Lieutenant Chris James said there’s more opportunity to become a victim of theft or burglaries this time of the year.
 
-### S40. ‘Such a special place’: Regions Bank lights up downtown Birmingham tower with annual Christmas display
+### S34. Birmingham clothing store sees lines on Black Friday ahead of small Business Saturday
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Nov 27, 10:00 PM
-- Link: https://www.wbrc.com/2026/11/28/such-special-place-regions-bank-lights-up-downtown-birmingham-tower-with-annual-christmas-display/
-- Summary: The arrival of Christmas to the Magic City is officially here.
+- Published: Sat Nov 28, 10:55 PM
+- Link: https://www.wbrc.com/2026/11/29/birmingham-clothing-store-sees-lines-black-friday-ahead-small-business-saturday/
+- Summary: The business is continuing to see growth.
 
-### S41. Calera Police adding new officer positions after 3,000 more service calls in fiscal year 2026
+### S35. Alabama’s Million Dollar Band performs at Iron Bowl after cancelling Macy’s Thanksgiving Day Parade appearance
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Nov 27, 9:52 PM
-- Link: https://www.wbrc.com/2026/11/27/calera-police-adding-new-officer-positions-after-3000-more-service-calls-fiscal-year-2026/
-- Summary: “It just gives is a better capability to serve the citizens."
+- Published: Sat Nov 28, 10:40 PM
+- Link: https://www.wbrc.com/2026/11/29/alabamas-million-dollar-band-performs-iron-bowl-after-cancelling-macys-thanksgiving-day-parade-appearance/
+- Summary: The band left New York City in time to perform in Tuscaloosa.
 
-### S42. Police investigating after person found dead on Vestavia Drive
+### S36. Birmingham Police ask for help locating missing 13-year-old
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Nov 27, 9:37 PM
-- Link: https://www.wbrc.com/2026/11/27/police-investigating-after-person-found-dead-vestavia-drive/
-- Summary: Authorities in Vestavia Hills began conducting a death investigation Friday morning.
+- Published: Sat Nov 28, 10:39 PM
+- Link: https://www.wbrc.com/2026/11/28/birmingham-police-ask-help-locating-missing-13-year-old/
+- Summary: If you have any information, you are asked to contact the Birmingham Police Department at 205-328-9311.
 
-### S43. ALEA: Man ejected, killed after vehicle hits tree in west Alabama
+### S37. Man accused of punching bartender after she slapped him as part of ‘hurricane shot’ order
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Nov 27, 7:46 PM
-- Link: https://www.wbrc.com/2026/11/28/alea-man-ejected-killed-after-vehicle-hits-tree-west-alabama/
-- Summary: Officials said an investigation into the crash is ongoing.
+- Published: Sat Nov 28, 8:20 PM
+- Link: https://www.wbrc.com/2026/11/29/man-accused-punching-bartender-after-she-slapped-him-part-hurricane-shot-order/
+- Summary: Rafael Hernandez, 29, is accused of punching the bartender in the left cheek at Baumhaus around 1:25 a.m.
 
-### S44. WWE wrestler Bronson Reed dead at 38
+### S38. 4 men injured in Decatur shooting
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Nov 27, 7:19 PM
-- Link: https://www.wbrc.com/2026/11/28/wwe-wrestler-bronson-reed-dead-38/
-- Summary: WWE wrestler Jermaine Haley, known professionally as Bronson Reed, has died. He was 38 years old.
+- Published: Sat Nov 28, 6:26 PM
+- Link: https://www.wbrc.com/2026/11/28/4-men-injured-decatur-shooting/
+- Summary: Four men were injured in a shooting in Decatur Friday night.
 
-### S45. President Trump floats 10 percent credit card interest rate cap
+### S39. Son accused of killing father after argument during Thanksgiving dinner, reports say
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Nov 27, 4:32 PM
-- Link: https://www.wbrc.com/2026/11/27/president-trump-floats-10-percent-credit-card-interest-rate-cap/
-- Summary: President Trump says he is willing to work with democrats to cap credit card interest rates at 10 percent. What that means, and how you can plan for financial success.
+- Published: Sat Nov 28, 5:22 PM
+- Link: https://www.wbrc.com/2026/11/28/son-accused-killing-father-after-argument-during-thanksgiving-dinner-reports-say/
+- Summary: A Pennsylvania man died after his son allegedly shot him in the head following an argument during Thanksgiving dinner, authorities said.
 
-### S46. Advanced DNA technology identifies human remains found, ‘ending a 24-year mystery’
+### S40. ‘I’m so grateful’: 10-week-old puppy alerts owner to gas leak on Thanksgiving evening
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Nov 27, 3:04 PM
-- Link: https://www.wbrc.com/2026/11/27/advanced-dna-technology-identifies-human-remains-found-ending-24-year-mystery/
-- Summary: A California family now has long-awaited answers after advances in DNA technology helped identify human remains discovered in Tallahassee 24 years ago, according to the Tallahassee Police Department.
+- Published: Sat Nov 28, 4:41 PM
+- Link: https://www.wbrc.com/2026/11/28/im-so-grateful-10-week-old-puppy-alerts-owner-gas-leak-thanksgiving-evening/
+- Summary: A Washington state woman says her 10-week-old puppy, Toast, helped alert her to a gas leak.
 
-### S47. US senator shares tragic update on husband’s death
+### S41. Small Business Saturday sends holiday shoppers to local vendors
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Nov 27, 2:27 PM
-- Link: https://www.wbrc.com/2026/11/27/us-senator-shares-tragic-update-husbands-death/
-- Summary: A Nebraska senator provided an update on the death of her husband on Friday.
+- Published: Sat Nov 28, 4:04 PM
+- Link: https://www.wbrc.com/2026/11/28/small-business-saturday-sends-holiday-shoppers-local-vendors/
+- Summary: With 2026 an at-times challenging year for small businesses, many owners are optimistic this year's Small Business Saturday will set a hopeful tone for the next quarter.
 
-### S48. Farmer finds body while working in field
+### S42. Drivers facing several charges after allegedly racing at more than 115 mph on interstate
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Nov 27, 2:20 PM
-- Link: https://www.wbrc.com/2026/11/27/farmer-finds-body-while-working-field/
-- Summary: The Adair County Coroner’s Office was requested to respond to a report of human remains on a farm.
+- Published: Sat Nov 28, 2:53 PM
+- Link: https://www.wbrc.com/2026/11/28/drivers-facing-several-charges-after-allegedly-racing-more-than-115-mph-interstate/
+- Summary: Authorities in Arizona say two drivers are facing charges for allegedly racing each other on Interstate 10 last week.
 
-### S49. Sheriff reveals county’s first triple murder crime scene is his former home
+### S43. Woman accused of ‘intentionally’ killing her husband on Thanksgiving, authorities say
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Nov 27, 1:37 PM
-- Link: https://www.wbrc.com/2026/11/27/sheriff-reveals-countys-first-triple-murder-crime-scene-is-his-former-home/
-- Summary: When Pike County Sheriff Russell Thomas got the call to a house off County Road 2201 last week, he and his deputies made two shocking discoveries.
+- Published: Sat Nov 28, 2:45 PM
+- Link: https://www.wbrc.com/2026/11/28/woman-accused-intentionally-killing-her-husband-thanksgiving-authorities-say/
+- Summary: A Florida woman is accused of fatally shooting her husband in a planned attack on Thanksgiving, authorities said.
 
-### S50. Alabama church plans alternative program when Vice President J.D. Vance comes to town
+### S44. Birmingham non-profit holding event to help women in the community
+- Outlet: WBRC Fox 6 (via WBRC Fox 6)
+- Published: Sat Nov 28, 2:36 PM
+- Link: https://www.wbrc.com/2026/11/28/birmingham-non-profit-holding-event-help-women-community/
+- Summary: The event will be held Saturday, Dec. 5 from 5 - 9 p.m. at the Hilton Garden Inn in Birmingham.
+
+### S45. Cole Best's emotional postgame reveals what Auburn's OL endured all season
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 11:36 AM
-- Link: https://www.al.com/news/2026/11/alabama-church-plans-alternative-program-when-vice-president-jd-vance-comes-to-town.html
-- Summary: Both events are scheduled for the morning of Dec. 1
+- Published: Sun Nov 29, 11:30 AM
+- Link: https://www.al.com/auburnfootball/2026/11/how-auburns-offensive-line-went-from-as-low-as-low-gets-to-winning-the-iron-bowl.html
+- Summary: Center Cole Best was passionate postgame after his unit silenced critics with just two sacks allowed and a dramatic victory in hostile territory.
 
-### S51. How to watch Georgia vs. Georgia Tech football for free today in rivalry showdown
+### S46. Extended Polymarket Promo Code AL25BONUS unlocks a $25 trading bonus for NFL Week 12
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 11:30 AM
-- Link: https://www.al.com/tv/2026/11/how-to-watch-georgia-vs-georgia-tech-football-for-free-today-in-rivalry-showdown.html
-- Summary: No. 1 Georgia hosts Georgia Tech at Sanford Stadium today at 3:30 p.m. ET on ABC. Stream it free through Fubo or DIRECTV with a trial.
+- Published: Sun Nov 29, 11:15 AM
+- Link: https://www.al.com/betting/2026/11/extended-polymarket-promo-code-al25bonus-unlocks-a-25-trading-bonus-for-nfl-week-12.html
+- Summary: New Polymarket US customers can enter promo code AL25BONUS during sign-up and deposit at least $10 to receive a $25 trading bonus for NFL Week 12 markets.
 
-### S52. Kalen DeBoer joins Tebow, Finebaum, fans at ‘SEC Nation’ before Iron Bowl: See the photos
+### S47. Latest Kalshi Promo Code AL55 unlocks a $55 trading bonus for NFL Week 12 games
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 11:19 AM
-- Link: https://www.al.com/alabamafootball/2026/11/kalen-deboer-joins-tebow-finebaum-fans-at-sec-nation-before-iron-bowl-see-the-photos.html
-- Summary: Alabama and Auburn fans showed up for "SEC Nation" to see Tim Tebow, Paul Finebaum, and others ahead of the Iron Bowl in Tuscaloosa.
+- Published: Sun Nov 29, 11:15 AM
+- Link: https://www.al.com/betting/2026/11/latest-kalshi-promo-code-al55-unlocks-a-55-trading-bonus-for-nfl-week-12-games.html
+- Summary: Sign up with the latest Kalshi promo code AL55 and place $25 in trades to score a $55 bonus.
 
-### S53. This Alabama star will wear a ‘specialty cast’ on hand in Auburn game
+### S48. PlayFame promo code: Why the last 48 hours before Cyber Monday matter most
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 11:09 AM
-- Link: https://www.al.com/alabamafootball/2026/11/this-alabama-star-will-wear-a-specialty-cast-on-hand-in-auburn-game.html
-- Summary: One of Alabama's starting linebackers will be returning to action for the Iron Bowl.
+- Published: Sun Nov 29, 11:12 AM
+- Link: https://www.al.com/sweepstakes/2026/11/playfame-promo-code-why-the-last-48-hours-before-cyber-monday-matter-most.html
+- Summary: PlayFame promo code details, welcome offers and a Black Friday Plus Cyber Monday leaderboard that may still be worth joining in the last 48 hours.
 
-### S54. SEC Nation highlights how Alex Golesh embraced the Iron Bowl rivalry in year 1
+### S49. Plus500 Promo Code ALCOM: Trade $10, get $20 cash for NFL Week 12
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 11:00 AM
-- Link: https://www.al.com/auburnfootball/2026/11/holly-rowe-talks-auburns-iron-bowl-period-on-sec-nation-he-wants-to-embrace-this-rivalry.html
-- Summary: Alex Golesh says his team has kept the week normal but physical, expecting a violent game in every way when they face Alabama at 6:30 p.m. Saturday.
+- Published: Sun Nov 29, 11:00 AM
+- Link: https://www.al.com/betting/2026/11/plus500-promo-code-alcom-trade-10-get-20-cash-for-nfl-week-12.html
+- Summary: New users can claim a $20 cash bonus by signing up with Plus500 promo code ALCOM and trading $10 on NFL Week 12.
 
-### S55. Nick Saban talks about Iron Bowl importance, Alabama’s keys to victory
+### S50. Novig Promo Code ALCOM: Get $50 bonus to trade NFL Week 12 early slate
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 10:49 AM
-- Link: https://www.al.com/sports/2026/11/nick-saban-talks-about-iron-bowl-importance-alabamas-keys-to-victory.html
-- Summary: Nick Saban talks about the importance of the Iron Bowl and Alabama's keys to victory.
+- Published: Sun Nov 29, 11:00 AM
+- Link: https://www.al.com/betting/2026/11/novig-promo-code-alcom-get-50-bonus-to-trade-nfl-week-12-early-slate.html
+- Summary: Claim the Novig promo code ALCOM to trade the NFL Week 12 early slate. Deposit $10, make predictions, and receive $50 in trade credits.
 
-### S56. 2 Auburn teens charged after hoax bomb threat at Walmart
+### S51. Best NFL prediction market promos for NFL Week 12: Get up to $590
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 10:48 AM
-- Link: https://www.al.com/news/2026/11/2-auburn-teens-charged-after-hoax-bomb-threat-at-walmart.html
-- Summary: A 15-year-old and 17-year-old are facing charges after a reported bomb threat prompted police to clear an Auburn Walmart.
+- Published: Sun Nov 29, 11:00 AM
+- Link: https://www.al.com/betting/2026/11/best-nfl-prediction-market-promos-for-nfl-week-12-get-up-to-590.html
+- Summary: The best NFL prediction market promos dish out $590 to new users for NFL Week 12 games.
 
-### S57. Watch San Jose Quakes vs. Houston Dynamo: Save 50% with this streaming deal
+### S52. Kalshi promo code AL55: Unlock a $55 bonus for NFL Week 12 anytime touchdowns
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 10:45 AM
-- Link: https://www.al.com/tv/2026/11/watch-san-jose-earthquakes-vs-houston-dynamo-today-save-more-that-50-with-this-streaming-deal.html
-- Summary: The MLS Cup Playoffs continue with Houston Dynamo FC hosting the San Jose Earthquakes in Game 2 of their first-round matchup.
+- Published: Sun Nov 29, 10:47 AM
+- Link: https://www.al.com/betting/2026/11/kalshi-promo-code-al55-unlock-a-55-bonus-for-nfl-week-12-anytime-touchdowns.html
+- Summary: New users can claim a $55 welcome bonus by signing up with Kalshi promo code AL55 and trading $25 on NFL Week 12 anytime touchdown markets.
 
-### S58. Auburn commit flips to Alabama on Iron Bowl Saturday
+### S53. Polymarket Promo Code AL25BONUS: Claim a $25 bonus for NFL Week 12 anytime TDs
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 10:39 AM
-- Link: https://www.al.com/sports/2026/11/auburn-commit-flips-to-alabama-on-iron-bowl-saturday.html
-- Summary: One of Auburn's former commits has changed sides ahead of the Iron Bowl
+- Published: Sun Nov 29, 10:45 AM
+- Link: https://www.al.com/betting/2026/11/polymarket-promo-code-al25bonus-claim-a-25-bonus-for-nfl-week-12-anytime-tds.html
+- Summary: Polymarket promo code AL25BONUS: Get a $25 bonus with a $10 deposit to trade on anytime TD markets for NFL Week 12.
 
-### S59. Will Ryan Coleman-Williams go pro or stay in college after 2026?
+### S54. Auburn fans celebrate Iron Bowl victory with toilet paper tradition
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 10:20 AM
-- Link: https://www.al.com/alabamafootball/2026/11/ryan-coleman-williams-will-probably-go-to-the-pros-after-2026-per-espn.html
-- Summary: Ryan Coleman-Williams is in his third season with the Crimson Tide.
+- Published: Sun Nov 29, 10:37 AM
+- Link: https://www.al.com/auburnfootball/2026/11/auburn-fans-celebrate-iron-bowl-victory-with-toilet-paper-tradition.html
+- Summary: Auburn fans rolled Toomer's Corner with toilet paper after a 30-23 Iron Bowl win, continuing a tradition dating back to 1972.
 
-### S60. Kalshi Promo Code AL55: Trade $25, claim a $55 bonus for Michigan vs. Ohio State
+### S55. Polymarket Promo Code AL25BONUS: Claim a $25 bonus to trade NFL Week 12 early slate
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 10:15 AM
-- Link: https://www.al.com/betting/2026/11/kalshi-promo-code-al55-trade-25-claim-a-55-bonus-for-michigan-vs-ohio-state.html
-- Summary: New users can claim a $55 welcome bonus by signing up with Kalshi promo code AL55 and trading $25 on Michigan vs. Ohio State
+- Published: Sun Nov 29, 10:15 AM
+- Link: https://www.al.com/betting/2026/11/polymarket-promo-code-al25bonus-claim-a-25-bonus-to-trade-nfl-week-12-early-slate.html
+- Summary: Claim the Polymarket promo code AL25BONUS to receive a $25 bonus after completing your first $10 deposit ahead of the NFL Week 12 early slate
 
-### S61. Polymarket Promo Code AL25BONUS: Get a $25 bonus for Michigan vs. Ohio State
+### S56. Kalshi Promo Code AL55: Unlock a $55 bonus to trade NFL Week 12 early slate
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 10:15 AM
-- Link: https://www.al.com/betting/2026/11/polymarket-promo-code-al25bonus-get-a-25-bonus-for-michigan-vs-ohio-state.html
-- Summary: Claim the latest Polymark promo code AL25BONUS for Michigan vs. Ohio State, and you'll receive a $25 trading bonus after your first $10 deposit.
+- Published: Sun Nov 29, 10:15 AM
+- Link: https://www.al.com/betting/2026/11/kalshi-promo-code-al55-unlock-a-55-bonus-to-trade-nfl-week-12-early-slate.html
+- Summary: Claim the Kalshi promo code AL55 and get a $55 trading bonus to trade on NFL Week 12. Use the Kalshi invite code AL55 for a $55 bonus to trade on Week 12 NFL.
 
-### S62. Plus500 Promo Code ALCOM: Trade $10, get $20 cash bonus for Week 13 CFB
+### S57. What Heather Dinich says about Alabama’s CFP chances
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 10:00 AM
-- Link: https://www.al.com/betting/2026/11/plus500-promo-code-alcom-trade-10-get-20-cash-bonus-for-week-13-cfb.html
-- Summary: Claim the Plus500 promo code ALCOM to make predictions and trade on the stacked CFB Week 13 slate. Trade $10 and receive a $20 cash bonus.
+- Published: Sun Nov 29, 10:12 AM
+- Link: https://www.al.com/alabamafootball/2026/11/what-heather-dinich-says-about-alabamas-cfp-chances-after-loss-to-auburn.html
+- Summary: The Tide was sitting pretty prior to the Iron Bowl.
 
-### S63. Novig Promo Code ALCOM: Get a $50 bonus to trade Week 13 CFB, including Auburn vs. Alabama
+### S58. John Stamos’ emotional tribute to Beach Boys’ Mike Love
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 10:00 AM
-- Link: https://www.al.com/betting/2026/11/novig-promo-code-alcom-get-a-50-bonus-to-trade-week-13-cfb-including-auburn-vs-alabama.html
-- Summary: Claim the Novig promo code ALCOM and get a $50 trading bonus for Week 13 college football. Use the Novig invite code ALCOM for a $50 bonus to trade CFB Week 13.
+- Published: Sun Nov 29, 10:04 AM
+- Link: https://www.al.com/life/2026/11/john-stamos-emotional-tribute-to-beach-boys-mike-love-tonight-ill-cry-myself-to-sleep.html
+- Summary: "Full House" alum posted on social media.
 
-### S64. Dear Annie: My siblings exclude me from everything - is it really because of my temper?
+### S59. Dear Annie: I can't figure out how to say no and it's making me tired and resentful
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 10:00 AM
-- Link: https://www.al.com/advice/2026/11/dear-annie-my-siblings-exclude-me-from-everything-is-it-really-because-of-my-temper.html
-- Summary: Others accept me for who I am, but my family won’t even give me a chance.
+- Published: Sun Nov 29, 10:00 AM
+- Link: https://www.al.com/advice/2026/11/dear-annie-i-cant-figure-out-how-to-say-no-and-its-making-me-tired-and-resentful.html
+- Summary: I’ve always taken pride in being dependable, but lately, I’m feeling exhausted.
 
-### S65. Best prediction market promos for Week 13 college football: Secure up to $470 in bonuses
+### S60. The defensive masterclass that ended Auburn’s 7-year nightmare vs. Alabama
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 10:00 AM
-- Link: https://www.al.com/betting/2026/11/best-prediction-market-promos-for-week-13-college-football-secure-up-to-470-in-bonuses.html
-- Summary: Get more than $450 in bonus site credit by signing up with these prediction market new-user promos ahead of Week 13 of the college football season.
+- Published: Sun Nov 29, 9:15 AM
+- Link: https://www.al.com/auburnfootball/2026/11/how-auburns-defense-made-things-difficult-for-alabama-in-the-iron-bowl.html
+- Summary: Elijah Melendez and his teammates delivered eight tackles for loss and four sacks on Keelon Russell, proving that buying into the process pays off in the biggest moments.
 
-### S66. Severe storms possible on Sunday in Alabama
+### S61. Finebaum’s CFP message for Alabama fans after Auburn loss
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 9:33 AM
-- Link: https://www.al.com/weather/2026/11/severe-storms-possible-on-sunday-in-alabama-heres-when-to-expect-them.html
-- Summary: Damaging winds will be possible, as well as a low risk for a tornado.
+- Published: Sun Nov 29, 9:05 AM
+- Link: https://www.al.com/alabamafootball/2026/11/finebaums-cfp-message-for-alabama-fans-after-auburn-loss-most-monumental-upset-i-have-ever-seen.html
+- Summary: The ESPN analyst didn't hold back Sunday morning, a day after Auburn shocked Alabama.
 
-### S67. Extended Kalshi Promo Code AL55 delivers a $55 trading bonus for Michigan vs. Ohio State
+### S62. Who was the top statewide performer from Friday’s AHSAA state semifinal action?
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 9:30 AM
-- Link: https://www.al.com/betting/2026/11/extended-kalshi-promo-code-al55-delivers-a-55-trading-bonus-for-michigan-vs-ohio-state.html
-- Summary: The latest Kalshi promo code AL55 delivers a $55 trading bonus to new users who place $25 in trades on the Michigan vs. Ohio State game.
+- Published: Sun Nov 29, 8:37 AM
+- Link: https://www.al.com/highschoolsports/2026/11/who-was-the-top-statewide-performer-from-fridays-ahsaa-state-semifinal-action.html
+- Summary: Cast your votes for the top statewide performer from Friday's state semifinal action.
 
-### S68. Polymarket Promo Code AL25BONUS: Unlock a $25 bonus for Michigan vs. Ohio State
+### S63. Trending NFL predictions and player props prices for this week on Novig
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 9:30 AM
-- Link: https://www.al.com/betting/2026/11/polymarket-promo-code-al25bonus-unlock-a-25-bonus-for-michigan-vs-ohio-state.html
-- Summary: Use the Polymarket promo code AL25BONUS to claim a $25 trading bonus after signing up and making a deposit of $10. This credit can be applied to event contracts for the Michigan vs. Ohio State game on Saturday.
+- Published: Sun Nov 29, 8:30 AM
+- Link: https://www.al.com/betting/2026/11/trending-nfl-predictions-and-player-props-prices-for-this-week-on-novig.html-2
+- Summary: New users can claim a $50 welcome bonus by signing up with Novig promo code ALCOM and depositing $10 to trade on NFL Week 12.
 
-### S69. Nick Saban refuses to consider Alabama losing Iron Bowl during College GameDay discussion
+### S64. Trending NFL predictions and player props prices for this week on ProphetX
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 9:29 AM
-- Link: https://www.al.com/sports/2026/11/nick-saban-refuses-to-consider-alabama-losing-iron-bowl-during-college-gameday-discussion.html
-- Summary: The College GameDay crew briefly discussed the CFP implications around the Iron Bowl on Saturday morning.
+- Published: Sun Nov 29, 8:30 AM
+- Link: https://www.al.com/betting/2026/11/trending-nfl-predictions-and-player-props-prices-for-this-week-on-prophetx.html-5
+- Summary: The ProphetX promo code ALCOM is available for trading on trending NFL markets for Week 12. Live prices, latest market moves, and bonus details.
 
-### S70. Northport man killed in single-vehicle crash in Hale County
+### S65. Level 2 risk for severe storms in Alabama today
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 9:15 AM
-- Link: https://www.al.com/news/2026/11/northport-man-killed-in-single-vehicle-crash-in-hale-county.html
-- Summary: A 30-year-old Northport man was killed Thursday evening in a single-vehicle crash on Alabama 14 in Hale County.
+- Published: Sun Nov 29, 8:07 AM
+- Link: https://www.al.com/weather/2026/11/level-2-risk-for-severe-storms-in-alabama-today.html
+- Summary: Damaging winds and a tornado will be possible as a cold front moves into the state.
 
-### S71. SEC Nation panelists doubtful 9-3 Alabama team would make College Football Playoff
+### S66. The underdog story behind Auburn's Iron Bowl upset: 'It starts with belief'
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 8:59 AM
-- Link: https://www.al.com/sports/2026/11/sec-nation-panelists-doubtful-9-3-alabama-team-would-make-college-football-playoff.html
-- Summary: Crimson Tide hosts Auburn in Iron Bowl on Saturday night
+- Published: Sun Nov 29, 8:01 AM
+- Link: https://www.al.com/auburnfootball/2026/11/auburns-alex-golesh-on-beating-alabama-nobody-can-ever-tell-you-what-you-can-and-cant-do.html
+- Summary: Alex Golesh used his underdog story to fuel his team before kickoff, leading to their first victory at Bryant-Denny Stadium in 16 years.
 
-### S72. How to watch Aston Villa vs. Ipswich Town soccer streaming live for free today
+### S67. Ask Mayo Clinic: Breast cancer screening goes beyond the standard mammogram for many women
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 8:46 AM
-- Link: https://www.al.com/tv/2026/11/watch-aston-villa-vs-ipswich-for-free-today-english-premier-league-tv-channel-start-time-preview.html
-- Summary: Today’s English Premier League slate features Aston Villa facing Ipswich Town in an important match for both squads.
+- Published: Sun Nov 29, 8:00 AM
+- Link: https://www.al.com/advice/2026/11/ask-mayo-clinic-breast-cancer-screening-goes-beyond-the-standard-mammogram-for-many-women.html
+- Summary: Dense tissue and many breast cancers both appear white, which can make some cancers harder to see.
 
-### S73. New law changes Social Security retirement rules: What does it mean for your check?
+### S68. These 2 ‘Ocean’s 11’ actors are ’100% in’ for ‘Ocean’s 14’ if offered to reprise their roles
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 8:38 AM
-- Link: https://www.al.com/news/2026/11/new-law-changes-social-security-retirement-rules-what-does-it-mean-for-your-check.html
-- Summary: The Claiming Age Clarity Act was signed into law this week by President Donald Trump.
+- Published: Sun Nov 29, 8:00 AM
+- Link: https://www.al.com/life/2026/11/these-2-oceans-11-actors-are-100-in-for-oceans-14-if-offered-to-reprise-their-roles.html
+- Summary: Two actors who appeared in the "Oceans" movies are eager to return for "Ocean's 14," with the broader original cast also expected to reprise their roles.
 
-### S74. How to watch Chicago Fire vs. Charlotte FC MLS Playoffs Game 2 live today
+### S69. How to watch Arsenal vs. Manchester City soccer streming live for free today
 - Outlet: AL.com (via AL.com)
-- Published: Sat Nov 28, 8:15 AM
-- Link: https://www.al.com/tv/2026/11/watch-chicago-fire-vs-charlotte-fc-today-with-this-black-friday-streaming-deal.html
-- Summary: Robert Lewandowski and Chicago Fire FC face a Charlotte FC side carrying momentum into Game 2 of their Eastern Conference playoff showdown.
+- Published: Sun Nov 29, 7:45 AM
+- Link: https://www.al.com/tv/2026/11/you-can-watch-arsenal-vs-manchester-city-streaming-live-for-free-today-heres-how.html
+- Summary: Erling Haaland and Manchester City head to the Emirates Stadium for a heavyweight Premier League clash with league-leading Arsenal today.
 
-### S75. Northport man killed in Thanksgiving crash
+### S70. Body of missing Birmingham boater recovered from Logan Martin Lake
 - Outlet: CBS 42 (via CBS 42)
-- Published: Sat Nov 28, 8:04 AM
-- Link: https://www.alabamas42.com/news/traffic-news/northport-man-killed-in-thanksgiving-crash/
-- Summary: A Northport man was killed in a Hale County crash on Thanksgiving, according to the Alabama Law Enforcement Agency.
+- Published: Sun Nov 29, 10:27 AM
+- Link: https://www.alabamas42.com/news/local/body-of-missing-birmingham-boater-recovered-from-logan-martin-lake/
+- Summary: The body of a missing Birmingham boater was recovered from Logan Martin Lake on Sunday morning, according to the Alabama Law Enforcement Agency.
 
-### S76. Regions Bank building lights up Birmingham during holiday season
+### S71. Weather Aware for Sunday Storms
 - Outlet: CBS 42 (via CBS 42)
-- Published: Sat Nov 28, 8:19 AM
-- Link: https://www.alabamas42.com/news/local/regions-bank-building-lights-up-birmingham-during-holiday-season/
-- Summary: The Regions Bank building is officially lit up, bringing hundreds of people to downtown Birmingham on Friday to celebrate what many consider the official start of the holiday season.
+- Published: Sun Nov 29, 7:00 AM
+- Link: https://www.alabamas42.com/weather-birmingham-forecast/weather-aware-for-sunday-storms/
+- Summary: Watch the Alabama's 42 Weather Livestream Channel Here: Weather Aware Sunday: On Sunday, a cold front will approach bringing another chance of widespread rainfall to Alabama. Highs will be in the 60s before rain returns from mid-morning through the early evening. These storms will be moving fast along the front, around 50-60 MPH. Winds will [...]
 
-### S77. Alabama's 42 Friday Night: High School Football Semifinals
+### S72. Auburn shakes up CFP picture by upsetting Alabama
 - Outlet: CBS 42 (via CBS 42)
-- Published: Fri Nov 27, 10:28 PM
-- Link: https://www.alabamas42.com/sports/alabamas-42-friday-night-high-school-football-semifinals/
-- Summary: BIRMINGHAM, Ala. (WIAT) -- The high school football semifinals have come and gone. #2 Parker took down #1 Clay-Chalkville at home 38-32 in overtime. #2 Thompson completed the season sweep of #3 Central Phenix City running away from the Red Devils 52-21. Hillcrest Tuscaloosa punched its ticket to its first state title game in program [...]
+- Published: Sun Nov 29, 8:09 AM
+- Link: https://www.alabamas42.com/sports/ap-sports/auburn-shakes-up-cfp-picture-by-upsetting-alabama/
+- Summary: Auburn and Washington provided a rollicking finish to Rivalry Week.
 
-### S78. Dry & Cool Iron Bowl - Weather Aware for Sunday Storms
+### S73. Auburn players recap Iron Bowl upset over Alabama
 - Outlet: CBS 42 (via CBS 42)
-- Published: Sat Nov 28, 6:30 AM
-- Link: https://www.alabamas42.com/weather-birmingham-forecast/dry-cool-iron-bowl-weather-aware-for-sunday-storms/
-- Summary: Watch the Alabama's 42 Weather Livestream Channel Here: Iron Bowl Saturday: Warmer on Saturday with strong southerly flow returning. Highs make it back to the low 60s with plenty of sunshine. Temperatures at kickoff will be in the low 50s, before falling into the 40s by the end of the game. Bring layers! Weather Aware [...]
+- Published: Sun Nov 29, 6:55 AM
+- Link: https://www.alabamas42.com/sports/auburn-players-recap-iron-bowl-upset-over-alabama/
+- Summary: TUSCALOOSA, Ala. (WIAT) — Auburn beat Alabama in the Iron Bowl for the first time in seven years Saturday night at Bryant-Denny Stadium. The Tigers took a 14-0 lead in the first quarter, and Byrum Brown sealed the 30-23 victory with several key fourth quarter runs. The win was the Tigers' first in Tuscaloosa since [...]
 
-### S79. Kenya cult leader found guilty of manslaughter of over 100 followers asked to starve to meet Jesus
+### S74. Keelon Russell and Bray Hubbard recap 30-23 loss to Auburn
 - Outlet: CBS 42 (via CBS 42)
-- Published: Sat Nov 28, 8:46 AM
-- Link: https://www.alabamas42.com/news/international/ap-international/kenya-cult-leader-found-guilty-of-manslaughter-of-over-100-followers-asked-to-starve-to-meet-jesus/
-- Summary: Kenyan cult leader Paul Mackenzie was on Friday found guilty of the manslaughter of 123 of his followers, the latest in a series of convictions against him for the deaths of hundreds of his followers.
+- Published: Sun Nov 29, 1:10 AM
+- Link: https://www.alabamas42.com/sports/keelon-russell-and-bray-hubbard-recap-30-23-loss-to-auburn/
+- Summary: TUSCALOOSA, Ala. (WIAT) - Keelon Russell and Bray Hubbard briefly met with the media following Alabama's 30-23 loss to Auburn. The Tigers won the Iron Bowl for the first time since 2019 and won inside Bryant-Denny for the first time since 2010. Watch the availability above.
 
-### S80. Feeling sick after Thanksgiving dinner? How to recognize, treat and prevent food poisoning
+### S75. White House says Air Force cyber breach did not affect critical operations
 - Outlet: CBS 42 (via CBS 42)
-- Published: Sat Nov 28, 8:40 AM
-- Link: https://www.alabamas42.com/news/health/feeling-sick-after-thanksgiving-dinner-how-to-recognize-treat-and-prevent-food-poisoning/
-- Summary: Thanksgiving is a time for gathering with family and friends over a home-cooked meal, but improperly prepared food and leftovers can leave some people experiencing more than just a full stomach.
+- Published: Sun Nov 29, 10:22 AM
+- Link: https://www.alabamas42.com/news/national/white-house-says-air-force-cyber-breach-did-not-affect-critical-operations/
+- Summary: The White House is downplaying a cyber intrusion involving a U.S. Air Force cloud computing environment.
 
-### S81. Batmobile stalls at auction by failing to meet the seller's minimum price
+### S76. UAB Falls in Regular Season Finale at North Texas, 23-8
 - Outlet: CBS 42 (via CBS 42)
-- Published: Sat Nov 28, 8:41 AM
-- Link: https://www.alabamas42.com/news/national/batmobile-stalls-at-auction-by-failing-to-meet-the-sellers-minimum-price/
-- Summary: The Batmobile — one of three custom-made versions used in Tim Burton’s 1992 blockbuster “Batman Returns” — stalled at auction after not selling near the sellers minimum price range.
+- Published: Sat Nov 28, 7:19 PM
+- Link: https://www.alabamas42.com/sports/uab-falls-in-regular-season-finale-at-north-texas-23-8/
+- Summary: DENTON, Texas – The UAB football team (6-6, 4-4 American) dropped its regular-season finale to North Texas (8-4, 6-2 American), 23-8, on Saturday at DATCU Stadium. Defense dominated the opening quarter as the teams traded punts. The Mean Green struck first on the final play of the quarter when Dominic De Freitas connected on a 56-yard [...]
 
-### S82. 15 hospitalized in potential Thanksgiving food poisoning at Florida medical center
+### S77. Beach Boys singer Mike Love dies at 85
 - Outlet: CBS 42 (via CBS 42)
-- Published: Sat Nov 28, 7:46 AM
-- Link: https://www.alabamas42.com/regional/florida-news/15-hospitalized-in-potential-thanksgiving-food-poisoning-at-florida-medical-center/
-- Summary: Fifteen people were hospitalized due to possible food poisoning from Leon Medical Center headquarters' Thanksgiving event, according to Miami-Dade Fire Rescue officials.
+- Published: Sun Nov 29, 8:05 AM
+- Link: https://www.alabamas42.com/entertainment/ap-entertainment/beach-boys-singer-mike-love-dies-at-85/
+- Summary: Mike Love, a founding member of the Beach Boys who co-wrote and sang lead on such classics as “Surfin’ USA” and “California Girls” and was the group’s longtime frontman on stage, has died. He was 85.
 
-### S83. Tradition of Iron Bowl wager between Auburn, Tuscaloosa mayors continues
+### S78. ACLU sues Trump administration over investigations into online ICE critics
 - Outlet: CBS 42 (via CBS 42)
-- Published: Fri Nov 27, 4:02 PM
-- Link: https://www.alabamas42.com/alabama-news/tradition-of-iron-bowl-wager-between-auburn-tuscaloosa-mayors-continues/
-- Summary: Auburn Mayor Ron Anders and Tuscaloosa Mayor Walt Maddox will once again place wagers on the Iron Bowl to benefit local charities.
+- Published: Sun Nov 29, 7:16 AM
+- Link: https://www.alabamas42.com/news/national/aclu-sues-trump-administration-over-investigations-into-online-ice-critics/
+- Summary: (The Hill) -- The American Civil Liberties Union (ACLU) is seeking to stop the Trump administration from investigating anonymous social media users who have been critical of government agencies, namely Immigration and Customs Enforcement. ACLU lawyers filed a class action lawsuit in federal court Friday on behalf of four unnamed social media users who claimed [...]
 
-### S84. Publix planned as anchor of $25 million shopping center
+### S79. Publix planned as anchor of $25 million shopping center
 - Outlet: CBS 42 (via CBS 42)
 - Published: Sat Nov 28, 9:05 AM
 - Link: https://www.alabamas42.com/trussville-tribune/publix-planned-as-anchor-of-25-million-shopping-center/
 - Summary: A $25 million shopping center anchored by a 50,000-square-foot Publix is planned on 10.11 acres at the southwest corner of Main Street and Watterson Parkway, according to the project’s engineering firm and developer.
 
-### S85. Leeds’ playoff run ends with semifinal loss to top-ranked Scottsboro
+### S80. Leeds’ playoff run ends with semifinal loss to top-ranked Scottsboro
 - Outlet: CBS 42 (via CBS 42)
 - Published: Sat Nov 28, 9:00 AM
 - Link: https://www.alabamas42.com/trussville-tribune/leeds-playoff-run-ends-with-semifinal-loss-to-top-ranked-scottsboro/
 - Summary: No. 4 Leeds traveled to Trammell Stadium Friday night to take on top-ranked Scottsboro in the 4A state semifinals and fell 26-7 to the Wildcats.
 
-### S86. Leeds to play top-ranked Scottsboro in state semifinals
+### S81. Regions Bank building lights up Birmingham during holiday season
 - Outlet: CBS 42 (via CBS 42)
-- Published: Fri Nov 27, 1:42 PM
-- Link: https://www.alabamas42.com/trussville-tribune/leeds-to-play-top-ranked-scottsboro-in-state-semifinals/
-- Summary: The fourth-ranked Leeds Greenwave (11-1) will travel to top-ranked Scottsboro (13-0) Friday night for the Class 4A state semifinal at Trammell Stadium.
+- Published: Sat Nov 28, 8:19 AM
+- Link: https://www.alabamas42.com/news/local/regions-bank-building-lights-up-birmingham-during-holiday-season/
+- Summary: The Regions Bank building is officially lit up, bringing hundreds of people to downtown Birmingham on Friday to celebrate what many consider the official start of the holiday season.
 
-### S87. Jefferson County Sheriff’s Office warns of holiday scam calls from fake deputies
+### S82. Northport man killed in Thanksgiving crash
 - Outlet: CBS 42 (via CBS 42)
-- Published: Fri Nov 27, 10:32 AM
-- Link: https://www.alabamas42.com/trussville-tribune/jefferson-county-sheriffs-office-warns-of-holiday-scam-calls-from-fake-deputies/
-- Summary: The Jefferson County Sheriff’s Office is warning residents that scams tend to increase during the holiday season, especially phone calls from people claiming to be with the sheriff’s office.
+- Published: Sat Nov 28, 8:04 AM
+- Link: https://www.alabamas42.com/news/traffic-news/northport-man-killed-in-thanksgiving-crash/
+- Summary: A Northport man was killed in a Hale County crash on Thanksgiving, according to the Alabama Law Enforcement Agency.
 
-### S88. No. 1 Clay-Chalkville to face No. 2 Parker in state semifinals
-- Outlet: CBS 42 (via CBS 42)
-- Published: Fri Nov 27, 10:08 AM
-- Link: https://www.alabamas42.com/trussville-tribune/no-1-clay-chalkville-to-face-no-2-parker-in-state-semifinals/
-- Summary: Top-ranked Clay-Chalkville (10-2) travels to No. 2 Parker (12-1) Friday at 7 p.m. for a Class 5A state semifinal matchup.
-
-### S89. Person found dead in Vestavia Hills
-- Outlet: CBS 42 (via CBS 42)
-- Published: Fri Nov 27, 9:02 AM
-- Link: https://www.alabamas42.com/news/local/person-found-dead-in-vestavia-hills/
-- Summary: A person was found dead in Vestavia Hills on Friday morning.
-
-### S90. Postponed Macy’s 100th Thanksgiving Day parade gets a do-over with 100 balloons and 1,000 clowns
+### S83. Canadian border crossing law to change Dec. 1
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 11:21 AM
-- Link: https://www.wvtm13.com/article/thanksgiving-day-parade-saturday-what-to-know/74553460
-- Summary: Macy's 100th Thanksgiving Day Parade took place Saturday and featured the same balloons, floats, and most of the celebrities originally planned for Thursday.
+- Published: Sun Nov 29, 11:41 AM
+- Link: https://www.wvtm13.com/article/canada-remote-area-border-crossing-law-change/74557180
+- Summary: Thousands of Americans previously covered by a program that let them cross into Canada in remote areas will now need to report their entry, more closely reflecting U.S. laws for border crossing.
 
-### S91. British police link substance release at Don Toliver's recent Manchester concert to robbery attempts
+### S84. Missing boater recovered from Logan Martin Lake
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 10:30 AM
-- Link: https://www.wvtm13.com/article/don-toliver-manchester-concert-robbery-probe/74554151
-- Summary: British police said on Friday that the release of an unknown substance during a concert by rapper Don Toliver in Manchester earlier this week is linked to attempts to commit robberies.
+- Published: Sun Nov 29, 11:27 AM
+- Link: https://www.wvtm13.com/article/missing-boater-recovered-from-logan-martin-lake/74557163
+- Summary: Crews conclude search of an Alabama lake after a man fell from a boat early Saturday morning and never resurfaced.
 
-### S92. Sony's dog robot can't do chores but offers "emotional healing"
+### S85. Impact Day: Sunday brings a threat of rain, storms and strong wind
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 9:47 AM
-- Link: https://www.wvtm13.com/article/sony-aibo-robot-dog-companionship/74554146
-- Summary: Aibo robots, which first went on sale in 1999, now have new homes in hospitals and other facilities, bringing solace and smiles to patients and staff.
-
-### S93. USPS proposes higher shipping fees for 2027: What to know
-- Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 9:46 AM
-- Link: https://www.wvtm13.com/article/usps-proposes-higher-shipping-fees-for-2027-what-to-know/74553702
-- Summary: Shipping your holiday packages could cost more next year.
-
-### S94. Impact Day: Sunday brings a threat of rain, storms and strong wind
-- Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 9:46 AM
+- Published: Sun Nov 29, 10:35 AM
 - Link: https://www.wvtm13.com/article/alabama-weather-forecast-iron-bowl-rain-storms-sunday/74543976
 - Summary: A stormy setup brings strong wind gusts and heavy thunderstorms Sunday
 
-### S95. All of the Cyber Monday deals we found are at record low prices
+### S86. Airstrikes in Myanmar kill more than 70 people, opposition groups say
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 9:00 AM
-- Link: https://www.wvtm13.com/article/best-amazon-cyber-monday-deals-2026/74553821
-- Summary: Not sure which Amazon Cyber Monday deals are worth it? We found the ones hitting all-time-low prices.
+- Published: Sun Nov 29, 10:24 AM
+- Link: https://www.wvtm13.com/article/airstrikes-myanmar-killings-opposition-party/74556964
+- Summary: The attacks were the latest in a series of frequent and deadly strikes targeting armed pro-democracy and ethnic groups, often resulting in civilian deaths and injuries.
 
-### S96. How good is that Amazon Cyber Monday deal? Use our tool to find out
+### S87. Ex-husband of '1000-Lb. Sisters' reality star arrested on child abuse charges
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 9:00 AM
-- Link: https://www.wvtm13.com/article/amazon-cyber-monday-deal-checker/74554046
-- Summary: Not every Cyber Monday deal is a bargain. This checker helps shoppers see if Amazon prices are really the lowest of the year or just good enough.
+- Published: Sun Nov 29, 10:15 AM
+- Link: https://www.wvtm13.com/article/ex-husband-tlc-reality-star-arrested-child-abuse-charges/74556824
+- Summary: The ex-husband of "1000-Lb. Sisters" star Amy Slaton is facing several charges after officials said he was arrested for child abuse.
 
-### S97. A complete guide to the best Black Friday, Cyber Monday deals and sales
+### S88. Deadly Russian attacks in Ukraine: Moscow says its downed over 1,000 drones again
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 8:59 AM
+- Published: Sun Nov 29, 10:09 AM
+- Link: https://www.wvtm13.com/article/deadky-russian-attacks-ukraine-moscow-drone-strikes/74556183
+- Summary: Russia and Ukraine have escalated their aerial strikes in recent months even as they engage in U.S.-mediated talks to end the war that began with Moscow’s full-scale invasion of its neighbor nearly five years ago.
+
+### S89. At least 90 aftershocks felt after preliminary 5.0 earthquake strikes Southern California
+- Outlet: WVTM 13 (via WVTM 13)
+- Published: Sun Nov 29, 9:31 AM
+- Link: https://www.wvtm13.com/article/california-earthquake-offshore-thanksgiving-weekend/74554630
+- Summary: Los Angeles-area residents felt another jolt at a preliminary 4.5 magnitude after an earlier 5.0 quake recorded initially brought strong shaking to the area.
+
+### S90. Cyber Monday sales are starting up. Here's what you need to know
+- Outlet: WVTM 13 (via WVTM 13)
+- Published: Sun Nov 29, 9:12 AM
 - Link: https://www.wvtm13.com/article/black-friday-2026-deals-guide/74541635
 - Summary: Shoppers can save big this Black Friday weekend. Use our full guide to help you find the best deals.
 
-### S98. The CDC stays quiet on flu as an early season catches many Americans off-guard
+### S91. Doorbell camera video captures moment fire truck flips onto side while responding to call
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 8:56 AM
-- Link: https://www.wvtm13.com/article/cdc-quiet-flu-season-many-americans-off-guard/74525066
-- Summary: The CDC has been quiet about pushing flu vaccines under Secretary Robert F. Kennedy Jr., but the organization still officially recommends them.
+- Published: Sun Nov 29, 9:10 AM
+- Link: https://www.wvtm13.com/article/doorbell-video-fire-truck-crashes-flips-on-side/74556758
+- Summary: Doorbell camera video captured the moment a fire truck crashed and flipped onto its side while it was responding to a fire call on Thanksgiving morning in Weymouth, Massachusetts.
 
-### S99. OpenAI countersues Apple in ongoing trade secrets fight
+### S92. U.S. Coast Guard: Boater rescued after spending 2 days stranded at sea
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 8:55 AM
-- Link: https://www.wvtm13.com/article/openai-countersues-apple-trade-secrets-fight/74554049
-- Summary: OpenAI countersued Apple on Friday, accusing it of “unlawful, tortious, and unfair business practices.” It’s the latest move in an ongoing fight over trade secrets related to the two companies’ competing efforts to build artificial intelligence-enabled gadgets.
+- Published: Sun Nov 29, 8:34 AM
+- Link: https://www.wvtm13.com/article/coast-guard-brings-boater-safely-ashore-pelican-harbor/74556670
+- Summary: A U.S. Coast Guard crew in Miami, Florida, assisted a stranded mariner near Pelican Harbor after he reported being stranded aboard his anchored 38-foot sailboat for two days.
 
-### S100. Food bank demand increases as SNAP enrollment declines under Trump administration, Feeding America says
+### S93. Congress returns from Thanksgiving recess with little time to prevent government shutdown
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 8:31 AM
-- Link: https://www.wvtm13.com/article/food-bank-demand-increases-trump-administration/74553731
-- Summary: SNAP enrollment has declined by millions of people since President Donald Trump signed a law tightening eligibility.
+- Published: Sun Nov 29, 7:50 AM
+- Link: https://www.wvtm13.com/article/congress-thanksgiving-recess-little-time-government-shutdown/74556373
+- Summary: Congress returns from its Thanksgiving recess this week with little time left to prevent a government shutdown.
 
-### S101. An explosion at a school in eastern Afghanistan kills 7, wounds more than 90
+### S94. France's election rules bar big spenders like Musk, can derail maverick runs for presidency
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 7:35 AM
-- Link: https://www.wvtm13.com/article/afghanistan-school-explosion/74553577
-- Summary: An explosion at a school in the eastern Afghan province of Kunar Saturday killed seven people and wounded more than 90, the province’s culture and information director said.
+- Published: Sun Nov 29, 7:36 AM
+- Link: https://www.wvtm13.com/article/frances-election-bar-big-spender-presidency/74556567
+- Summary: There are no Elon Musk-like billionaire bankrollers in the race to succeed Emmanuel Macron as president of France.
 
-### S102. Cyber Monday shoppers get fresh record-low deals in latest round of doorbusters
+### S95. Cyber Monday shoppers get fresh record-low deals on stocking stuffers
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 7:14 AM
+- Published: Sun Nov 29, 7:23 AM
 - Link: https://www.wvtm13.com/article/amazon-cyber-monday-deals-best-price-ever/74553755
 - Summary: Cyber Monday shoppers get fresh record-low deals in latest round of doorbusters.
 
-### S103. 7 wounded in shooting at Kentucky birthday party, police say
+### S96. Video captures kitten being pulled from car engine compartment: 'She popped out'
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 6:15 AM
-- Link: https://www.wvtm13.com/article/louisville-shooting-clifton-heights-mellwood-avenue/74553578
-- Summary: Seven people, including two teens, were wounded in a shooting at a Kentucky birthday party, authorities said.
+- Published: Sun Nov 29, 6:53 AM
+- Link: https://www.wvtm13.com/article/video-kitten-pulled-car-engine-compartment/74556468
+- Summary: A family pulled into an Arizona fire department after hearing a strange noise from under the hood of their vehicle, leading officials to conduct an unexpected rescue.
 
-### S104. NFL player honors late hippo Fiona with special cleats
+### S97. VIDEO: Wine bottles crash to the floor during California earthquake, aftershocks
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 6:15 AM
-- Link: https://www.wvtm13.com/article/cincinnati-bengals-fiona-my-cause-my-cleats/74553592
-- Summary: Cincinnati Bengals linebacker Barrett Carter is honoring Fiona in a special way when he takes the field on Sunday.
+- Published: Sun Nov 29, 6:33 AM
+- Link: https://www.wvtm13.com/article/video-wine-bottles-fall-southern-california-earthquake-aftershocks/74556257
+- Summary: Several wine bottles fell from the shelves and crashed to the ground at a grocery store in Southern California as multiple communities were rattled by a preliminary magnitude 5.0 earthquake early Saturday.
 
-### S105. Cult leader found guilty of manslaughter of over 100 followers asked to starve to meet Jesus
+### S98. Voters in Switzerland consider easing weapons export rules in a test of country's neutrality
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 5:27 AM
-- Link: https://www.wvtm13.com/article/paul-mackenzie-cult-leader-guilty-manslaughter/74553549
-- Summary: Cult leader Paul Mackenzie was found guilty of the manslaughter of 123 of his followers, the latest in a series of convictions against him for the deaths of hundreds of his followers.
+- Published: Sun Nov 29, 6:15 AM
+- Link: https://www.wvtm13.com/article/switzerland-weapons-export-rules-test-neutrality/74556427
+- Summary: Voters in Switzerland are deciding whether to ease the rich Alpine country's strict rules on the export of weaponry, seen as a test of vaunted Swiss neutrality.
 
-### S106. Fiery Thanksgiving home explosion caught on camera
+### S99. Taiwan votes to end 'nuclear-free homeland' policy and reopen door to nuclear power use
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Sat Nov 28, 5:16 AM
-- Link: https://www.wvtm13.com/article/minnesota-thanskgiving-home-explosion/74553521
-- Summary: A Thanksgiving Day explosion destroyed a home in Minnesota, and damaged several nearby houses. A neighbor’s security camera captured the blast.
+- Published: Sun Nov 29, 5:27 AM
+- Link: https://www.wvtm13.com/article/taiwan-end-nuclear-free-homeland-policy-nuclear-power/74556321
+- Summary: A majority of Taiwan residents who voted in Saturday’s local elections chose to abandon a policy that phased out the island's nuclear power plants, a change that the opposition Nationalist Party has said will boost the economy.
 
-### S107. Woman, niece escape Shelby County Thanksgiving apartment fire
+### S100. Israel's Netanyahu and Eisenkot meet to discuss forming unity government
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Nov 27, 10:46 PM
-- Link: https://www.wvtm13.com/article/alabama-shelby-county-birmingham-apartment-fire-inverness/74552939
-- Summary: A Thanksgiving visit nearly turned tragic when a fire broke out at Inverness Cliffs apartments. Sabrina Roper and her niece faced a terrifying choice on a second-floor balcony. Now, Roper says she’s grateful they both made it out.
+- Published: Sun Nov 29, 5:06 AM
+- Link: https://www.wvtm13.com/article/israels-netanyahu-eisenkot-discuss-unity-government/74556296
+- Summary: Israel's Prime Minister Benjamin Netanyahu and opposition leader Gadi Eisenkot met to discuss forming a unity government on Sunday morning.
 
-### S108. VIDEO: Massive basking shark spotted in a Massachusetts harbor, surprising residents
+### S101. These fraud schemes were the costliest for consumers 60 and older
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Nov 27, 10:27 PM
-- Link: https://www.wvtm13.com/article/massive-basking-shark-spotted-quincy-massachusetts/74552947
-- Summary: A massive basking shark surprised residents after showing up near a marshy area in ﻿Massachusetts
+- Published: Sun Nov 29, 5:00 AM
+- Link: https://www.wvtm13.com/article/older-americans-lost-3-billion-to-fraud/74456596
+- Summary: Older adults lost five times more to fraud in 2025 than they did in 2020, with investment scams causing the biggest losses.
+
+### S102. BW Recommends | November 29, 2026
+- Outlet: Birmingham Watch (via Birmingham Watch)
+- Published: Sun Nov 29, 12:28 AM
+- Link: https://birminghamwatch.org/2026/11/29/bw-recommends-november-29-2026/
+- Summary: News and features you might have missed this week from around the region. The post BW Recommends | November 29, 2026 appeared first on BirminghamWatch .
 
 ## Upcoming events and public meetings (city calendars and agendas — dates may be the event date or the posting date; open the link to confirm)
 
-### S109. City Council Regular Meeting Agenda (PDF)
+### S103. City Council Regular Meeting Agenda (PDF)
 - Outlet: Chelsea council agendas (via Chelsea council agendas)
 - Published: Wed Nov 25, 5:16 PM
 - Link: https://www.cityofchelsea.com/AgendaCenter/PreviousVersions/412
 - Summary: City Council Regular Meeting Agenda (PDF)
 
-### S110. Planning Commission Regular Meeting Agenda (PDF)
+### S104. Planning Commission Regular Meeting Agenda (PDF)
 - Outlet: Chelsea council agendas (via Chelsea council agendas)
 - Published: Wed Nov 25, 10:20 AM
 - Link: https://www.cityofchelsea.com/AgendaCenter/PreviousVersions/405
 - Summary: Planning Commission Regular Meeting Agenda (PDF) Update: Minutes added or updated
 
-### S111. November 9, 2026 Shelby County Commission Meeting
+### S105. November 9, 2026 Shelby County Commission Meeting
 - Outlet: Shelby County agendas (via Shelby County agendas)
 - Published: Wed Nov 25, 3:21 PM
 - Link: https://www.shelbyal.com/AgendaCenter/PreviousVersions/742
 - Summary: November 9, 2026 Shelby County Commission Meeting Update: Minutes added or updated
 
 ## Feed health
-- ✅ Hoover Sun: 0 kept
-- ✅ 280 Living: 0 kept
-- ✅ Shelby County Reporter: 3 kept
-- ✅ Village Living: 0 kept
-- ✅ Vestavia Voice: 0 kept
-- ✅ The Homewood Star: 0 kept
+- ✅ Hoover Sun: 3 kept
+- ✅ 280 Living: 2 kept
+- ✅ Shelby County Reporter: 2 kept
+- ✅ Village Living: 2 kept
+- ✅ Vestavia Voice: 2 kept
+- ✅ The Homewood Star: 2 kept
 - ✅ City of Homewood: 0 kept
 - ✅ City of Vestavia Hills: 0 kept
 - ✅ Hoover public meetings: 0 kept
@@ -689,17 +653,17 @@ Collected 11:41 AM CT · 108 news stories from the last 28 hours, plus 3 upcomin
 - ✅ Pelham city meetings: 0 kept
 - ✅ Chelsea council agendas: 2 kept
 - ✅ Shelby County agendas: 1 kept
-- ✅ Google News: Hoover: 8 kept
-- ✅ Google News: Shelby County: 4 kept
-- ✅ Google News: Pelham/Alabaster/Helena: 8 kept
-- ✅ Google News: Oak Mountain/280: 2 kept
+- ❌ Google News: Hoover: couldn't load (HTTPError)
+- ✅ Google News: Shelby County: 1 kept
+- ✅ Google News: Pelham/Alabaster/Helena: 4 kept
+- ✅ Google News: Oak Mountain/280: 1 kept
 - ✅ Google News: Vestavia/Mountain Brook: 5 kept
-- ⚠️ Google News: local schools: feed returned nothing
-- ✅ WBRC Fox 6: 19 kept
+- ✅ Google News: local schools: 0 kept
+- ✅ WBRC Fox 6: 20 kept
 - ✅ AL.com: 25 kept
-- ✅ CBS 42: 15 kept
+- ✅ CBS 42: 13 kept
 - ✅ WVTM 13: 19 kept
 - ✅ Bham Now: 0 kept
-- ✅ Birmingham Watch: 0 kept
+- ✅ Birmingham Watch: 1 kept
 - ✅ Birmingham Times: 0 kept
 - ⚠️ BirminghamMommy: feed returned nothing
