@@ -1,987 +1,915 @@
-# Carpool Line news digest — Friday, December 04, 2026
-Collected 12:12 PM CT · 162 news stories from the last 28 hours, plus 1 upcoming events and agenda items
+# Carpool Line news digest — Saturday, December 05, 2026
+Collected 12:15 PM CT · 149 news stories from the last 28 hours, plus 2 upcoming events and agenda items
 
 ## Tier 1 — Hyperlocal
 
-### S1. Grammy-winning vocal group The Swingles to perform holiday concerts in Hoover
+### S1. Hoover library workshop explores Japanese fabric gift wrapping
 - Outlet: Hoover Sun (via Hoover Sun)
-- Published: Thu Dec 03, 4:06 PM
-- Link: https://hooversun.com/news/grammy-winning-vocal-group-the-swingles-to-perform-holiday-c/
-- Summary: The Swingles will bring their “Together for the Holidays” program to The Library Theatre on Dec. 6, featuring traditional Christmas favorites and jazz-inspired original arrangements.
+- Published: Sat Dec 05, 8:49 AM
+- Link: https://hooversun.com/news/hoover-library-workshop-explores-japanese-fabric-gift-wrappi/
+- Summary: Hoover Public Library will introduce participants to furoshiki, a traditional Japanese fabric-wrapping technique that offers a reusable alternative to conventional gift wrap.
 
-### S2. Hoover open houses December 5-6
+### S2. Hoover zoning board to take up Collier Valley plan Monday
 - Outlet: Hoover Sun (via Hoover Sun)
-- Published: Thu Dec 03, 3:02 PM
-- Link: https://hooversun.com/businesses/hoover-open-houses-december-5-6/
-- Summary: Looking for a home in Hoover? Check out some open houses happening this weekend.
+- Published: Sat Dec 05, 12:00 AM
+- Link: https://hooversun.com/news/hoover-zoning-board-agenda-120426/
+- Summary: The Hoover Planning and Zoning Commission on Monday is set to consider the zoning plan for Collier Valley, a 331-acre mixed-use development proposed in west Hoover.
 
-### S3. Jags stay perfect, Bucs and Jags boys meet Friday
+### S3. Hoover graduate Carrington Graham competing for Teen of the Year
 - Outlet: Hoover Sun (via Hoover Sun)
-- Published: Thu Dec 03, 9:30 AM
-- Link: https://hooversun.com/sports/basketball-update-120326/
-- Summary: Here's an update on Hoover and Spain Park's basketball teams from the last week.
+- Published: Fri Dec 04, 9:20 PM
+- Link: https://hooversun.com/peopleplaces/hoover-grad-teen-of-year-120426/
+- Summary: Carrington Graham, a 2026 Hoover High School graduate now studying abroad in Argentina, is competing in the 2026 Teen of the Year program.
 
-### S4. Oak Mountain program to explore Alabama’s winter birdlife
-- Outlet: 280 Living (via 280 Living)
-- Published: Thu Dec 03, 3:59 PM
-- Link: https://280living.com/news/oak-mountain-program-to-explore-alabama%E2%80%99s-winter-birdlife/
-- Summary: Oak Mountain State Park will host an educational program Dec. 6 exploring Alabama’s winter birds, identification techniques and ways to create bird-friendly backyard habitats.
+### S4. Pelham rebounds with double-digit win over Oak Mountain
+- Outlet: Shelby County Reporter (via Shelby County Reporter)
+- Published: Fri Dec 04, 5:46 PM
+- Link: https://www.shelbycountyreporter.com/sports/pelham-rebounds-with-double-digit-win-over-oak-mountain-7882de10
+- Summary: Pelham cruised to a double-digit win over Oak Mountain thanks to another 26-point performance from Tre Pittman and a near double-double from Nick Vinson.
 
-### S5. Briarwood girls move to 7-0, Chelsea boys edge John Carroll
-- Outlet: 280 Living (via 280 Living)
-- Published: Thu Dec 03, 9:42 AM
-- Link: https://280living.com/sports/basketball-update-120326/
-- Summary: Here's an update of local basketball from the last week.
+### S5. Calera keeps rolling with wins over JAG, Briarwood Christian
+- Outlet: Shelby County Reporter (via Shelby County Reporter)
+- Published: Fri Dec 04, 5:42 PM
+- Link: https://www.shelbycountyreporter.com/sports/calera-keeps-rolling-with-wins-over-jag-briarwood-christian-c677ab17
+- Summary: Calera picked up a pair of double-digit wins over JAG and Briarwood away from home.
 
-### S6. Birmingham Legion FC to host Shootout with Santa at Valley Post
+### S6. Out of the Darkness walk raises more than $55,000 for suicide prevention in Hoover
+- Outlet: Shelby County Reporter (via Shelby County Reporter)
+- Published: Fri Dec 04, 5:35 PM
+- Link: https://www.shelbycountyreporter.com/news/out-of-the-darkness-walk-raises-more-than-55000-for-suicide-prevention-in-hoover-f5a23bd8
+- Summary: The 18th annual Central Alabama Out of the Darkness Community Walk was a huge success, raising $55,000 for suicide prevention and offering attendees to reflect on the importance of mental health.
+
+### S7. Hoover, EBSCO remain at odds over proposed Tattersall Park development
+- Outlet: Shelby County Reporter (via Shelby County Reporter)
+- Published: Fri Dec 04, 5:04 PM
+- Link: https://www.shelbycountyreporter.com/news/hoover-ebsco-remain-at-odds-over-proposed-tattersall-park-development-046dfcb8
+- Summary: A proposed development at Tattersall Park remains in limbo as Hoover city officials and EBSCO continue to disagree over whether the project should include hundreds of additional apartments or place a greater emphasis on amenities for the surrounding community.
+
+### S8. Hoover Met’s ‘12 Days of Gifting’ giveaway brings local businesses into holiday celebration
+- Outlet: Shelby County Reporter (via Shelby County Reporter)
+- Published: Fri Dec 04, 4:40 PM
+- Link: https://www.shelbycountyreporter.com/news/hoover-mets-12-days-of-gifting-giveaway-brings-local-businesses-into-holiday-celebration-5af72257
+- Summary: The Hoover Met Complex is celebrating the holiday season by giving back to the community, one prize at a time.
+
+### S9. Vineyard Family Services seeks community support for two Christmas projects
+- Outlet: Shelby County Reporter (via Shelby County Reporter)
+- Published: Fri Dec 04, 4:11 PM
+- Link: https://www.shelbycountyreporter.com/news/vineyard-family-services-seeks-community-support-for-two-christmas-projects-49ff316b
+- Summary: Vineyard Family Services is asking Shelby County residents to help bring Christmas joy to children and families through two holiday projects supporting people facing difficult circumstances.
+
+### S10. Riverchase Senior Living celebrates new chapter under Alabama-based ownership
+- Outlet: Shelby County Reporter (via Shelby County Reporter)
+- Published: Fri Dec 04, 3:43 PM
+- Link: https://www.shelbycountyreporter.com/news/riverchase-senior-living-celebrates-new-chapter-under-alabama-based-ownership-c4893ccb
+- Summary: Riverchase Senior Living celebrated a new chapter Oct. 13 with a ribbon cutting hosted by the Hoover Area Chamber of Commerce, marking the community’s transition to new ownership under Alabama-based Cavalier Senior Living.
+
+### S11. Six Spain Park football players sign to continue careers at collegiate level
+- Outlet: Shelby County Reporter (via Shelby County Reporter)
+- Published: Fri Dec 04, 3:17 PM
+- Link: https://www.shelbycountyreporter.com/sports/six-spain-park-football-players-sign-to-continue-careers-at-collegiate-level-d64b6707
+- Summary: Six Spain Park High School football players took the next step in their athletic careers this week, signing to continue playing at the collegiate level during a ceremony celebrating their accomplishments and the work of the Jaguars' football program.
+
+### S12. Thompson’s Trent Seaborn named Gatorade Alabama Player of the Year
+- Outlet: Shelby County Reporter (via Shelby County Reporter)
+- Published: Fri Dec 04, 2:49 PM
+- Link: https://www.shelbycountyreporter.com/sports/thompsons-trent-seaborn-named-gatorade-alabama-player-of-the-year-ef472b98
+- Summary: Thompson quarterback Trent Seaborn received the coveted Gatorade Alabama Player of Year award, making him the second recipient in program history alongside Conner Harrell.
+
+### S13. Hoover hosts National Troopers Coalition's annual picnic for first time
+- Outlet: Shelby County Reporter (via Shelby County Reporter)
+- Published: Fri Dec 04, 2:48 PM
+- Link: https://www.shelbycountyreporter.com/news/hoover-hosts-national-troopers-coalitions-annual-picnic-for-first-time-98c9d363
+- Summary: More than 300 active and retired state troopers, state police officers and highway patrol members gathered at the Hoover Metropolitan Complex as Alabama hosted the National Troopers Coalition's annual fall picnic for the first time.
+
+### S14. Columbiana Christmas Parade delayed to Saturday
+- Outlet: Shelby County Reporter (via Shelby County Reporter)
+- Published: Fri Dec 04, 2:36 PM
+- Link: https://www.shelbycountyreporter.com/news/columbiana-christmas-parade-delayed-to-saturday-3521a6f5
+- Summary: The city of Columbiana has delayed its annual Christmas parade and festivities to Saturday.
+
+### S15. Birmingham Legion FC to host Shootout with Santa at Valley Post
 - Outlet: Shelby County Reporter (via Shelby County Reporter)
 - Published: Fri Dec 04, 10:58 AM
 - Link: https://www.shelbycountyreporter.com/news/birmingham-legion-fc-to-host-shootout-with-santa-7e01f746
 - Summary: Birmingham Legion FC will host Shootout with Santa on Saturday, December 12, from 1–4 p.m. at Valley Post, located at 1012 Dunnavant Valley Road.
 
-### S7. Vincent Christmas parade rescheduled to Dec. 11
+### S16. Vincent Christmas parade rescheduled to Dec. 11
 - Outlet: Shelby County Reporter (via Shelby County Reporter)
 - Published: Fri Dec 04, 10:13 AM
 - Link: https://www.shelbycountyreporter.com/news/vincent-christmas-parade-rescheduled-to-dec-11-e4b8bfa9
 - Summary: Originally scheduled for Friday, Dec. 4, the city of Vincent's Christmas parade will now be held Friday, Dec. 11 due to inclement weather.
 
-### S8. Water main break forces eLearning day at Simmons Middle School
+### S17. Water main break forces eLearning day at Simmons Middle School
 - Outlet: Shelby County Reporter (via Shelby County Reporter)
 - Published: Fri Dec 04, 10:04 AM
 - Link: https://www.shelbycountyreporter.com/news/water-main-break-forces-elearning-day-at-simmons-middle-school-2e4ccaaf
 - Summary: A water main break at Simmons Middle School forced the school to close its building Friday, Dec. 4, with students transitioning to an eLearning day.
 
-### S9. Moss Rock Festival draws 3,500 visitors to Hoover for 21st annual celebration
-- Outlet: Shelby County Reporter (via Shelby County Reporter)
-- Published: Thu Dec 03, 9:45 PM
-- Link: https://www.shelbycountyreporter.com/news/moss-rock-festival-draws-3500-visitors-to-hoover-for-21st-annual-celebration-ddb6d949
-- Summary: Art, nature and creativity came together at the Hoover Metropolitan Complex Nov. 7-8 as the 21st annual Moss Rock Festival welcomed approximately 3,500 visitors for a weekend celebrating art, design, environmental awareness and sustainable living.
-
-### S10. Turning Shipment Tracking Events into Exceptions Dispatchers Can Resolve
-- Outlet: Shelby County Reporter (via Shelby County Reporter)
-- Published: Thu Dec 03, 5:33 PM
-- Link: https://www.shelbycountyreporter.com/sponsored-content/turning-shipment-tracking-events-into-exceptions-dispatchers-can-resolve-26a04e75
-- Summary: Logistics companies and logistics businesses running mixed carrier and multimodal networks ...
-
-### S11. A Brief Guide to Prediction Markets in Alabama
-- Outlet: Shelby County Reporter (via Shelby County Reporter)
-- Published: Thu Dec 03, 5:28 PM
-- Link: https://www.shelbycountyreporter.com/sponsored-content/a-brief-guide-to-prediction-markets-in-alabama-5911cbc3
-- Summary: Prediction markets have become massive business in the US in just a few short years.
-
-### S12. Oak Mountain High School celebrates 11 student-athlete signees
-- Outlet: Shelby County Reporter (via Shelby County Reporter)
-- Published: Thu Dec 03, 2:30 PM
-- Link: https://www.shelbycountyreporter.com/sports/oak-mountain-high-school-celebrates-11-new-student-athlete-signees-1f7894f4
-- Summary: On the morning of Dec. 2, Oak Mountain High School boasted 11 new signees, preparing to take their talents to 11 new schools across six different sports.
-
-### S13. Pelham Pre-K students enjoy Halloween trick-or-treat parade through municipal campus
-- Outlet: Shelby County Reporter (via Shelby County Reporter)
-- Published: Thu Dec 03, 12:33 PM
-- Link: https://www.shelbycountyreporter.com/news/pelham-pre-k-students-enjoy-halloween-trick-or-treat-parade-through-municipal-campus-e60405f9
-- Summary: Pelham’s littlest Panthers got a Halloween morning to remember on Friday, Oct. 30, when approximately 75 Pelham City Schools Pre-K students took part in a trick-or-treat mini-parade through the Pelham Municipal Campus.
-
-### S14. ‘Christmas on the Mountain’ set to bring holiday cheer to Indian Springs community
-- Outlet: Shelby County Reporter (via Shelby County Reporter)
-- Published: Thu Dec 03, 12:01 PM
-- Link: https://www.shelbycountyreporter.com/news/christmas-on-the-mountain-set-to-bring-holiday-cheer-to-indian-springs-community-b3791651
-- Summary: On the evening of Dec. 3 from 5-9 p.m., families and individuals alike are invited to spend a festive night out at Heardmont Park, celebrating the Indian Springs and Oak Mountain communities this holiday season.
-
-### S15. Column: Mr. Vance Goes to Homewood
-- Outlet: Shelby County Reporter (via Shelby County Reporter)
-- Published: Thu Dec 03, 11:54 AM
-- Link: https://www.shelbycountyreporter.com/opinion/column-mr-vance-goes-to-homewood-35f6bb3b
-- Summary: JD Vance’s appearance at Samford University was a landmark moment for the Homewood school, fostering discussions about the state of American politics and future of the country as a whole.
-
-### S16. Chelsea holiday tree lighting moved to Dec. 5, announced at council meeting
-- Outlet: Shelby County Reporter (via Shelby County Reporter)
-- Published: Thu Dec 03, 11:16 AM
-- Link: https://www.shelbycountyreporter.com/news/chelsea-holiday-tree-lighting-moved-to-dec-5-announced-at-council-meeting-6c0a6b35
-- Summary: At the Chelsea city council meeting held Dec. 1, Brandy Pate, the city’s director of community engagement announced that the holiday tree lighting would be moved from Dec. 4 to Dec. 5, due to potential inclement weather.
-
-### S17. Birmingham Botanical Gardens to host two-part concrete planter workshop
-- Outlet: Village Living (via Village Living)
-- Published: Thu Dec 03, 3:52 PM
-- Link: https://www.villagelivingonline.com/news/birmingham-botanical-gardens-to-host-two-part-concrete-plant/
-- Summary: Artist Astrid Jerez will lead a two-part workshop at Birmingham Botanical Gardens on Dec. 7-8, teaching participants how to design and cast their own concrete planters.
-
-### S18. Mountain Brook open houses December 5-6
-- Outlet: Village Living (via Village Living)
-- Published: Thu Dec 03, 2:50 PM
-- Link: https://www.villagelivingonline.com/business/mountain-brook-open-houses-december-5-6/
-- Summary: Looking for a home in Mountain Brook? Check out some open houses happening this weekend.
-
-### S19. Spartans rout defending champs, Davis reaches 1,000 points
-- Outlet: Village Living (via Village Living)
-- Published: Thu Dec 03, 9:50 AM
-- Link: https://www.villagelivingonline.com/sports/basketball-update-120326/
-- Summary: Here's an update on Mountain Brook basketball from the last week.
-
-### S20. Vestavia Hills open houses December 5-6
+### S18. Santa to visit Vestavia Hills Library in the Forest Dec. 8
 - Outlet: Vestavia Voice (via Vestavia Voice)
-- Published: Thu Dec 03, 2:43 PM
-- Link: https://vestaviavoice.com/businesses/Vestavia-Hills-open-houses-december-5-6/
-- Summary: Looking for a home in Vestavia Hills? Check out some open houses happening this weekend.
+- Published: Sat Dec 05, 8:43 AM
+- Link: https://vestaviavoice.com/news/santa-to-visit-vestavia-hills-library-in-the-forest-dec-8/
+- Summary: Vestavia Hills Library in the Forest will welcome Santa Claus for an evening of holiday activities, cupcake decorating, games and family photos.
 
-### S21. Rebels take down Minor
+### S19. Vestavia Hills council to weigh longer hemp moratorium, new fire service fee
 - Outlet: Vestavia Voice (via Vestavia Voice)
-- Published: Thu Dec 03, 9:52 AM
-- Link: https://vestaviavoice.com/sports/basketball-update-120326/
-- Summary: Here's an update on Vestavia Hills basketball from the last week.
+- Published: Fri Dec 04, 12:55 PM
+- Link: https://vestaviavoice.com/news/city-council-agenda-120426/
+- Summary: The Vestavia Hills City Council on Monday will take up a one-year extension of its hemp moratorium and a $475 annual fire service fee for homes outside the city.
 
-### S22. Homewood to celebrate Hanukkah with menorah lighting at City Hall
+### S20. Homewood historian Jake Collins to discuss new photographic book at library
 - Outlet: The Homewood Star (via The Homewood Star)
-- Published: Thu Dec 03, 3:44 PM
-- Link: https://thehomewoodstar.com/news/homewood-to-celebrate-hanukkah-with-menorah-lighting-at-city/
-- Summary: Homewood’s annual menorah lighting celebration will feature a ceremonial lighting marking the fourth night of Hanukkah, a live fire performance, traditional Jewish foods and family activities.
+- Published: Sat Dec 05, 8:39 AM
+- Link: https://thehomewoodstar.com/news/homewood-historian-jake-collins-to-discuss-new-photographic-/
+- Summary: Local historian Jake Collins will share the stories behind his new book, “Homewood Past and Present,” during a presentation at Homewood Public Library on Dec. 7.
 
-### S23. Homewood Holly-Days tree lighting postponed to Saturday due to weather concerns
+### S21. Homewood council to take up Dutch Bros vote Monday
 - Outlet: The Homewood Star (via The Homewood Star)
-- Published: Thu Dec 03, 3:26 PM
-- Link: https://thehomewoodstar.com/news/homewood-holly-days-tree-lighting-postponed-to-saturday-due-/
-- Summary: Homewood Rotary Club has moved its Holly-Days Tree Festival lighting ceremony to Saturday, Dec. 5, with 32 decorated Christmas trees, student performances and a visit from Santa at Central Park.
-
-### S24. Outreach Hub changing how it accepts donations
-- Outlet: The Homewood Star (via The Homewood Star)
-- Published: Thu Dec 03, 3:05 PM
-- Link: https://thehomewoodstar.com/news/outreach-hub-changing-how-it-accepts-donations/
-- Summary: Starting Jan. 4, the Outreach Hub Store at Trinity West Homewood will accept donations only during set drop-off hours on Tuesdays and Saturdays.
-
-### S25. Patriots survive Midfield to stay perfect, girls win two more
-- Outlet: The Homewood Star (via The Homewood Star)
-- Published: Thu Dec 03, 9:46 AM
-- Link: https://thehomewoodstar.com/sports/basketball-update-120326/
-- Summary: Here's an update on Homewood basketball from the last week.
+- Published: Sat Dec 05, 7:44 AM
+- Link: https://thehomewoodstar.com/news/city-council-agenda-120426/
+- Summary: The Homewood City Council is set to vote Dec. 7 on buffer and Raleigh Avenue access changes for a Dutch Bros planned on Green Springs Highway.
 
 ## Tier 2 — Local search (Google News)
 
-### S26. Basketball roundup: Late layup lifts Oxford boys past Hoover; Williamson girls roll
-- Outlet: AL.com (via Google News: Hoover)
-- Published: Fri Dec 04, 12:00 PM
-- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxQV1FMTkdad1JQSmpQQzIzOGFWTmU3NHg0MmRJOXZiMmdNN1d6X3JLMm9oVkNfWk14RlBuN3A0S292M3FWMlMxbjMtcnhpcEd3anlnYlBvQ2pQbHU1TmxMSU5RZlJmYThabFFQSlRiTDBwZnVkLU5UZFFYTFJLeEhGOU5KZWQ4bHY2MktQTzR2YnJMZkdOb2hOR0FPNzl5OF95djlHR2t0Z0dORUtOSVZaMGVPa28ydHNFZFh6cg?oc=5
-- Summary: Basketball roundup: Late layup lifts Oxford boys past Hoover; Williamson girls roll &nbsp;&nbsp; AL.com
+### S22. Hoover’s college-bound seniors carry loyalty, production to next level
+- Outlet: WBMA (via Google News: Hoover)
+- Published: Fri Dec 04, 4:34 PM
+- Link: https://news.google.com/rss/articles/CBMiqwFBVV95cUxOREhoOTZMemRYWGJHT1QxTXg5VUJzLWFGaUlXcUJTWnZnWUFaRE1melNBVGFiMUJEN3c2aWU5UzJqRWhKVnBSUzlhYVNOM25XM3F5UzR0WVp4TkFadWg2Y2lwZDhDaXF1TGVXNWlGbW1pRlJjVW9wRWFRYkp4ZnZnbkItREF6R19QeGQwcDJGMmpIaEJwX0VTaU9fM0tiV2Y5dEtSZmtlenZ4bGc?oc=5
+- Summary: Hoover’s college-bound seniors carry loyalty, production to next level &nbsp;&nbsp; WBMA
 
-### S27. Dutch Bros expanding in Alabama with 2 new shops in 2027
-- Outlet: Montgomery Advertiser (via Google News: Hoover)
-- Published: Fri Dec 04, 10:54 AM
-- Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxPVVRva3F1eVBGbkxLZzRrX3FhYW8yM2NyQkYwSXFUNFJzRlJSckxITGJWdVRZcVR5djZWYVgzNDA0SGVrNGZLZFMySU5kVm1abGJFWTAzR1VYbmpScWJ4Zm11ZkIwbXVJVzdXV3RJOVJ0U3VsSTdITjRCTURxeTBlOUJacGZ5NE5RYXV1STRyR294TThnOWNUMXRHcDBUanE0eVJGZkl2VnpPYnZHenotN3QxTlh4aE1tOFR4WllwRXM?oc=5
-- Summary: Dutch Bros expanding in Alabama with 2 new shops in 2027 &nbsp;&nbsp; Montgomery Advertiser
+### S23. Pinson Valley Girls Varsity Basketball @ Spain Park
+- Outlet: MaxPreps (via Google News: Hoover)
+- Published: Sat Dec 05, 6:24 AM
+- Link: https://news.google.com/rss/articles/CBMi0AFBVV95cUxORVR6WmpnNFBmZTUxTERVeXAxcTRGLXBHbWFlb0xub0dodzUxVEpOc2IzMVQtU2pFZXdqWUM3X1VyaDZRTC1aTEluSmx1NnRGTWQya3dNemlVVFZmMW5GSDBSYlpzbFZIWUZhNHBFeHlMR0Z3dEI0Q3ZOTXpJOGluajVIV1V2amprcVFXSkZGaTdBUG5nUi0wVm9TbVBneHNacnFfNjlkTldERGpYWl9NX1N0TFprNnJoT2JsVkI0N2ZZTzJuYlFpc0VBQlFOZzds?oc=5
+- Summary: Pinson Valley Girls Varsity Basketball @ Spain Park &nbsp;&nbsp; MaxPreps
 
-### S28. 29 homes on the market now in Alabama
-- Outlet: The Bama Buzz (via Google News: Hoover)
-- Published: Fri Dec 04, 8:25 AM
-- Link: https://news.google.com/rss/articles/CBMib0FVX3lxTE5HMThDMTRrVDZlRWpabVZ3RUY0YVRBeHVlelI3RmZRNmo5dzdwLV9CRkIxOTEyYXlWUFFhejNrRTBNMy1oLUo5TEZVWjVNZlhxSlhJUXR4Z3lQODNnRDlYSDFkaUlzWDJZMkJfRVh1RQ?oc=5
-- Summary: 29 homes on the market now in Alabama &nbsp;&nbsp; The Bama Buzz
+### S24. Mizzou releases full 2027 baseball schedule
+- Outlet: On3 (via Google News: Hoover)
+- Published: Sat Dec 05, 8:00 AM
+- Link: https://news.google.com/rss/articles/CBMiiwFBVV95cUxQMVQya3BGZ1hhakRGZXFmaVZpSDBmRktvUExGMW81OWNISmREV004c00zQ0hBYmdwOUNKX2lsYmdpdERwM21jVVQxN3pDWktMbzA1NjJqV3NxVV9MdzFGeHJOczU4eU1sb3pYbGtLSGQwWWZYTHpGS3ZIX3pzYUR4SzlCQzR0cWFfVWFv?oc=5
+- Summary: Mizzou releases full 2027 baseball schedule &nbsp;&nbsp; On3
 
-### S29. Signing Day Hoover High School - 12/04/2026 | Live & On Demand
+### S25. Judge orders separate trial for I.C. massage parlor owner
+- Outlet: The Gazette (via Google News: Hoover)
+- Published: Fri Dec 04, 5:52 PM
+- Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxQNml1dGRDbzBldlpkNDBoOU9MN3FkSFJvdmhReUZTNE1LeXhBSkszUVZ5TFcwTi0tRFNjTWcySnowZGRpV3F4UTFlV1NYamdtaENtTnB6RVlHc1hyODhZaVV2eHZYX2NyT2F2VGhaRGtpcnh1Q2lHVUd2OTNGYWI4WWhFYldhck9YRzdNM3NYR3hfMmRpRHdLY0p0dlh4U2xEaGFPOGJWbGxMTlZVR3VUUE12bkJpVUxVVkVBZjF6VXVIV3NSamUyZkI4ZkROLTNHV3E2bFFsMXRCZEFKXzZEa3ZjT2RJc3dMVVc4?oc=5
+- Summary: Judge orders separate trial for I.C. massage parlor owner &nbsp;&nbsp; The Gazette
+
+### S26. Following the future: Which Alabama commits, signees compete for state titles in Week 16?
+- Outlet: 247Sports (via Google News: Hoover)
+- Published: Fri Dec 04, 5:48 PM
+- Link: https://news.google.com/rss/articles/CBMixgFBVV95cUxPX3lhWjJMd19qdFlOeXVjVV9IWjJ0bTRURlBOOHhtUGxVbENub3Z2cGVRTHlDZ0NlbUxIbDZkV1lGbS1nX2VaQjkxVGFjdDhJZ0Nlb1JQMHJEcEhhUzRzckNSS3Z2VEVUWG9RU3ZzUjZHTkhYZXNpY1B6TGFkSWRqbVMwZ3RNdU5oeFpWcXdTd3VJakZHYm1iZFJ2TzVrNlV1NGdmQVlJNlRKZl9GMjFxRXl6Y1h0NzlBNUlzYTF1dndWLU5SSEE?oc=5
+- Summary: Following the future: Which Alabama commits, signees compete for state titles in Week 16? &nbsp;&nbsp; 247Sports
+
+### S27. Spain Park vs Dothan - Boys Varsity Basketball 12/12/2026 | Watch Live & On Demand
 - Outlet: NFHS Network (via Google News: Hoover)
-- Published: Fri Dec 04, 8:01 AM
-- Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxQWnZ3dGdkcFZlRF9vd25sT3V6bEZWTURWVER4U3cxX0x6Z2lXbWFjM2tFV3dKS0h5WHBJU3l4UV9scFhTVFl0WTBZeFZfQ0lkSFUtb3hHOHJ6NktON0dOWjZtNE1LcFhhcDZ2MVo5MDJTZG9iOG5INHkzeTd2bExVdkp1TQ?oc=5
-- Summary: Signing Day Hoover High School - 12/04/2026 | Live & On Demand &nbsp;&nbsp; NFHS Network
+- Published: Fri Dec 04, 3:15 PM
+- Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNakkzSmtsRmdxMW9Kal9NbFUydm5EZUNkZlFTZEREZjk0VWZ4S2lRdEFHUGZ5SEVzNm1QX2NCMVdydGRLSG80aDByQTNGaXpuT0R4aERCcmtRY0NfTzRfLXI0a19tOVl3RENkWGs3OHNtSktNTnd0LXhsRTl0QjVtZ3dGelBvME1q?oc=5
+- Summary: Spain Park vs Dothan - Boys Varsity Basketball 12/12/2026 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
 
-### S30. The Art of Slowing Down
-- Outlet: City Lifestyle (via Google News: Hoover)
-- Published: Thu Dec 03, 9:56 PM
-- Link: https://news.google.com/rss/articles/CBMiakFVX3lxTE1oSTJfdjVCMW9hbGllb1Q0OWduMm1rNXZzWXZoZ3JHcFhJUF9NMkRUVkRRbGNPSmdtaDQ0T2lYdVVwNkdsdzFvMDNOMVp5VVRqSmNEWHVVVks1QkdlTnFwYTNMLXExMXlGbGc?oc=5
-- Summary: The Art of Slowing Down &nbsp;&nbsp; City Lifestyle
+### S28. Riverchase Senior Living celebrates new chapter under Alabam...
+- Outlet: Shelby County Reporter (via Google News: Hoover)
+- Published: Fri Dec 04, 3:51 PM
+- Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxNOFVkZFFQYU9PWEZjTTE3b1F2MGJOTWVUamgzcnNUd0J2MGVma2MwTmk5Q25DZ0JPNFZvS0U2eVV5RVhSeHRDTG5nLWJWYmR1YmlUc1FXZGd1UlFvYTlpOEsyX1lYZ0xvRDRodkMwbEIyZ0NHdUVFby15ZTMyUkNTVGVFMjk2dklXVnE3dmZUbE9UYTRPWVFLSy1vSXJRRkM1MjdYX19hbUVJMDVkMVdwVWFrN1d4WEFfN01kX0pmbnZQaW9UeW53?oc=5
+- Summary: Riverchase Senior Living celebrates new chapter under Alabam... &nbsp;&nbsp; Shelby County Reporter
 
-### S31. Program To Address Chronic Absenteeism | Gas Prices In Alabama
+### S29. Meridian Community College Confirms Death Of Former TCHS Baseball Standout Tate Pettus
 - Outlet: Patch (via Google News: Hoover)
-- Published: Fri Dec 04, 7:58 AM
-- Link: https://news.google.com/rss/articles/CBMilgFBVV95cUxQSmJRVVYwZ0RfbGEwOE1EeXdyZFdSM2dJWnRqMUxlNGpnLUdNLXlSOHpJUDBNN1ZYM2hsWVRHRTRHMzU3NTFSSUNheHEwZERhcXpKd25YMjhhc1EtOV9IZml1WFBZNDRnVUhaVUw5dFRJU3ZqV0RhWlRyRERzNG1xaEFHSWs2eW9qelN1VmVqTGctZTN3LVHSAa8BQVVfeXFMUGlDakt3ZV9KbldhbHNmZmNJanE1YW1lRTRFdUJLTUN6UDJPcEZyWTh2ZVpLNXZHRmwtZG05VnJLOW1BVUsxa09fT1U5VjVQRmk1N29Mc3E5dzhEdFBqRmxZT19ocmk2LXhNWS1nTW5HcXV6YVlsdXB2Z0VpSkpuNHBBR2tsWGlYdEJHeHo3emNnV2x0N3M4aGpaOEFSWjBDZ3Bvb2x0U2RxUEJlN3pycw?oc=5
-- Summary: Program To Address Chronic Absenteeism | Gas Prices In Alabama &nbsp;&nbsp; Patch
+- Published: Fri Dec 04, 2:53 PM
+- Link: https://news.google.com/rss/articles/CBMiswFBVV95cUxQNWZwRDhnSlM1dXNpS19vbGpadDktR2FOODd1X1ZsNHA3NTJFZmNuNFhyWGZFaWJmbTZHZlh4c25tTnRzYWxlOEJXYlhMYlZUanYwb3psNEEybEJkZVI5YjRhcWtJU2Y2NFlCZE9UMlVaQkpGZDFGRERPZDgxa0c5VC1YMUlUeTBxVUlBQ3Z1SUFsNktMVHRzZ3JWb2g1V3F3Yzg1QnFfMWNTc0E3U1VZTjV4QdIB0gFBVV95cUxOYzFESjhoaXhEM1IzMHNmakd5TG8wYjBPSkFpcEIxNjFiQ0VRUDNPTnhwY1ByR2NYWG9tMmJoSHNqenFXc0tkYm9WMWN5eDBNazJheExYM2pHNVNHaFFoTWJjMDBhWFhQOHNBZnRQTGxnRUNyUzRSaDZtY0pBMUdqc1JiZ25GdUVTZjQwc0xqbEl1Z2gwcWRjTFl1NHBUR2J3VEpKd1JLSFlEazFCSXpGXzJMNUxYUzE5UVhsakZLb1BhalNfQWtyWTZXT0dQeFlFR2c?oc=5
+- Summary: Meridian Community College Confirms Death Of Former TCHS Baseball Standout Tate Pettus &nbsp;&nbsp; Patch
 
-### S32. These famous artists from Alabama are hosting their first Christmas market
-- Outlet: AL.com (via Google News: Hoover)
-- Published: Fri Dec 04, 10:15 AM
-- Link: https://news.google.com/rss/articles/CBMivwFBVV95cUxNWktZaHJaeVFQWlM0Y0JxN1N2SmFOaGluZHBIN2hLSWxfbDdwUEluMG5GZUpUbEFzeS1TRTNxUFY0dFgyZlNxYmdzWHdRN0cxZUI3MVBZVGtEVVFNODNEdmxzRUhPMmFzMEk1VnhqRjBqUUE3c2Y4Z2VFbWFhZkUzVHJTeTM1YTI1anpaVFJmOUZxODdjc2NXRHFrOXNCTWktYUl1T2pnQWplcUtjUVg5SUZST3BzU1ZUbUtObnNaaw?oc=5
-- Summary: These famous artists from Alabama are hosting their first Christmas market &nbsp;&nbsp; AL.com
-
-### S33. Prep Basketball: Magnolia to face Texas High, Maumelle at star-studded Hoopfest
-- Outlet: Magnolia Banner News (via Google News: Hoover)
-- Published: Thu Dec 03, 4:00 PM
-- Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxPTXlvUXFSX3U0eHlBSXM1NzdnYjZrUmZLSGh5R2xkMm4tS2ZUR0FsTGdCUXJZbllWRnZ2TTFxVlpvRk41Y3JxU3NGV2Rham1hd0lWTmNZS005Wm1nMkZVNmNxY1k5b0tORVhKT0lfdlJxWS1EajNfUG1LUUNrWGdFR2wyQnlRd0hnbTN2NHVyNDJ5N3dPRVRoZmdNYVA?oc=5
-- Summary: Prep Basketball: Magnolia to face Texas High, Maumelle at star-studded Hoopfest &nbsp;&nbsp; Magnolia Banner News
-
-### S34. ADVA opens new Veterans Service Office in Pelham, expanding access to Shelby County Veterans
+### S30. Yellowhammer News clarifies story on Shelby County Circuit Court Judge Jonathan Spann
 - Outlet: Yellowhammer News (via Google News: Shelby County)
-- Published: Fri Dec 04, 11:30 AM
-- Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxNel85MWwwY0pzdEc0ZEJudTVMQlVqTG1OZnFCNlJVRlFYMW95X0l4WHJDYVJHYzl2cVd4V2ticy1sRWhaLW4zempIY1BfeTVmbEcxLWtFSlo5ZjF4dF9BWTlHNmg3R054V1BzNDJMTHZjcFplbTYxSjB5cTBaWDUwbnI0WFNvZk9ZN1hhSFBaV0hsOFJkelhJdGxlR3otRzhqQlB1X1NQZFBWMVJKaGgtWnVGTlc0RUJPa0Q2T1lR?oc=5
-- Summary: ADVA opens new Veterans Service Office in Pelham, expanding access to Shelby County Veterans &nbsp;&nbsp; Yellowhammer News
+- Published: Fri Dec 04, 5:30 PM
+- Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxQNXg0Q2l3ZE9MYlMzc1gwS0NIQ2c4VGtnS293Vm1pdTB4OXZnV2cyNU04aG01SUhramk5clc3YXB6RFpkQ3NOcVpQX3BDYm4tTFVnbElfSjRTVGx3V2ZwajY3a3VxMTZBbkdmWFFzWGtQaGNVbDBfQ0llbllmdGllT3ZVc0d0UVZ3RmVTRlN0Xzd5TDByWjYxYjN5NjcySjI5OFBDR1Nacl83aTZFTFl6TS1Za1JFUQ?oc=5
+- Summary: Yellowhammer News clarifies story on Shelby County Circuit Court Judge Jonathan Spann &nbsp;&nbsp; Yellowhammer News
 
-### S35. Alabama jail opens $28 million mental health and medical wing
-- Outlet: wvtm (via Google News: Shelby County)
-- Published: Thu Dec 03, 10:27 PM
-- Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxQUS1zMFFUVGNERUlRejZXUmNvdTJOUHFNUG14Q2oxR19mM2RUTWx2RFpONXpGZUtyVlU1QkU2SlYtRmpZYW1xaDdLejJFejR6QzFjTnBqQjdRaG5rSlZIZWFKSmMzLVB5X1BZdGR5YjBlNjRMODlmbUxkSmVjMnlPUTQwZw?oc=5
-- Summary: Alabama jail opens $28 million mental health and medical wing &nbsp;&nbsp; wvtm
-
-### S36. Fenn Church reveals Tuberville visit to property in Newsmax interview…
-- Outlet: 1819 News (via Google News: Shelby County)
-- Published: Fri Dec 04, 5:06 AM
-- Link: https://news.google.com/rss/articles/CBMi4wFBVV95cUxQT1JlVENvTmVFZWlJUmRzMEdXUVdVOV9CbGdVT1pXREI0clBRX0lraVpPOFlGOFM5aHpuaGRVcHpPZnY2Tld5c1RGNmFiRWZWcWxnQ3BIem1fYllUNG1WcFdIWkhxZ3ZvNTRacV8zc0pOM0xZMVFUNWdKTU1mMldTQm9EVldVUFpUQnZzOF9UcV96MHUtOFEzLURsVV8tSkM3b3FpV3ZUdGRVdUtuUVd0VnRoakVydU55WGJBRzZWakloRzFIN0VtUUR1dV9HbFJObTlGSEFkT0loUmtkMWhoNVIzSQ?oc=5
-- Summary: Fenn Church reveals Tuberville visit to property in Newsmax interview… &nbsp;&nbsp; 1819 News
-
-### S37. Shelby County Boys Varsity Basketball @ CCCHS
-- Outlet: MaxPreps (via Google News: Shelby County)
-- Published: Fri Dec 04, 5:09 AM
-- Link: https://news.google.com/rss/articles/CBMi6wFBVV95cUxOQzFpQ0Zoa1Iwbm1sWWpwYXU0dE54Q3FTc05MbzljNDZVX0pNY0s3RDVOd2I0UWRfR09na0NmY2Vxd0d1U01PakVncmRsRm1YOEl2OFd3VlBMcDAyVUU2ZElkeHV0M01RdE91aVBRQkp0YWpxUnhEc2JwaFVZQjJmaWZKRjdkWFlISnY3ZlE1LTlRWXRqWVVweFJpVlBtNEtuNXdobTRZZnJ3dXV5NHJfaDRYMElIbmtycWhHcXRCdGk3MnNqNlpUOGlWYUpqVHJLTWhSX1E1c1JnWFZQLTFOX2N0TW5GbFJ6UGZr?oc=5
-- Summary: Shelby County Boys Varsity Basketball @ CCCHS &nbsp;&nbsp; MaxPreps
-
-### S38. AL House Speaker names lawmakers to legislative leadership posts
-- Outlet: InsuranceNewsNet (via Google News: Shelby County)
-- Published: Fri Dec 04, 6:12 AM
-- Link: https://news.google.com/rss/articles/CBMipAFBVV95cUxPVzdzcTJLaERSc2hrQlpMVG1ITlh3NVJrSHJBZmhObm9maGdjM0otLTZSLW5ZVEg5NnEtd29RN3ZGaHd5RGNlcXN4RzYtemM2Y0FzLWhOOXVPZTJqT3RIUG9CemdNNUlTVE85VmNZb0hoMkVsS2FIM2xFMG5iY1B0ZlgweFhpLUxubXIySWlUck9fRk85LWZSMnlKZEFFdzVTRmdqQQ?oc=5
-- Summary: AL House Speaker names lawmakers to legislative leadership posts &nbsp;&nbsp; InsuranceNewsNet
-
-### S39. Interior Appoints Five Indian Probate Judges to Expedite Cases
-- Outlet: Mirage News (via Google News: Shelby County)
-- Published: Fri Dec 04, 12:03 PM
-- Link: https://news.google.com/rss/articles/CBMiiwFBVV95cUxNaFNPWk51LWFVMndIYWRsV1dGQXRsRjZGM3dwX3Rha21FamI2NlJTbUpuNGhhVndBRWcyYjdDMEg3RzVJYkRFZFhFSDBCNjZoUW5sU1E5WFltUlI2Q1dBZ3d1SHREU0duVzlVZGJyNEgtazZvMHRJZHhzVHFmSTljUjFDMlBXME5vSUpj?oc=5
-- Summary: Interior Appoints Five Indian Probate Judges to Expedite Cases &nbsp;&nbsp; Mirage News
-
-### S40. Softball Live and Upcoming Games - Central High School of Clay County - Lineville, AL
+### S31. Westminster vs Sumiton - Boys Junior Varsity Basketball 01/07/2027 | Live & On Demand
 - Outlet: NFHS Network (via Google News: Shelby County)
-- Published: Thu Dec 03, 3:42 PM
-- Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxQa1hPTk1jejJ6cmltbGhzZUxzQTNpWmJheGhUTVRkb3h0ZnFKb2ViMndOWUZOU3JMQVNsM3p3eHloS056RXpnai0weEg3V0pvbXV2WXVBTkhkOTVIaklKc0hwd3RPVzZWbDBYdGhDclhqZTdzaVlNOFRuMUxKM3J2TnVyb2h2bklFYTcyYmZUVDhQZHRKdy1UbVVBTzF3NkY0bmNIQWpQc2RScTRnSkZ4Ti1QbE0tNEk?oc=5
-- Summary: Softball Live and Upcoming Games - Central High School of Clay County - Lineville, AL &nbsp;&nbsp; NFHS Network
+- Published: Fri Dec 04, 8:46 PM
+- Link: https://news.google.com/rss/articles/CBMihgJBVV95cUxNYVpfdWhrZlJ0Rk5tSGlwOUF6X0JQSzhHblJUQ05MLUNoMkxVRjdzRDBjbFM3WlhYd1Z6TWg5WThYVmhHNEJnM1dEa185VFpibUpwQnVmYTM5YUd0YmxfcElJSldQVFdJd3NweE44UE1PZE9VcWRCVzBlel90LTZjZmJLNnhXTERIVzhIaWZGZHQwTWt4TTJaTEo2aC0yaU85b2ozdTNoQnZYYXpOMEd1TDhKZmFrTWRuemFTRlJtQkplbUh2WWZDdnZ2amlkYmN3dkNubllLTzM0MXEwU0VZaWdHU09zSmVSQWhsdVZ5aDZZMVlQLTUyc0tWcVdOOFl0TmUwdF93?oc=5
+- Summary: Westminster vs Sumiton - Boys Junior Varsity Basketball 01/07/2027 | Live & On Demand &nbsp;&nbsp; NFHS Network
 
-### S41. Live and Upcoming Games - Montevallo High School - Montevallo, AL
+### S32. Steve Flowers: Several Republican statewide candidates turned in impressive performances in the general election
+- Outlet: Yellowhammer News (via Google News: Shelby County)
+- Published: Sat Dec 05, 6:00 AM
+- Link: https://news.google.com/rss/articles/CBMi2AFBVV95cUxNb1QyR0FQMnFGektxZ2ZXV2VOWnR1WUFqWHJTeG94NzBOQU52NlBSTC1XN242U1FWMkJLS21tOUttNU1BZzEyaDZlaS1QV003OU8yZlB6X05sYkI4cXFjZXdCQV9wdmRWdkxCMlZPLUx6TG5Ua3lrODdmT0VzSWowVzU2bUUyaWVyS2RTTjduX1ZKSURrUUluS29aU2ZiWXNuUXEyOVF0U01CWDBRSXFSVFZGMjdMa0w4N054U2VTd0xhemhhSHJPLUJPcFRsYWp2Q0ZHZ0sxd3E?oc=5
+- Summary: Steve Flowers: Several Republican statewide candidates turned in impressive performances in the general election &nbsp;&nbsp; Yellowhammer News
+
+### S33. Marbury vs Stanhope Elmore - Boys Junior Varsity Soccer 03/12/2027 | Watch Live & On Demand
 - Outlet: NFHS Network (via Google News: Shelby County)
-- Published: Thu Dec 03, 3:09 PM
-- Link: https://news.google.com/rss/articles/CBMiekFVX3lxTE5DVHgweDQtbFJDYkJKN01GV2wzdjgtZFNIbTVVRWgzQkJzV1dhQUN0NDMyWGtQdXVUVFpDR2N3VU1BRTV6eFFaT0FVNXdTQm1aYVlUZ0xHcnR4MTJvLXhPMWZ5aDFfRGpYZE1KakVrTF9xU0I4bkZQcmFn?oc=5
-- Summary: Live and Upcoming Games - Montevallo High School - Montevallo, AL &nbsp;&nbsp; NFHS Network
+- Published: Fri Dec 04, 6:12 PM
+- Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxPd0Y3UkJpbVl5d3NyLUctQ2ZfaUdIcDgxSkxuR0c5dHpiNm9aTzNKaGU1Ny04LTNzblh5Tk1wckVFNlZaZTExekYtaG5iSHVRRVVmakJLSnVOT1lENWxZLXNoMW4tVHY3WXd0cUo0eHVCRHViS0dyUzVUY2lYT01CMTR2SXc1UQ?oc=5
+- Summary: Marbury vs Stanhope Elmore - Boys Junior Varsity Soccer 03/12/2027 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
 
-### S42. Pelham Basketball Videos
+### S34. Christmas on the River co-founder Hal Bloom returns as grand marshal more than 50 years after saying yes to a river parade
+- Outlet: Yellowhammer News (via Google News: Shelby County)
+- Published: Fri Dec 04, 12:52 PM
+- Link: https://news.google.com/rss/articles/CBMi5wFBVV95cUxNTFAwMGNiLU5maWM0dXJsalpQSXItMlhhV1pHeGdKc2JVS2VCWnNRSExMQzBVX0w1cmdpMnQxLTF1U1YtZTJnTEc4SXd3aUdtQnJuSTBsalczTUQ4eHpPcm9KY1QzWl9wMkVVc2ZrQ2V0NUhIN3Q2Q2czdzE0UFZCWWxucV9zaGQ4N0pnLWpiRUF6VkQ5QWpCbXluZlVaV2lRNUkydXNBMmFjYUF5WVFFS1I0dkxfSWh1Wm14dWctRVh1YWh2aE85cFI4bTZOMjcwQ3JvOFUwazJSZ1VNd3p4UjczYm5kSHc?oc=5
+- Summary: Christmas on the River co-founder Hal Bloom returns as grand marshal more than 50 years after saying yes to a river parade &nbsp;&nbsp; Yellowhammer News
+
+### S35. UCF football recruiting signing class: Why they earned B grades - Daytona Beach News-Journal
+- Outlet: Google News: Pelham/Alabaster/Helena (via Google News: Pelham/Alabaster/Helena)
+- Published: Sat Dec 05, 9:27 AM
+- Link: https://news.google.com/rss/articles/CBMi3gFBVV95cUxQdHJXaGhfdUhaeC1kajVoUkZienp2cXJHNHBYaEs1T0tkQVB5Q2QxeUxWZVk2UEwyR092Wk56ZFRSNGxVWlNkVG8wY0pWNWtQRGxMb20tM1doUnMzcW9Sb1A5NzhfdnJLbUd2aEdjd1Z6cmxwR24zV0JjRHJ3dDhQN1RHQWpoWG1DTjFKcUMxXzNfSXJZUVJhaEx4MWd0djRnTEhVeHpsS1RLNG45Z2VqTTFLd2dFZ3BrUmZGT2NhQ1lrQVNpckhxbXNvUGVmd0dUTlhraG00bk1oRWpNQlE?oc=5
+- Summary: UCF football recruiting signing class: Why they earned B grades &nbsp;&nbsp; Daytona Beach News-Journal
+
+### S36. William Morris
+- Outlet: Sports Illustrated (via Google News: Pelham/Alabaster/Helena)
+- Published: Sat Dec 05, 1:18 AM
+- Link: https://news.google.com/rss/articles/CBMitgFBVV95cUxNQ0djNkZrQjZRX1ZMZi1SWno0WENMYXJFa09GdGhyeGFsQ212bmRwSWtiX012YXVOVjdUR3R4bVd4dlg3NTlVUlp4dXc1SVBsYU5MNHhNOTBHaXA0UFdMR3lsS1FDZklVNkFxbVV1SGVZUG5OMGIwTURNdlh4RktROVNwamNhTVBpUkExb3pvSVAwY3J5WThydXNiTEx1bnUtOG5meHd0VVRDbFFjTTNUaGJPb0liQQ?oc=5
+- Summary: William Morris &nbsp;&nbsp; Sports Illustrated
+
+### S37. Videos - Thompson Warriors (Alabaster, AL) Basketball
 - Outlet: MaxPreps (via Google News: Pelham/Alabaster/Helena)
-- Published: Fri Dec 04, 7:54 AM
-- Link: https://news.google.com/rss/articles/CBMivAFBVV95cUxPc01sNnJETmdWTTI3NGhMWkZybVNmZkM5Tl9iY01qZERMQVhfZ3NRMnJGSjBmQkJ2VGpOS2QxQ0VkYWZTS0hwaU9KdVF1dnNESlVXVXAwOVk3NG1UbF9Ld0ZicDhoeWVhYVdpMXhSZGJxa0oxXzVSWFFlQURjVVZNM3J3c1FyQzhzMzhvQjRPTlZqeEN5YUpqWm9sUmxRM2lTakhEdFNZVlA5Ym1qaThEVEtTVmRDNTRZNE1BZQ?oc=5
-- Summary: Pelham Basketball Videos &nbsp;&nbsp; MaxPreps
+- Published: Sat Dec 05, 3:10 AM
+- Link: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQzJrM1dsbnNDT2RtUVJqUWhVRklQa09EMWJiWlBPZGRHT1pxc0padjgzN2piOGFlVlRXMjdabDliMHFDNGRqYmNYcTRyYzJGYk5tdVNzbm8wV1Rkal9YZ3luNWlvaEtzd0VGX3FEamlUTVhxZUZzVno0QlZ5a3VpXzNubi1Scm5sOE5LOWx2cE12SkgtYjlBZnNlRXF3TWZJRHRBRnU2UWJycVZYbGJ0Y2NNdUZlcjhUU2wtTGNVdkxxRGM?oc=5
+- Summary: Videos - Thompson Warriors (Alabaster, AL) Basketball &nbsp;&nbsp; MaxPreps
 
-### S43. Tide 4-Star QB signee named Alabama Gatorade Player of the Year
-- Outlet: Touchdown Alabama (via Google News: Pelham/Alabaster/Helena)
-- Published: Fri Dec 04, 9:48 AM
-- Link: https://news.google.com/rss/articles/CBMiogFBVV95cUxNbVV0VV95cnB6eExjQW5hNm5yUU5WXzQ2c014UHJrTEJCMkN3d1FEdFNZQjdhVnVSY3NHN2hxNVVHdUdWSnNlQXMxam9ua2VrdXY1aG1UR0ZEYXl5aV8xSFhkX2hfdWpJNWpEQnNxVnRXZFhUZ19XYmoxYWRickFIcFNEUHo2UmpYZWdoNU04czBTM01CMzdvdEJhTGYwTnU1R1E?oc=5
-- Summary: Tide 4-Star QB signee named Alabama Gatorade Player of the Year &nbsp;&nbsp; Touchdown Alabama
-
-### S44. Soccer Live and Upcoming Games - Pelham High School - Pelham, AL
+### S38. Thompson vs Hartselle - Girls Junior Varsity Soccer 03/16/2027 | Watch Live & On Demand
 - Outlet: NFHS Network (via Google News: Pelham/Alabaster/Helena)
-- Published: Fri Dec 04, 3:08 AM
-- Link: https://news.google.com/rss/articles/CBMigwFBVV95cUxPa2lISUZVbm54dzkwdGN3X251YUJvUkRWVFprUjI3a2E0WG9QUTNKRFNzTTN5ZHd6SmUzN3lRaDYwUlJxYW5rREpaa2lfUGRnNnZGMjBSTktXSjBPc1ZsS1czUzhNeFVETnlCLVJqYlFEamJlb0dkQTdubnVxZnVISGVSTQ?oc=5
-- Summary: Soccer Live and Upcoming Games - Pelham High School - Pelham, AL &nbsp;&nbsp; NFHS Network
+- Published: Sat Dec 05, 5:47 AM
+- Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxNclZSRkxNR1RsdURBZG9nbEZvVDJXNTRpcy1rYXRnWmlPcnZUaE5IMHI3bWVJV3JPeDNaVXB0WmFVR0xjYlhrMlZ4QkFQVXlqWkpPTENRZzAwTUwtZlkxLTdudVRTejNpcEREbllsOEpJMjc4SlVkcmdmYWNYZHJUeWZjNFZFWFdfdXc?oc=5
+- Summary: Thompson vs Hartselle - Girls Junior Varsity Soccer 03/16/2027 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
 
-### S45. Tide quarterback signee named Alabama Gatorade Player of the Year
-- Outlet: Roll Tide Wire (via Google News: Pelham/Alabaster/Helena)
-- Published: Fri Dec 04, 11:15 AM
-- Link: https://news.google.com/rss/articles/CBMi-AFBVV95cUxOZHVHSkhWWk9ja3dwWGRmNXRUMUc4U1NMUUhHbkJ6TDBYQzZ2Vlc0TXprLXVhTUwyOG1XZ2x0WXpSVkEtUXREb0Q4M2V2UXV2alRPTW5SNUhRMGwzaDVlRmFqN1VsbTZSTjNBQU4zLVV5UC1lRE5PeVhmWnVib2k4RWZRWkRfNU1rc0tzUHNkZDBDaVFFWGR5dVJYN2h0YzRkX21yNTgyT0R2SzhYdjFmQTNBb2RSNDlVVUlwdEdqOHpRQm5ScDlVYnNTNGFhOGFvS3oyUWJ1RGZ2dkpIc2haNU5tdk5MYkJ0cmpIN1FGemlSX2tMdmIxaQ?oc=5
-- Summary: Tide quarterback signee named Alabama Gatorade Player of the Year &nbsp;&nbsp; Roll Tide Wire
+### S39. Thompson vs Prattville - Boys Junior Varsity Soccer 04/16/2027 | Watch Live & On Demand
+- Outlet: NFHS Network (via Google News: Pelham/Alabaster/Helena)
+- Published: Fri Dec 04, 11:59 PM
+- Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxORTZra0paSHNFT0ZtdjJvYk1mZ0RCUDBCZzg1UkpqM3h4V29RdGc1N1lDUGNld2lMbXhXMjRDTFRsNnItSjlGcURJZTIyeVU5TUN2VnpTRzlZUVhadjZkckJiSGZzQUFOeUFPeWdXQ1dxMUNUenhJaUxKM3ZxNXd4STI4aW5iQXNTV0E?oc=5
+- Summary: Thompson vs Prattville - Boys Junior Varsity Soccer 04/16/2027 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
 
-### S46. 12 Birmingham-area homes on the market now
-- Outlet: Bham Now (via Google News: Pelham/Alabaster/Helena)
-- Published: Fri Dec 04, 8:21 AM
-- Link: https://news.google.com/rss/articles/CBMif0FVX3lxTE1UV3pkUDlvV09VUDk4YXRsVXhBU252dzdBcEFWSWdXaUU4R3RzN1dMb0E3ckpyWC1OeEYtUklXVUVhaTJISTBQZWxyT2MyaFlBdmxINEM5RGtvMEp3VEhidGZXckEtakFGdWNHcXFoa2VOd3oxRUhHelpWck5fSTA?oc=5
-- Summary: 12 Birmingham-area homes on the market now &nbsp;&nbsp; Bham Now
-
-### S47. New Alabama recreation center and library take shape ahead of summer opening
-- Outlet: wvtm (via Google News: Pelham/Alabaster/Helena)
-- Published: Thu Dec 03, 8:06 PM
-- Link: https://news.google.com/rss/articles/CBMitwFBVV95cUxPbjh4U1E2cnVOcG5BbUdFODBOQUtfbW5KZU9KOGJrcXNHellQQlY5ejAtOXZRby1VWkJkUkNQV3pwRWpIOW9reG43RXVSNklVWmsxeEZ1REozV21NWXcyWUpXd3gyZzlkMG9Sb292a1hGUUxxamlxeEJXZ0ZldTdyRk9RbEtkaWFwOWJ1V05vRzVtajFIV2FrTHZXamQ3X3BoWE94VlJ5dG9yNnNKT3hOVzZYaXg2cDg?oc=5
-- Summary: New Alabama recreation center and library take shape ahead of summer opening &nbsp;&nbsp; wvtm
-
-### S48. South Florida 2030 Football Offers in Alabama
-- Outlet: 247Sports (via Google News: Pelham/Alabaster/Helena)
-- Published: Thu Dec 03, 11:27 PM
-- Link: https://news.google.com/rss/articles/CBMikgFBVV95cUxNSEJYX1VncHdkNU1vSmQ5ZjJ0WFhCMEN1NWZmazJKVVRpMlhfSzF3QU55OE1rSFcwRHF3RFV3WTQ3OE4yc1FTdFBkOUI2TkZCSFc0eUswTWJmcThoZ1JvVzQxMHZBck5tcTBNR0JvQmNXMzVTZDRHOFNXRkRrYUpKWjJEWWRhaDJGTzloQXlrSkRPdw?oc=5
-- Summary: South Florida 2030 Football Offers in Alabama &nbsp;&nbsp; 247Sports
-
-### S49. Pelham Girls Basketball Videos
+### S40. Victory Christian Boys Varsity Basketball @ Indian Springs
 - Outlet: MaxPreps (via Google News: Pelham/Alabaster/Helena)
-- Published: Fri Dec 04, 7:54 AM
-- Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxNQVVtckxIM3lxYUw0TEZGNEJ1NlFXU1FxVk5KS2dEbXFEc0dSYUw1bTV6VGNKS1otdU9rVlFxODFaMkV1Vldvby1lNjdHX21NeUtBcFRLci1LeEUyaFNzX05GVlQ4N0o4bVNWalJYWnJ2T3BoMmp3U0JJa1hXX281SFd5WlB1ZUFOTkZ2TVV4YWRPWXk4YnhRb2I1Z3IwdHlOdV9DV2pETEF6OWd6MzRpYTREY3FtNXBxVFlnVVBvXzZIUnRO?oc=5
-- Summary: Pelham Girls Basketball Videos &nbsp;&nbsp; MaxPreps
+- Published: Sat Dec 05, 7:39 AM
+- Link: https://news.google.com/rss/articles/CBMi4AFBVV95cUxQaExNVnAzU3hYN0pZTHZlWVZyQnRyN3M0MGdPN1d6Qkl2R05wb1M0Vy1BT244azFSd0JDcXZLa0pKYUlBQmZhVDJSc3VTN090RjRkMnVWcW9LRUFHbkxvREdnZnp3VXhvY2c3bFBMc0o5Y281bk52cE8zU2dSQXBXUVZzZ2g3VDZRVFJ6RHBlWXNRRmV3aGk3RzdIM3NMbTR0QkFFc3V5Rm9uanIycmtLa3VCeEVXVzc1ZDJJYUZBd3B2dE1UMnNYQUVkNEMxd0xxeExsdExwdVdWSzB6bWJpQw?oc=5
+- Summary: Victory Christian Boys Varsity Basketball @ Indian Springs &nbsp;&nbsp; MaxPreps
 
-### S50. Videos - Oak Mountain Eagles (Birmingham, AL) Basketball
+### S41. ROTHSTEIN 45: Daily college basketball rankings for 2026-27 season
+- Outlet: 247Sports (via Google News: Pelham/Alabaster/Helena)
+- Published: Sat Dec 05, 12:29 AM
+- Link: https://news.google.com/rss/articles/CBMipgFBVV95cUxOd0dWRXcxQ1pZN21DUFZtSVdZQ2Z0T0VtSVZTZDFDV3JMLXpacDlHbllyTFJQLUpVd2tjT25MNmg3NVc1dFVoSk14Z2JFUzhUTFA5OGJycmRCTEFXNDVxei1Rc1o1bS1IQVlaaWRRbF84OTV4RGtGeXdWbzBLVHBHSS1WZERzWVdwcFU5cDJ3S1JaaTFJd1JZNGdBWnBiMWRNODZuVmJB?oc=5
+- Summary: ROTHSTEIN 45: Daily college basketball rankings for 2026-27 season &nbsp;&nbsp; 247Sports
+
+### S42. Thompson vs Tuscaloosa Co. - Boys Varsity Soccer 04/15/2027 | Watch Live & On Demand
+- Outlet: NFHS Network (via Google News: Pelham/Alabaster/Helena)
+- Published: Fri Dec 04, 11:18 PM
+- Link: https://news.google.com/rss/articles/CBMiigFBVV95cUxPdnp1Tnp3a0JfVjR2SWU1X1cweEZkOW42czNHb0pGazBCcDE2TmUxNkdTRmJzc3JkbjFGbXItazlHNzlLNUk5bXpkWkRodkxRZDBjTzlQX1NMSmJjTDFpWFNBSWJkQW8yeWptMVgtTXFyRFB4QWUwVEJPRXZrN29iVzJWUmgzSWtfaFE?oc=5
+- Summary: Thompson vs Tuscaloosa Co. - Boys Varsity Soccer 04/15/2027 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
+
+### S43. Oak Mountain vs Oak Mountain - Boys Varsity Wrestling 12/05/2026 | Watch Live & On Demand
+- Outlet: NFHS Network (via Google News: Oak Mountain/280)
+- Published: Sat Dec 05, 3:58 AM
+- Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxPU0Y1eVQyeVVrX0lheEllaGlSTko1d0xMVG5qNEVyMmlsWE9laGFLLVZ1bHZaQ0w5aEE5V0tKQ1o3OGZuZ2FYblMtV1pxZ2dxUTV1bWFTX3RCWkpJVmVVdE1saW1GMTM5d0lhUHNWRnRjMzFSUDR4d1Y1dHRJU2N1amJuTk5FZEZDb0tOdXdDUzA?oc=5
+- Summary: Oak Mountain vs Oak Mountain - Boys Varsity Wrestling 12/05/2026 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
+
+### S44. Oak Mountain Boys Varsity Basketball @ Briarwood Christian
 - Outlet: MaxPreps (via Google News: Oak Mountain/280)
-- Published: Fri Dec 04, 7:18 AM
-- Link: https://news.google.com/rss/articles/CBMixwFBVV95cUxPRUtldmw1bW9xNTdkZjRaSmNPUUxlXzhZQmRjLVB3RVd2ZUg2TXY0UTVzeHlRSVdQbWFteU56YXNQOVh2bHZIY05lbVRid0k5RTV5cjhCTlRuYUo1bGZBSXNibGtqcHh0UV9mM1BKUWJhRjU2SzZsbGMxbTg3RUtwY1h4QXlBZkFMT3lQNEZuLXg1TmRpWWRWUUdxRjVybm43d0xCVjVuck9fSWs2NjFUQlhtRzhUdE0zeEhBNGluQ3dCekNzVnFB?oc=5
-- Summary: Videos - Oak Mountain Eagles (Birmingham, AL) Basketball &nbsp;&nbsp; MaxPreps
+- Published: Sat Dec 05, 7:19 AM
+- Link: https://news.google.com/rss/articles/CBMi5wFBVV95cUxQMTFfUE1CSC1tTmRBQkpqS3VaQm1rVGxmTXpRUlpXUTFWSGt2TDY1ZWdZZVIwdjFZSkxxZVNTUXh1SW9MOGpiWFlNTGhxS2hLVFVWeW5LSEdBNzBsYXdqT0M1STRBeU0yaTF4b2pBYnRmOVJpZVBCRUFkeE5qbUh4b043V1VETGttVzNhN1lNRXhWZFdxcTVNcE1RYVVtd0tBTEQwc1BWN3d5dzNMS3J0MUxKb3ZqX0JIWFVqeGxuNHhjVHZQT20xeXhyWk1qcHFocll3Z254djZQVnNCZy0zNzdQb1ZTOGc?oc=5
+- Summary: Oak Mountain Boys Varsity Basketball @ Briarwood Christian &nbsp;&nbsp; MaxPreps
 
-### S51. Basketball Live and Upcoming Games - Westminster School at Oak Mountain - Birmingham, AL
+### S45. Oak Mountain vs Daphne - Girls Varsity Basketball 12/18/2026 | Watch Live & On Demand
 - Outlet: NFHS Network (via Google News: Oak Mountain/280)
-- Published: Thu Dec 03, 3:38 PM
-- Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxPUHM2dWo0OXhWLWxaYTFjdXR0dGdLMlhSeTFIblFzRHh0OHdUaTV5UEIwWk5pNkVoTEVGenhkVDBUOERudFJaaG1ld20xRE1kd0tsUEsyRjVERW9FcFZlQ0VOblRCU0d4aVk1c1owdE5ZWTluSDhzU0trTlJBSUJqRlNYc2V3Tktr?oc=5
-- Summary: Basketball Live and Upcoming Games - Westminster School at Oak Mountain - Birmingham, AL &nbsp;&nbsp; NFHS Network
+- Published: Sat Dec 05, 2:46 AM
+- Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxOYnpKcTNRMzR5YXl0VUpHWDZFOW5MSDFMcVYwUmhPWF8yRGh4R3Azanl2TVp6LUNHYXhDbWNFckRxR0hvbkZBTUVqS2FGWVBpa0tkclY0NkMxSjRHbGVIcjl6Vm4xS2k5UXhsWEVsOC1wSlVLN1RQMjFiMlJHRFBUVTNPbEV5VFlEaUpWeElpUWo?oc=5
+- Summary: Oak Mountain vs Daphne - Girls Varsity Basketball 12/18/2026 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
 
-### S52. WSAOM Girls Varsity Basketball @ Indian Springs
-- Outlet: MaxPreps (via Google News: Oak Mountain/280)
-- Published: Fri Dec 04, 7:38 AM
-- Link: https://news.google.com/rss/articles/CBMigAJBVV95cUxNdmFILXd0cDNrTEE0TGswQWEzUWVZM1ZNU1d1ZzRUOFhPVnRmV3pHeFVSa2h0aGVRQlVNN3V0OHlBZVFUam1LUFNVaVZHdXB6ajZDNUF1anh6c0M0WlhTMllaNWlLeUozZnFoT2NicU9ZTXhmam11X2dEU04tOVQ1cU1oT0N3S0hMNG9OX2JaQWU5aXlRR0xQMV9DRUFTelhwWjY3ZnFHN2dwbm5CNHpnSkFmb2VkNjFXeW1hU3Q4emVpUlZpc2JibUxIS3ZTRENYVVp4d0YtTkN0OFVRQzZ4dUZuaDhRNFlQQWt6dGQ4ZVZ1SFJ1SDZCcFU4YkdzMV9O?oc=5
-- Summary: WSAOM Girls Varsity Basketball @ Indian Springs &nbsp;&nbsp; MaxPreps
-
-### S53. Basketball On Demand Games - Westminster School at Oak Mountain - Birmingham, AL
+### S46. Westminster vs Chelsea - Boys Junior Varsity Basketball 12/08/2026 | Watch Live & On Demand
 - Outlet: NFHS Network (via Google News: Oak Mountain/280)
-- Published: Thu Dec 03, 3:35 PM
-- Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE5NOUJBZlJxWFV5dmdnSkl4TTZjVjM5M19Famt1Y1hLb1hZcDJHY3p1UGJzaUJUV2pNbWg2Ums5Z2d1b1pnX1drZW80OHEwbDJOalBIZERGd2hxeUJ6MGdCNlktck5KX2I0dHU4UDdFTzU2aGV5Qzd4SENCMi1oQQ?oc=5
-- Summary: Basketball On Demand Games - Westminster School at Oak Mountain - Birmingham, AL &nbsp;&nbsp; NFHS Network
+- Published: Fri Dec 04, 9:14 PM
+- Link: https://news.google.com/rss/articles/CBMingFBVV95cUxPQjUtZFZrbXVBVVNWWUgzRXdJUHAzQ3RXNnZId04xQWU1V0NLQU9BMkZkWTBpTEZOVHlmUkhVMDRKOGRLR1ZyQXRseFRta010RndVQ19zbEJ4ckdvdF82YTFGRkQ5TXhyaGxZcUVmLTNFUHF3TnZEdlE0b3A5Uy0talpXTXR6cEVtXzF3Q2tNQjBEYVZZRzJBSTMza0FmZw?oc=5
+- Summary: Westminster vs Chelsea - Boys Junior Varsity Basketball 12/08/2026 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
 
-### S54. Oak Mountain vs Hewitt - Girls Varsity Basketball 01/12/2027 | Live & On Demand
+### S47. Sydney Royal
+- Outlet: Sports Illustrated (via Google News: Oak Mountain/280)
+- Published: Sat Dec 05, 6:07 AM
+- Link: https://news.google.com/rss/articles/CBMixAFBVV95cUxOUE5QMUZQTXRtOEdlSTl5ZlRlTFBxcEdLMF9MMVdSWEJfWHhDQWJ5cTdvVUJtMHFOM3l0cUlvaFp0ajVROG5rOGlaSHAzeWxGY3lIUTVsSzdweThRLU82WUhCNmR0TU4yVlJ2WUlOMDVZakZvNFVHRk94ejEtY0RVNWpvSk9SM0tySGlMcDVqQk1mUnVkTGxmQVQ3RUlic01DV2tmWkp0RFE4R2JnaWRlZl9vZkJqWFgtV0d5Y2VjOTVzU2lC?oc=5
+- Summary: Sydney Royal &nbsp;&nbsp; Sports Illustrated
+
+### S48. Cornerstone vs Westminster - Girls Middle School Basketball 12/07/2026 | Live & On Demand
 - Outlet: NFHS Network (via Google News: Oak Mountain/280)
-- Published: Fri Dec 04, 10:05 AM
-- Link: https://news.google.com/rss/articles/CBMiuAJBVV95cUxPSFR3OHBzN1RteF9TWGlrQ2ZKSjRsVFRkNm4tS1JkLUFFLVMydG4tRXhkZ1ozQlM4bkRDYzdqMl84emNVZ3plNUlFUm9ZY09aSF81X3ZRZU56RG11SzIyVmg4ako1OGJScm5EM20zNEVlYnByMHZwWmJPSUZCTmdDRmtjWFFXUy1XLTBmd080T0pvYkxSYlpyRUExQldGWVNjb29STWtVYUhKOFRDZDc1Q1E1MzY1ZGozZVQ2eUY1b2VJeXpUNzBZeXZrOTIxOFhaR0ZTM1BRM3N1ZUZvOGdvTGF1VVVDWE0wRU5LeEhrZl9zci1EcEFwMDhtbDNLb1R2UDFXTURael82Mk8yTFZaMVp6ZVNVV1JCNEhYd2R5M1JmOHIybDJ6MXNPb2thVlpwMG1BU0JSVzU?oc=5
-- Summary: Oak Mountain vs Hewitt - Girls Varsity Basketball 01/12/2027 | Live & On Demand &nbsp;&nbsp; NFHS Network
+- Published: Sat Dec 05, 3:28 AM
+- Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxNRlZ6SUhVb0NBWVk1Y3EwY2h0RFQ5clRxV1RBd1U0c1BFZHR1N1JTUWRIc05YQ0tHWVpRUjd4NVJ0TFNfQm81NDlud2tqVDhrdmJ2ekJQWGV6QnZLZU0yeXktT3FNOW1KenFGT3dpQU5OTW5SV2N2ZUIwNUFOUmtmZkhwa1MyN3Vi?oc=5
+- Summary: Cornerstone vs Westminster - Girls Middle School Basketball 12/07/2026 | Live & On Demand &nbsp;&nbsp; NFHS Network
 
-### S55. Heritage Chr vs Cornerstone - Girls Varsity Basketball 12/03/2026 | Watch Live & On Demand
+### S49. Jemison vs Westminster - Boys Varsity Basketball 12/18/2026 | Watch Live & On Demand
 - Outlet: NFHS Network (via Google News: Oak Mountain/280)
-- Published: Thu Dec 03, 4:30 PM
-- Link: https://news.google.com/rss/articles/CBMikwFBVV95cUxQVzZ1Y0JpeGVPMUxoMmthRWNRX0FRSk81c2tzY0UwMmNPQ1lId3hkZzQwYTEta29FUkF3bXJHUTdBX1lMWWkycjYycldRUXc2QnJDLURuUTJFb045MmhYbFR1bnY3VUVNRXAyUzVIOTV4UzFLWWYxY0dhbWM3MHlXaWFWQVFOU1pwTmVsMUJYaTVvZzg?oc=5
-- Summary: Heritage Chr vs Cornerstone - Girls Varsity Basketball 12/03/2026 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
+- Published: Fri Dec 04, 6:39 PM
+- Link: https://news.google.com/rss/articles/CBMihgFBVV95cUxOWTVRWFJMRDZLZ256TFRRcFNzejlCX2psQTZ0V2hnZ0ZJeWRiVXcwRnhBazlVYmltdURscV9MLWxWb3NjSy1RWGxYOHZIb3QwbXFaQTVRMl9WWkxvLXp1T3BaZWQ0RnRsQ3BmY3plMkVjRG1PZjhDQnU0SU1GWWhudlRWYk56UQ?oc=5
+- Summary: Jemison vs Westminster - Boys Varsity Basketball 12/18/2026 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
 
-### S56. Federal Realty Buys The Summit for $508 Million
-- Outlet: Wisevoter (via Google News: Oak Mountain/280)
-- Published: Thu Dec 03, 6:38 PM
-- Link: https://news.google.com/rss/articles/CBMingFBVV95cUxQd0NhTm5jS2V1d1pjZFlZcHJnWUpNVzg1OHo2WDI4NXlaX0FkTFNoUmJiQmg3UUVMTVB6bmNScmdVaXY4YmVGbHpNbm1FbVlwRGdXM1hReW1zTEFyQnBpay1vUEhmN2ZaZzlxeldvUUpsOW1ZZVkwWnhMcXRjcFQza1VnZnlwOTJSeEVqcFhXaW4wN1NlZm14dlcxZG5BUQ?oc=5
-- Summary: Federal Realty Buys The Summit for $508 Million &nbsp;&nbsp; Wisevoter
-
-### S57. Mountain Brook boutique Willow 31 closing Dec. 19
+### S50. Alabama’s first Dolby Cinema comes to AMC DINE-IN Vestavia Hills 10
 - Outlet: Bham Now (via Google News: Vestavia/Mountain Brook)
-- Published: Fri Dec 04, 9:43 AM
-- Link: https://news.google.com/rss/articles/CBMihwFBVV95cUxObV9WaC1ZZ1F4VGlkaGU3OU9ZdDZnM1M1bmNxZWFzVmIzbVlaaTdLOHFCTFdHbmFCa2VudGNQNXNoMjFwZWNuaWtfQ2w5eEpOc2tycTg4bVQyVWlQQmEzYURzN0tyM2cxNnE5UDdWZDIyWXFLbmpiTHg5bEtmM3gwRkRDRzVjNXc?oc=5
-- Summary: Mountain Brook boutique Willow 31 closing Dec. 19 &nbsp;&nbsp; Bham Now
+- Published: Fri Dec 04, 1:26 PM
+- Link: https://news.google.com/rss/articles/CBMinwFBVV95cUxPTXo1V21FM3I3ZUctNTNqMm1OeG9HWHR5RmZsaUM1Q1R5d1I2dlh5WGJGaEZnVE9qYThpODhyRVJydVhrZFJWSTduU3FxZHcxWUhtLVpGNVBKY3prQ3JqcmpqSVAzS2ZRZmZKWjI3aGp3d0xQaE5RYktZRzV2TV9lNzE1SHJMZmpXVlQxY3JLMENEWEhjbG1RRS1rUEdES3M?oc=5
+- Summary: Alabama’s first Dolby Cinema comes to AMC DINE-IN Vestavia Hills 10 &nbsp;&nbsp; Bham Now
 
-### S58. Firefighters from 11 departments to spend week training with BRASS in Mountain Brook
-- Outlet: dailydispatch.com (via Google News: Vestavia/Mountain Brook)
-- Published: Fri Dec 04, 8:05 AM
-- Link: https://news.google.com/rss/articles/CBMiyAFBVV95cUxPSFlBUllNb1E5RDFyWmRlYlROSnVvcHNCWDlPMjczYmxnN0dqODdEMHhfTVNOLXFabElTTUgxdUNVbjZ5QjFfTWhZWkZ2VkM0d0psNngyNkZXLTdJNlBBdU53UFBYRElMNFlkOV80LUp5TzJ2aGpwVU84V1J4ZXRILVd6ZF9wZVJWSGxtbmNSa1o1alNaemh1M28wdVQtR0lfdEx3WXNiR3FLRDZGRUFiem9BYnBQMWxURk5GTTg2UWlRWTJ6RzIzRQ?oc=5
-- Summary: Firefighters from 11 departments to spend week training with BRASS in Mountain Brook &nbsp;&nbsp; dailydispatch.com
-
-### S59. Mountain Brook vs Liberty Park - Boys Middle School Basketball 12/03/2026 | Live & On Demand
-- Outlet: NFHS Network (via Google News: Vestavia/Mountain Brook)
-- Published: Thu Dec 03, 4:30 PM
-- Link: https://news.google.com/rss/articles/CBMinAFBVV95cUxQSFE5RjFuaDlwU1BMOVNvaWZyUEUwWEtrcF9NSEJ1ejB3aFl6dm9SSjFrNzlwbGdUT3ZYQlR1dmFBTElEclAzcktFRF80bG1qNkN2cDZUcWRaSzQwcGhxeG8tWDJ4QmJ1V0xxZVJiSTBVQkVXZ2R4V1RWQW9CRkx4bjNFdUdyOE9rbU1fc2M3U3E4azhJUmNWTUVqYTY?oc=5
-- Summary: Mountain Brook vs Liberty Park - Boys Middle School Basketball 12/03/2026 | Live & On Demand &nbsp;&nbsp; NFHS Network
-
-### S60. Alabama Christmas Parades rescheduled: Rain bumps 8 towns
-- Outlet: The Bama Buzz (via Google News: Vestavia/Mountain Brook)
-- Published: Thu Dec 03, 4:14 PM
-- Link: https://news.google.com/rss/articles/CBMiiAFBVV95cUxOV005SFA3VXhkTlp5QmNWM1M4LUdOM2hTaElqNC1MVW9CSUNqdENGOU1EU3JXSG1ocDRsV2ZLOUwzWWFmbFN1VlpmaHhpbkEycFVIX2h6cHBIeld2TVloZnJ1eDhNMEhuOFdFR21LZ2R6RGNwQVVldGlSUk5DZmxOQk8xcXIxUUxD?oc=5
-- Summary: Alabama Christmas Parades rescheduled: Rain bumps 8 towns &nbsp;&nbsp; The Bama Buzz
-
-### S61. Mountain Brook Girls Varsity Basketball @ Hartselle
+### S51. Homewood Boys Varsity Basketball @ Vestavia Hills
 - Outlet: MaxPreps (via Google News: Vestavia/Mountain Brook)
-- Published: Fri Dec 04, 7:54 AM
-- Link: https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd0RBb0R4cHF1Z05OZ1hCemMwS2NmWlJGWkN1R1JmUFd2YU1jNjRVTm9IVWUtMi00c2pXYzRHZEF6Vlk4cjNmbmFRUVdSZDF6dllvU2EzLVRBS1RwSVE4a1lJb1BiMFUxOXBJRmgxS2hpSzlDeXVsOXl3UDVvMXEyRm00dk82a21fZ1pCaDltdFZuYldUdzhhUlhuVDhGY2NDVk9lV0FoWFZ4SzlwLVFhbm1CV1JEMzU3RnJBUGxUMkVZNXZ6MkN5Ri1EbUFWZHk1T0oyaw?oc=5
-- Summary: Mountain Brook Girls Varsity Basketball @ Hartselle &nbsp;&nbsp; MaxPreps
+- Published: Sat Dec 05, 7:28 AM
+- Link: https://news.google.com/rss/articles/CBMivgFBVV95cUxNMUE1ekxjTXFTQVBjdGtTNHhtT0Y3ajh4YWJCMERkMmdXSnp2SXhQLTU2N2JKay1Pc29SSWgyYW14V0R6N1RDRlB5UGdXazYtNFY2SHR4OV9HVlNrUlB2U1pscVVIOG5PSzRER21fMlJOQjhMNDNwQzNKajBvZGtaUTJYdzJIYXdKM3pnSXQ0SHFvVEQ3QXlGN0RHdFZxeHlZT29KWlZNb2JRVlc3UDFXUnA4RzA0eElWNThaWjhB?oc=5
+- Summary: Homewood Boys Varsity Basketball @ Vestavia Hills &nbsp;&nbsp; MaxPreps
 
-### S62. Live and Upcoming Games - Bragg Middle School - Gardendale, AL
+### S52. Vestavia Hills vs Hewitt - Boys Varsity Wrestling 01/05/2027 | Watch Live & On Demand
 - Outlet: NFHS Network (via Google News: Vestavia/Mountain Brook)
-- Published: Fri Dec 04, 8:27 AM
-- Link: https://news.google.com/rss/articles/CBMifkFVX3lxTE53TUl1Skx1VEc1d1RiZHJjZkxPMk5Lc041al9WOUpXNHNIa1pUOGlUNVlxb3NiSnczNEg4bTM4S1FNazBmcEZ5YjZteHk0bTd5T2QyWjg5Nkt4R0pkdnhxYmJqbFVzM0NwUU9LajBXcWQ5Y2dYemlrc19XNWpSQQ?oc=5
-- Summary: Live and Upcoming Games - Bragg Middle School - Gardendale, AL &nbsp;&nbsp; NFHS Network
+- Published: Fri Dec 04, 9:37 PM
+- Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxOVzctX1JlYnctSDcwTmlQYWlfbDkxZWdMMWtDdy0xdFNvZEZzNUsxY1FUbjBVUUc5RVNWMDJqM05QZk1Ram00bmlvNFRMLUg3WnY2TVFfOFF0UVNYVDBFUzd4M1dIMkV4V1ZPeGFQcGtUQnNrdVlxaEs2R1JrZEtUYzdldjItR29nRzUxNWI0N2tQdU9WMzdpcA?oc=5
+- Summary: Vestavia Hills vs Hewitt - Boys Varsity Wrestling 01/05/2027 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
 
-### S63. Gardendale vs Vestavia Hills - Boys Junior Varsity Soccer 04/16/2027 | Watch Live & On Demand
+### S53. Liberty Park vs Mountain Brook - Boys Middle School Basketball 01/14/2027 | Live & On Demand
 - Outlet: NFHS Network (via Google News: Vestavia/Mountain Brook)
-- Published: Thu Dec 03, 5:53 PM
-- Link: https://news.google.com/rss/articles/CBMijgFBVV95cUxONDE4OVZraE13MFdEX0dpZlR6THNrUVRtYzZ2T1NxRjRtT0pNcHB3b1AzY2pDWEJWYWdsUFFMTkNTSXpQY0ZQWjBnOFlBVm9maEZxb2ltbFpQcmh4S0tULTUySVU1SDg0TFVMUHItVE53QnNLVksxSWViTWhrT0VWNjVsbV8tYXNUaXNYeGZB?oc=5
-- Summary: Gardendale vs Vestavia Hills - Boys Junior Varsity Soccer 04/16/2027 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
+- Published: Fri Dec 04, 8:20 PM
+- Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxQY0t4T0Jpeko2akIxSENwZ2lJdW82eG1TVjBxdmhxMGlwTW10dHEzbmR3Z243RXcxZWdQRmw1N256V0FnWk5fZzBqWGlEVGxQcURTbXQ2WUNIaG52akVZNzllWG5DNVZrSW15WjdnaDhzMi1qMDZrWW5DSGRXZ1lXRk5kQTNZNDVoaFppRENpYUtjTGNkcVFfNw?oc=5
+- Summary: Liberty Park vs Mountain Brook - Boys Middle School Basketball 01/14/2027 | Live & On Demand &nbsp;&nbsp; NFHS Network
 
-### S64. Soccer On Demand Games - James Clemens High School - Madison, AL
+### S54. Holiday plans at Mountain Brook's Hotel Wildemont—breakfast with Santa to New Year's Eve
+- Outlet: Bham Now (via Google News: Vestavia/Mountain Brook)
+- Published: Fri Dec 04, 3:58 PM
+- Link: https://news.google.com/rss/articles/CBMifkFVX3lxTFBkRGFxYjBWZEhtMUFuNUJyTjJsandlQ0h1OUNlZHdMcllmNFlOcUZQanJZejQ1Uy1nSXV6U2VNN1RKbjhFM19lZHlkSjVqQi13cVZFMDVzcmk1NnJxZjZucHYzV1F3TEdRakJ6TGhmb3ZkV2IwOUVWQTlER3lLdw?oc=5
+- Summary: Holiday plans at Mountain Brook's Hotel Wildemont—breakfast with Santa to New Year's Eve &nbsp;&nbsp; Bham Now
+
+### S55. Mountain Brook vs Mountain Brook - Boys Varsity Wrestling 12/12/2026 | Watch Live & On Demand
 - Outlet: NFHS Network (via Google News: Vestavia/Mountain Brook)
-- Published: Thu Dec 03, 4:15 PM
-- Link: https://news.google.com/rss/articles/CBMieEFVX3lxTE9WTGhodnA4QmlaVU1SczBLRXo4UG44V0NXWmp3VFJvbzJkSFVNdGhaOTJGVVdsVS1qYVBrWDFDVnJRUlpSNE5JZFBIVk93NjRncTR3TTNNQ3drR1lGYnVkVHBuNnFBeXdvNXZfRTVFZUVRVVozVUhicQ?oc=5
-- Summary: Soccer On Demand Games - James Clemens High School - Madison, AL &nbsp;&nbsp; NFHS Network
+- Published: Fri Dec 04, 8:45 PM
+- Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxQbld5U0RFMHlyak5CbGtUcHJNXy14U3lQVEVLaVdQVEltN0hidGZLOGpoSmpONVpwRTU4eDcwTW8waGJ3bk40OWZ1MGFOZHVWckQ5dkY4T0xOQ1luVllVN3I3YzVvNG1TM1NPak4yY2VYS29saVRIazYtVVdVYUJ2SExzLVBqR3lJMngwYkRURFNZVUFjWm5CLQ?oc=5
+- Summary: Mountain Brook vs Mountain Brook - Boys Varsity Wrestling 12/12/2026 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
 
-### S65. MSCS oversight board votes to hire firm for legal counsel, requests more money from state
-- Outlet: Daily Memphian (via Google News: local schools)
-- Published: Thu Dec 03, 2:20 PM
-- Link: https://news.google.com/rss/articles/CBMiowFBVV95cUxQeXp2UDhRYlo1VlVteVF3bW5HUG5qQV9SWFU3aGc2MkJiY2wzWDNCd3RNcTBkdHBJLU5HNTJBb3J6UFJTbXdmZDhFMFBYM3NIeHR0OXdSN3dYbzEwRUprdkQ2NXpubUNuTHUwc2plb1ZTYUN6ZnBuZFh4N05keWk4SS1TRkM0MlVqd28ySjU2ai1nbUt4MFl1LVVqRTVmWGJQUzdB?oc=5
-- Summary: MSCS oversight board votes to hire firm for legal counsel, requests more money from state &nbsp;&nbsp; Daily Memphian
+### S56. Pizitz MS vs Oak Mountain - Boys Middle School Basketball 12/10/2026 | Watch Live & On Demand
+- Outlet: NFHS Network (via Google News: Vestavia/Mountain Brook)
+- Published: Sat Dec 05, 1:38 AM
+- Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxPZ1VKcnZsSHl4cGVOMmlUS2VrOTI1eXllYmZTVlN0VEFzdGp2Z0xrQVE4eW1PSlI0c0g0aDg4NG1XbGtaWF8wOS1uT0Vnc2FEZk1pX1dOenRNRU52d00yYWdjRHRxUmZvZUhtOUV5Vjh5RFRFY0NsRFA0eXpvRnRCYWdFbHJsbXdJUzVNZWRqeGhuZUJUck52Rw?oc=5
+- Summary: Pizitz MS vs Oak Mountain - Boys Middle School Basketball 12/10/2026 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
 
-### S66. Judge keeps pause on MSCS oversight board in place; next hearing set for Dec. 29
-- Outlet: Action News 5 (via Google News: local schools)
-- Published: Thu Dec 03, 5:42 PM
-- Link: https://news.google.com/rss/articles/CBMiwAFBVV95cUxNZmI0UUZic3NDRENaNWRDNGh1cmFtdWlPSkhnelhmNXVYRWNqYl9lVEpmZFh3UjdUUzdlcndlM1JXUU5hTHRuN1hrUmZRd2NRS0ZHZTBUbEE4RlNmTlVBbHlFcVF4YUxudWFNRk94bC1WTGZaQnNkNDQxMzZFUmVMaUNRTjQ2QS1iTTRGcVQ2UVVubjlmUTJiREMzUVFzZE5NaFRuaXpEYURMZGZsNnJvcUh0U3IxX0cxNm55d3RsdXfSAcABQVVfeXFMTWZiNFFGYnNzQ0RDWjVkQzRodXJhbXVpT0pIZ3pYZjV1WEVjamJfZVRKZmRYd1I3VFM3ZXJ3ZTNSV1FOYUx0bjdYa1JmUXdjUUtGR2UwVGxBOEZTZk5VQWx5RXFReGFMbnVhTUZPeGwtVkxmWkJzZDQ0MTM2RVJlTGlDUU40NkEtYk00RnFUNlFVbm45ZlEyYkRDM1FRc2ROTWhUbml6RGFETGRmbDZyb3FIdFNyMV9HMTZueXd0bHV3?oc=5
-- Summary: Judge keeps pause on MSCS oversight board in place; next hearing set for Dec. 29 &nbsp;&nbsp; Action News 5
-
-### S67. In latest ruling, MSCS takeover remains paused
-- Outlet: Daily Memphian (via Google News: local schools)
-- Published: Thu Dec 03, 2:44 PM
-- Link: https://news.google.com/rss/articles/CBMimAFBVV95cUxPSXFRUFJyZzdOeVpQUWR1LU82RWotTlJuX09uZXRvbUdZX3M5WUxaQV9WeUk5S3NycWZqdnpNQ3lvSzRUVzdCMmNMTUxzUm9YMkp0UmszeXFmU1BSLTBDejJIcHdaYmQ1SGFQSEpUOWtBdVZFck9qSlI1VGN1SHlYSGxJcVkzcWk5T3dVVzE4RS1oYkIybHAzbg?oc=5
-- Summary: In latest ruling, MSCS takeover remains paused &nbsp;&nbsp; Daily Memphian
+### S57. Albertville vs Vestavia Hills - Girls Varsity Basketball 12/21/2026 | Watch Live & On Demand
+- Outlet: NFHS Network (via Google News: Vestavia/Mountain Brook)
+- Published: Fri Dec 04, 6:29 PM
+- Link: https://news.google.com/rss/articles/CBMikAFBVV95cUxNa3VCbFlKNkNCTUJyeEJjYkZkM1RZd2k5QjhqVEZtU1E0Sjh6ZjlteWNIdDdzMnNUZjZQWjlqcFMtRjV3ZDZ3cFBhTERUQ0xqRng0ektLNzlYSVJnb2dwMkhzNjRxTU14UXZvXy03R0h6RTJGUHBPWEhaaTI3dkVkY0VRMm9RMHVhNlZndDUxM0Q?oc=5
+- Summary: Albertville vs Vestavia Hills - Girls Varsity Basketball 12/21/2026 | Watch Live & On Demand &nbsp;&nbsp; NFHS Network
 
 ## Tier 3 — Birmingham metro (use only with a clear local angle)
 
-### S68. Birmingham teacher charged with sex crime involving formerly missing 13-year-old boy, DA says
+### S58. Man accused of secretly recording hundreds of men in public restrooms, including airports and gas stations
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Dec 04, 12:06 PM
-- Link: https://www.wbrc.com/2026/12/04/birmingham-teacher-charged-with-sex-crime-involving-formerly-missing-13-year-old-boy-da-says/
-- Summary: A Birmingham City Schools teacher, Kera Rychelle Dudley, has been charged with traveling to meet a child for sex. She’s been placed on administrative leave.
+- Published: Sat Dec 05, 11:38 AM
+- Link: https://www.wbrc.com/2026/12/05/man-accused-secretly-recording-hundreds-men-public-restrooms-including-airports-gas-stations/
+- Summary: An Arizona man is accussed of secretly recording men in several bathroom stalls.
 
-### S69. Man unexpectedly dies hours after eating cheesesteak, report says
+### S59. Clay County woman charged in death of 2-year-old infant
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Dec 04, 11:39 AM
-- Link: https://www.wbrc.com/2026/12/04/man-unexpectedly-dies-hours-after-eating-cheesesteak-report-says/
-- Summary: The man, who was in his 30s, died from suspected alpha-gal syndrome, marking the second reported U.S. death linked to the condition, according to a letter published in the New England Journal of Medicine.
+- Published: Sat Dec 05, 11:07 AM
+- Link: https://www.wbrc.com/2026/12/05/clay-county-woman-charged-death-2-year-old-infant/
+- Summary: The child’s mother was identified as a suspect and arrested on capital murder charges.
 
-### S70. 12-year-old born without limbs uses adaptive hunting gear to bag his first 8-point buck
+### S60. Private school finance director accused of stealing $1 million, spending it on home repairs and vacations
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Dec 04, 11:30 AM
-- Link: https://www.wbrc.com/2026/12/04/12-year-old-born-without-limbs-uses-adaptive-hunting-gear-bag-his-first-8-point-buck/
-- Summary: A 12-year-old boy born with a rare condition that left him without all four limbs shot an eight-point buck using adaptive hunting gear.
+- Published: Sat Dec 05, 11:02 AM
+- Link: https://www.wbrc.com/2026/12/05/private-school-finance-director-accused-stealing-1-million-spending-it-home-repairs-vacations/
+- Summary: Justin Camp, 44, was arrested Wednesday, Dec. 2 and charged with one count of theft over $1 million, one count of continuing financial crimes enterprise and four counts of financial institution fraud.
 
-### S71. Former ‘90 Day Fiancé’ cast member arrested in death of her infant child
+### S61. Cincinnati Zoo hosts celebration of life for Fiona the hippo
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Dec 04, 10:44 AM
-- Link: https://www.wbrc.com/2026/12/04/former-90-day-fianc-cast-member-arrested-death-her-infant-child/
-- Summary: A former “90 Day Fiancé” cast member has been charged with reckless homicide in connection with the death of her 5-month-old child.
+- Published: Sat Dec 05, 10:53 AM
+- Link: https://www.wbrc.com/2026/12/05/cincinnati-zoo-hosts-celebration-life-fiona-hippo/
+- Summary: The Cincinnati Zoo and Botanical Garden is hosting a celebration of life for Fiona on Saturday. The beloved hippo died on Nov. 19 after ingesting a zoo visitor’s hat that accidentally entered her habitat.
 
-### S72. Pizza restaurant told kitchen needed ‘thorough cleaning’ had lowest score in November
+### S62. Remains found in 2024 identified as man who vanished while moving out of apartment
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Dec 04, 10:28 AM
-- Link: https://www.wbrc.com/2026/12/04/pizza-restaurant-told-kitchen-needed-thorough-cleaning-had-lowest-score-november/
-- Summary: Thirteen food establishments fell below health and safety standards in November, with scores ranging from 71 at Little Caesars on Avenue W in Birmingham to 84 at Chicken Salad Chick in Riverchase Village and Otoro Hibachi in Hoover.
+- Published: Sat Dec 05, 8:14 AM
+- Link: https://www.wbrc.com/2026/12/05/remains-found-2024-identified-man-who-vanished-while-moving-out-apartment/
+- Summary: Human remains found in 2024 have been identified as belonging to a Florida man who vanished while moving out of his apartment, authorities said.
 
-### S73. Man arrested in east Birmingham homicide investigation
+### S63. First Alert Weather: Patchy, dense fog Saturday morning; severe storms likely Sunday
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Dec 04, 10:11 AM
-- Link: https://www.wbrc.com/2026/12/03/man-arrested-east-birmingham-homicide-investigation/
-- Summary: At this time, details are limited.
+- Published: Sat Dec 05, 8:01 AM
+- Link: https://www.wbrc.com/2026/12/05/first-alert-weather-patchy-dense-fog-saturday-morning-severe-storms-likely-sunday/
+- Summary: Visibility of a quarter of a mile or less is possible this morning.
 
-### S74. Creations Galore and Moore: Cookie Butter Brownie Pie
+### S64. Father urges gun safety after family says son accidentally shot self on FaceTime
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Dec 04, 9:25 AM
-- Link: https://www.wbrc.com/2026/12/04/creations-galore-moore-cookie-butter-brownie-pie/
-- Summary: Nedra Moore with Creations Galore and Moore joined Good Day Alabama with this delicious recipe for Cookie Butter Brownie Pie.
+- Published: Sat Dec 05, 4:27 AM
+- Link: https://www.wbrc.com/2026/12/05/father-urges-gun-safety-after-family-says-son-accidentally-shot-self-facetime/
+- Summary: An Alaska man is sharing a message after a 19-year-old son's accidental shooting.
 
-### S75. Questions to ask before you fill a prescription
+### S65. Couple arrested after neighbors call deputies about child locked out in freezing weather
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Dec 04, 8:40 AM
-- Link: https://www.wbrc.com/2026/12/04/questions-ask-before-you-fill-prescription/
-- Summary: A Model N survey of 1,000 U.S. adults ages 25 and older found 46% don't always know a prescription's cost before the pharmacy. Here is what to ask.
+- Published: Sat Dec 05, 12:33 AM
+- Link: https://www.wbrc.com/2026/12/05/couple-arrested-after-neighbors-call-deputies-about-child-locked-out-freezing-weather/
+- Summary: Jade Marie Smart, 34, and Tyler Wayne Smart, 33, were booked into the Cass County Jail and charged with child neglect.
 
-### S76. First Alert Weather Day: Tracking strong to severe storms Friday, threat increases Sunday
+### S66. National Weather Service urges safety kit checks ahead of Sunday storms
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Dec 04, 7:50 AM
-- Link: https://www.wbrc.com/2026/12/04/first-alert-weather-day-tracking-strong-severe-storms-friday-threat-increases-sunday/
-- Summary: After a potential break in the activity late this morning, we’ll be watching for another round of storms this afternoon and evening.
+- Published: Fri Dec 04, 11:20 PM
+- Link: https://www.wbrc.com/2026/12/05/national-weather-service-urges-safety-kit-checks-ahead-sunday-storms/
+- Summary: The WBRC First Alert Weather team says Alabama residents should prepare weather kits ahead of Sunday.
 
-### S77. County board apologizes after 2,567 omitted early ballots change Ohio House race outcome
+### S67. Parker Thundering Herd win 2nd AHSAA football championship in 3 years
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Dec 04, 1:20 AM
-- Link: https://www.wbrc.com/2026/12/04/county-board-apologizes-after-2567-omitted-early-ballots-change-ohio-house-race-outcome/
-- Summary: The Lucas County Board of Elections officially began the recount for the Ohio House District 44 race on Thursday morning.
+- Published: Fri Dec 04, 10:53 PM
+- Link: https://www.wbrc.com/2026/12/05/parker-thundering-herd-win-2nd-ahsaa-football-championship-3-years/
+- Summary: The Thundering Herd defeated Hillcrest Friday night in Mobile to win the Class 5A football championship.
 
-### S78. Sheriff: Woman dead after apparent attack by dogs she was hired to watch on Thanksgiving
+### S68. Man, woman accused of abusing 2 children in Walker County
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Fri Dec 04, 12:05 AM
-- Link: https://www.wbrc.com/2026/12/04/sheriff-woman-dead-after-apparent-attack-by-dogs-she-was-hired-watch-thanksgiving/
-- Summary: The owners were cited for not having the dogs licensed or vaccinated.
+- Published: Fri Dec 04, 10:19 PM
+- Link: https://www.wbrc.com/2026/12/05/man-woman-accused-abusing-2-children-walker-county/
+- Summary: Chyna Dodd and Taz Beatley are both charged with aggravated child abuse and chemical endangerment of a child.
 
-### S79. President Trump and first lady light National Christmas Tree
+### S69. City of Birmingham seeking help in identifying possible brownfield sites
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Thu Dec 03, 10:57 PM
-- Link: https://www.wbrc.com/2026/12/04/president-trump-first-lady-light-national-christmas-tree/
-- Summary: President Donald Trump and first lady Melania Trump took part in the National Christmas Tree lighting in Washington on Thursday night.
+- Published: Fri Dec 04, 10:17 PM
+- Link: https://www.wbrc.com/2026/12/05/city-birmingham-seeking-help-identifying-possible-brownfield-sites/
+- Summary: Birmingham neighbors weighed in on a new EPA-funded program to assess and potentially redevelop abandoned properties that may be contaminated.
 
-### S80. On Your Side Safety Check: Experts share ways to manage severe weather anxiety
+### S70. UAB doctor says ‘natural GLP-1’ supplements differ from prescription weight loss drugs
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Thu Dec 03, 10:32 PM
-- Link: https://www.wbrc.com/2026/12/04/your-side-safety-check-experts-share-ways-manage-severe-weather-anxiety/
-- Summary: Severe weather can be just as tough on your nerves as it is on your home.
+- Published: Fri Dec 04, 9:53 PM
+- Link: https://www.wbrc.com/2026/12/05/uab-doctor-says-natural-glp-1-supplements-differ-prescription-weight-loss-drugs/
+- Summary: Supplements marketed online as “natural Ozempic” or “GLP-1 boosters” do not work like prescription weight loss drugs, according to a doctor who runs clinical trials on those medications.
 
-### S81. Birmingham Police ask for help locating missing 60-year-old
+### S71. Calera to begin offering free rides for to city Senior Center for those 55+
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Thu Dec 03, 10:23 PM
-- Link: https://www.wbrc.com/2026/12/04/birmingham-police-ask-help-locating-missing-60-year-old/
-- Summary: If you have any information, you are asked to contact Birmingham Police at 205-328-9311.
+- Published: Fri Dec 04, 9:12 PM
+- Link: https://www.wbrc.com/2026/12/05/calera-begin-offering-free-rides-city-senior-center-those-55/
+- Summary: City officials said bus routes begin Monday, Dec. 14.
 
-### S82. Propane cylinder thefts reported at Center Point grocery store, gas stations
+### S72. ‘This is a gut punch’: Father accused of killing his fiancée and their 5 children in house fire
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Thu Dec 03, 10:08 PM
-- Link: https://www.wbrc.com/2026/12/04/propane-cylinder-thefts-reported-center-point-grocery-store-gas-stations/
-- Summary: Local Birmingham business victim in string of robberies.
+- Published: Fri Dec 04, 7:48 PM
+- Link: https://www.wbrc.com/2026/12/04/this-is-gut-punch-father-accused-killing-his-fiance-their-5-children-house-fire/
+- Summary: An Ohio man who survived a house fire that killed his fiancée and their five children has been charged, authorities said.
 
-### S83. Birmingham Fire and Rescue battle large flames in Smithfield neighborhood
+### S73. Triplets detained by ICE granted authorization to depart voluntarily for Colombia
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Thu Dec 03, 9:55 PM
-- Link: https://www.wbrc.com/2026/12/04/birmingham-fire-rescue-battle-large-flames-smithfield-neighborhood/
-- Summary: Birmingham Fire and Rescue are on the scene of the fire near 3rd Avenue North and 7th Street.
+- Published: Fri Dec 04, 6:46 PM
+- Link: https://www.wbrc.com/2026/12/04/triplets-detained-by-ice-are-granted-authorization-depart-voluntarily-colombia/
+- Summary: The agency confirmed the Manrique-Velásquez brothers were granted voluntary departure.
 
-### S84. Surgery a success for University of Alabama Police K-9
+### S74. Comedian Ali Siddiq bringing ‘Custom Fit’ tour to Alabama
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Thu Dec 03, 9:18 PM
-- Link: https://www.wbrc.com/2026/12/03/surgery-success-university-alabama-police-k-9/
-- Summary: Dr. Ginger Baily at Alberta Veterinary Clinic was able to remove Darel’s spleen with not complications.
+- Published: Fri Dec 04, 6:40 PM
+- Link: https://www.wbrc.com/2026/12/05/comedian-ali-siddiq-bringing-custom-fit-tour-alabama/
+- Summary: Watch his full interview with WBRC Tonight’s Jhas Williams in the story.
 
-### S85. City of Birmingham files new lawsuit challenging Central Alabama Water board
+### S75. Birmingham man accused of abusing young child
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Thu Dec 03, 9:17 PM
-- Link: https://www.wbrc.com/2026/12/04/city-birmingham-files-new-lawsuit-challenging-central-alabama-water-board/
-- Summary: Birmingham filed a new lawsuit challenging the state law that created Central Alabama Water, hours after dismissing a similar case.
+- Published: Fri Dec 04, 6:16 PM
+- Link: https://www.wbrc.com/2026/12/04/birmingham-man-accused-abusing-young-child/
+- Summary: Jeremiah Jacob McCord is charged in Birmingham with two counts of aggravated child abuse involving a child under 6, with complaints filed Thursday in Jefferson County District Court alleging he struck, slammed or shook the child and failed to provide proper nutrition or seek medical care.
 
-### S86. They got engaged after meeting on Facebook. He says he lost $52,000 in an alleged scam
+### S76. 3 restaurants, including shop with gnats in yogurt, return to compliance
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Thu Dec 03, 7:26 PM
-- Link: https://www.wbrc.com/2026/12/04/they-got-engaged-after-meeting-facebook-he-says-he-lost-52000-an-alleged-scam/
-- Summary: A Kentucky man said he lost more than $52,000 over five years in an alleged romance scam involving a woman he met on Facebook and her mother.
+- Published: Fri Dec 04, 6:15 PM
+- Link: https://www.wbrc.com/2026/12/04/3-restaurants-including-shop-with-gnats-yogurt-return-compliance/
+- Summary: Five Jefferson County food establishments scored below 85 in inspections conducted Nov. 23 through Dec. 1, and three that previously scored below 85, including Yogurt Mountain in Gardendale, returned to satisfactory compliance.
 
-### S87. DoorDash customers’ personal information exposed in AI cyberattack, company says
+### S77. Woman accused of rolling victim’s arms in car window, driving off in Bessemer
 - Outlet: WBRC Fox 6 (via WBRC Fox 6)
-- Published: Thu Dec 03, 7:25 PM
-- Link: https://www.wbrc.com/2026/12/04/doordash-customers-personal-information-exposed-ai-cyberattack-company-says/
-- Summary: DoorDash says customers’ personal information was accessed during a recent cybersecurity breach.
+- Published: Fri Dec 04, 6:13 PM
+- Link: https://www.wbrc.com/2026/12/04/woman-accused-rolling-victims-arms-car-window-driving-off-bessemer/
+- Summary: Lasonya Marie Thomas is charged with attempted murder, first-degree robbery and criminal use of defense spray after court records say she rolled a woman's arms up in a car window, drove off with the woman hanging from the vehicle and then shot toward her in Bessemer.
 
-### S88. Diary of a Wimpy Kid’s new Christmas movie is finally streaming today: Here’s where to watch it for free
+### S78. UAB football adds 9 during early signing period
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 12:01 PM
-- Link: https://www.al.com/tv/2026/12/diary-of-a-wimpy-kids-new-christmas-movie-is-finally-streaming-today-heres-where-to-watch-it-for-free.html
-- Summary: "Diary of a Wimpy Kid" has a new Christmas special out today. Here's everything you need to know to watch tonight with your family.
+- Published: Sat Dec 05, 12:07 PM
+- Link: https://www.al.com/sports/2026/12/uab-football-adds-9-during-early-signing-period.html
+- Summary: Blazers are 6-6 heading into potential bowl game
 
-### S89. Netflix renews controversial drama series despite petition demanding its cancellation
+### S79. Country music fans heartbroken: 4 groups you won’t see again after 2026
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 12:00 PM
-- Link: https://www.al.com/life/2026/12/netflix-renews-controversial-drama-series-despite-petition-demanding-its-cancellation.html
-- Summary: A new Netflix show soared to the top of its global TV rankings, but thousands of people have called for it to be removed from the platform
+- Published: Sat Dec 05, 12:00 PM
+- Link: https://www.al.com/life/2026/12/country-music-fans-heartbroken-4-groups-you-wont-see-again-after-2026.html
+- Summary: These groups said goodbye in 2026.
 
-### S90. Basketball roundup: Late layup lifts Oxford boys past Hoover
+### S80. How to watch Georgia vs. Texas in SEC championship game for free today
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 12:00 PM
-- Link: https://www.al.com/sports/2026/12/basketball-roundup-late-layup-lifts-oxford-boys-past-hoover-williamson-girls-roll.html
-- Summary: Check out the high-school basketball highlights from across Alabama this week.
+- Published: Sat Dec 05, 12:00 PM
+- Link: https://www.al.com/tv/2026/12/how-to-watch-georgia-vs-texas-in-sec-championship-game-for-free-today.html
+- Summary: No. 1 Georgia faces No. 3 Texas at Mercedes-Benz Stadium in Atlanta. Kickoff is at 4 p.m. ET on ABC, with free streaming options available.
 
-### S91. US military tightens drinking rules in Japan after misconduct concerns grow
+### S81. These 3 high RTP slots are worth spinning this weekend
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 12:00 PM
-- Link: https://www.al.com/news/2026/12/us-troops-in-japan-face-new-drinking-rules-and-curfews-heres-what-changes.html
-- Summary: U.S. troops in Japan face new drinking restrictions and curfews starting Dec. 7 as military leaders respond to misconduct concerns.
+- Published: Sat Dec 05, 11:30 AM
+- Link: https://www.al.com/casinos/2026/12/these-3-high-rtp-slots-are-worth-spinning-this-weekend.html
+- Summary: Three Christmas-themed online slots with RTPs of 96% or higher are highlighted, each paired with welcome offers from FanDuel, DraftKings and betPARX casinos.
 
-### S92. Buford vs. Grayson: Watch Georgia high school football state semifinal live tonight (12/4/2026)
+### S82. Looking for love? These 3 U.S. cities are the best for singles, study says
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:56 AM
-- Link: https://www.al.com/tv/2026/12/buford-vs-grayson-watch-georgia-high-school-football-state-semifinal-live-tonight-1242026.html
-- Summary: Grayson and Buford meet for second time this season with trip to 7A state title game on the line.
+- Published: Sat Dec 05, 11:00 AM
+- Link: https://www.al.com/news/2026/12/looking-for-love-these-3-us-cities-are-the-best-for-singles-study-says.html
+- Summary: A report found the purported best, and worst, cities for singles in the United States.
 
-### S93. Trump posthumously pardons Alabama-born boxing legend
+### S83. 2 Alabama cities receive $140,000 for neighborhood improvement projects
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:50 AM
-- Link: https://www.al.com/news/2026/12/trump-posthumously-pardons-alabama-born-boxing-legend.html
-- Summary: Trump cited IRS overreach.
+- Published: Sat Dec 05, 10:56 AM
+- Link: https://www.al.com/news/birmingham/2026/12/2-alabama-cities-receive-140000-for-neighborhood-improvement-projects.html
+- Summary: They were among 25 cities selected for a national program supporting resident-led community improvement projects.
 
-### S94. Cast your votes for the top flag football performance from AHSAA championship week
+### S84. Watch USA vs. Mexico Women's third-place match today: Channel, time, preview
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:40 AM
-- Link: https://www.al.com/highschoolsports/2026/12/cast-your-votes-for-the-top-flag-football-performance-from-ahsaa-championship-week.html
-- Summary: Cast your votes for the top flag football performance from championship week in Mobile.
+- Published: Sat Dec 05, 10:47 AM
+- Link: https://www.al.com/tv/2026/12/how-to-watch-usa-vs-mexico-today-time-tv-channel-live-stream-for-the-concacaf-womens-championship-third-place-match.html
+- Summary: The Concacaf Women’s Championship wraps up its third-place match today as the United States takes on Mexico at Shell Energy Stadium in Houston.
 
-### S95. This retro Atari Mini PONG Jr. arcade console is a nod to the original — and it’s on sale at Walmart
+### S85. How to watch Manchester City vs. Brentford streaming live today: Start time, preview
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:39 AM
-- Link: https://www.al.com/shopping/2026/12/this-retro-atari-mini-pong-jr-arcade-console-is-a-nod-to-the-original-and-its-on-sale-at-walmart.html
-- Summary: Looking for a little fun on Christmas? The deal that Walmart has on this throwback Atari Mini PONG Jr. gaming console will bring on those arcade memories and provide some entertainment for the whole family.
+- Published: Sat Dec 05, 10:46 AM
+- Link: https://www.al.com/tv/2026/12/manchester-city-vs-brentford-how-to-stream-todays-english-premier-league-match-live.html
+- Summary: Today’s English Premier League action features Erling Haaland and Manchester City facing off against Brentford in a highly anticipated tilt.
 
-### S96. ‘Ted Lasso’ star reveals split from wife of 10 years, debuts new girlfriend
+### S86. Live updates from Saturday’s Class 3A, 6A football championship games in Mobile
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:34 AM
-- Link: https://www.al.com/life/2026/12/ted-lasso-star-reveals-split-from-wife-of-10-years-debuts-new-girlfriend.html
-- Summary: ‘Ted Lasso’ actor James Lance has split from his wife of 10 years, Kate Quilton, and gone public with his relationship with producer Lavinia Jones Wright.
+- Published: Sat Dec 05, 10:44 AM
+- Link: https://www.al.com/highschoolsports/2026/12/live-updates-from-saturdays-class-3a-6a-football-championship-games-in-mobile.html
+- Summary: Keep up with all of the action from Saturday's state championship games in Mobile.
 
-### S97. Tuberville taps former Alabama Power lobbyist as his ‘point man on the economy’
+### S87. This weekend’s top 5 casino apps for real money
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:30 AM
-- Link: https://www.al.com/politics/2026/12/tuberville-taps-former-alabama-power-lobbyist-as-his-point-man-on-the-economy.html
-- Summary: Tuberville appointed R.B. Walker to lead ADECA and coordinate the state's economic and community development efforts.
+- Published: Sat Dec 05, 10:30 AM
+- Link: https://www.al.com/casinos/2026/12/this-weekends-top-5-casino-apps-for-real-money.html
+- Summary: Five casino apps — Fanatics, BetMGM, Caesars Palace, DraftKings and Hard Rock Bet — stand out this weekend for their game variety, rewards integrations and new player welcome offers.
 
-### S98. School phone bans are spreading. New research finds some surprising effects
+### S88. Virginia man dies in in south Alabama Interstate crash
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:30 AM
-- Link: https://www.al.com/news/2026/12/schools-are-banning-students-phones-new-data-shows-what-happens-next.html
-- Summary: New research offers clues about what happens after schools ban cellphones, with potential changes in learning, behavior and student well-being.
+- Published: Sat Dec 05, 10:28 AM
+- Link: https://www.al.com/news/2026/12/virginia-man-dies-in-in-south-alabama-interstate-crash.html
+- Summary: A 32-year-old Virginia man died after a two-vehicle crash on Interstate 65 near Atmore early Saturday morning.
 
-### S99. NFL, players’ union launch investigation into Jalen Hurts’ care
+### S89. Birmingham-area holiday parades, events postponed as severe weather approaches
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:26 AM
-- Link: https://www.al.com/sports/2026/12/nfl-players-union-launch-independent-investigation-into-handling-of-jalen-hurts-diagnosis.html
-- Summary: The NFL and the NFL Players Association are officially launching an independent investigation into the Philadelphia Eagles' handling of Jalen Hurts' blood clot diagnosis.
+- Published: Sat Dec 05, 10:21 AM
+- Link: https://www.al.com/news/2026/12/birmingham-area-holiday-parades-events-postponed-as-severe-weather-approaches.html
+- Summary: Severe storms are expected Sunday.
 
-### S100. This warm goose down North Face hoodie is $74 off at REI right now, and the colors are gorgeous
+### S90. Polymarket Promo Code AL25BONUS: Get a $25 bonus to trade ACC Championship: Wake Forest vs. Miami
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:21 AM
-- Link: https://www.al.com/shopping/2026/12/this-warm-goose-down-north-face-hoodie-is-74-off-at-rei-right-now-and-the-colors-are-gorgeous.html
-- Summary: Your search for a winter jacket may be over, thanks to this 29% off North Face down hoodie at REI.
+- Published: Sat Dec 05, 10:15 AM
+- Link: https://www.al.com/betting/2026/12/polymarket-promo-code-al25bonus-get-a-25-bonus-to-trade-acc-championship-wake-forest-vs-miami.html
+- Summary: Polymarket promo code AL25BONUS: Get a $25 bonus with a $10 deposit to trade on the ACC Championship between Wake Forest and Miami.
 
-### S101. Alabama’s severe weather threat: When could strong storms hit the state?
+### S91. Kalshi Promo Code AL55: Claim a $55 bonus for ACC Championship: Wake Forest vs. Miami
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:17 AM
-- Link: https://www.al.com/news/2026/12/alabamas-severe-weather-threat-when-could-strong-storms-hit-the-state.html
-- Summary: Damaging winds and a tornado or two will be possible today.
+- Published: Sat Dec 05, 10:15 AM
+- Link: https://www.al.com/betting/2026/12/kalshi-promo-code-al55-claim-a-55-bonus-for-acc-championship-wake-forest-vs-miami.html
+- Summary: Use the Kalshi promo code AL55 to trade $25+ and claim a $55 bonus and trades on any event, including the ACC Championship between Wake Forest and Miami.
 
-### S102. Man who rushed at Ariana Grande charges at another Hollywood star
+### S92. Best prediction market promos: Claim $540 in bonuses for NCAAF conference championships
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:17 AM
-- Link: https://www.al.com/life/2026/12/man-rushes-at-marvel-star-during-interview.html
-- Summary: Chris Hemsworth was rushed at during an ‘Avengers: Doomsday’ event by a man reportedly involved in a similar incident with Ariana Grande last year.
+- Published: Sat Dec 05, 10:00 AM
+- Link: https://www.al.com/betting/2026/12/best-prediction-market-promos-claim-540-in-bonuses-for-ncaaf-conference-championships.html
+- Summary: The top prediction market promos offer up to $540 in bonuses for first-time customers. Sign up now to collect trading credits for today’s five college football conference championships.
 
-### S103. AOC makes big change as 2028 looms: ‘Doing things a little bit differently around here’
+### S93. Dear Annie: My military son takes over my home like he's in enemy territory
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:16 AM
-- Link: https://www.al.com/politics/2026/12/aoc-makes-big-change-as-2028-looms-doing-things-a-little-bit-differently-around-here.html
-- Summary: Another shakeup for lawmaker as she ponders WH run.
+- Published: Sat Dec 05, 10:00 AM
+- Link: https://www.al.com/advice/2026/12/dear-annie-my-military-son-takes-over-my-home-like-hes-in-enemy-territory.html
+- Summary: He doesn’t seem able to transition out of the military culture when he enters my home.
 
-### S104. When does Social Security’s new increase start? Why some people get more money this month
+### S94. Novig Promo Code ALCOM: Get a $50 bonus to trade CFB conference championships today
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:15 AM
-- Link: https://www.al.com/news/2026/12/when-does-social-securitys-new-benefit-increase-start-why-some-people-get-more-money-this-month.html
-- Summary: Social Security payments are made based on the recipient’s date of birth.
+- Published: Sat Dec 05, 10:00 AM
+- Link: https://www.al.com/betting/2026/12/novig-promo-code-alcom-get-a-50-bonus-to-trade-cfb-conference-championships-today.html
+- Summary: Claim the new Novig promo code ALCOM to receive a $50 trading bonus after you make your first $10 deposit ahead of Week 14 CFB.
 
-### S105. Diners ‘abandon ship’ after popular floating restaurant begins to sink
+### S95. Plus500 Promo Code: Trade $10, get $20 cash bonus for CFB conference championships
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:12 AM
-- Link: https://www.al.com/news/2026/12/diners-abandon-ship-after-popular-floating-restaurant-begins-to-sink.html
-- Summary: The Cheese Barge has since been raised from the 3-foot canal and is mostly reopen.
+- Published: Sat Dec 05, 10:00 AM
+- Link: https://www.al.com/betting/2026/12/plus500-promo-code-trade-10-get-20-cash-bonus-for-cfb-conference-championships.html
+- Summary: Claim the Plus500 promo code ALCOM and receive a $20 bonus to trade on Week 14 college football. Use the Plus500 invite code ALCOM and get a $20 cash bonus.
 
-### S106. Ivey announces rollout of Ten Commandments poster for Alabama classrooms
+### S96. NFL teams reportedly eyeing Bill Belichick for 2027 season
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:11 AM
-- Link: https://www.al.com/news/2026/12/ivey-announces-rollout-of-ten-commandments-poster-for-alabama-classrooms.html
-- Summary: Schools will get the display at no cost. A state superintendent-approved design is the only one that satisfies the new law.
+- Published: Sat Dec 05, 9:50 AM
+- Link: https://www.al.com/sports/2026/12/nfl-teams-reportedly-eyeing-bill-belichick-for-2027-season.html
+- Summary: The North Carolina head coach could be headed back to the NFL.
 
-### S107. Major outdoor retailer to close all stores, exit an entire market in coming months
+### S97. Saban calls out Smart, Sark for ‘political bulls--t’
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:06 AM
-- Link: https://www.al.com/life/2026/12/major-outdoor-retailer-to-close-all-stores-exit-an-entire-market-in-coming-months.html
-- Summary: A major American retailer is pulling out of a market it has served for more than 30 years, even as it expands closer to home.
+- Published: Sat Dec 05, 9:46 AM
+- Link: https://www.al.com/alabamafootball/2026/12/nick-saban-calls-out-kirby-smart-steve-sarkisian-for-political-bulls-t.html
+- Summary: The conversation took place during ESPN's "College GameDay."
 
-### S108. A free streaming platform will make its debuts soon
+### S98. ‘Significant’ risk for severe weather Sunday in Alabama
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:04 AM
-- Link: https://www.al.com/news/2026/12/a-free-streaming-platform-will-make-it-debuts-soon.html
-- Summary: BuzzFeed TV will over localized channels, a bunch of movies and series, and more, for free.
+- Published: Sat Dec 05, 9:35 AM
+- Link: https://www.al.com/news/2026/12/significant-risk-for-severe-weather-sunday-weather-service-says.html
+- Summary: Strong tornadoes and damaging winds will be possible.
 
-### S109. Trump’s ‘arrogant’ cabinet member on thin ice with GOP senators
+### S99. Cleburne County vs. Plainview: Watch Alabama high school football state title game live from Mobile
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:01 AM
-- Link: https://www.al.com/politics/2026/12/trumps-arrogant-cabinet-member-on-thin-ice-with-gop-senators-a-hunger-to-remove-that-fella.html
-- Summary: Momentum is growing to oust the high-ranking Trump administration figure.
+- Published: Sat Dec 05, 9:30 AM
+- Link: https://www.al.com/tv/2026/12/cleburne-county-vs-plainview-watch-alabama-high-school-football-state-title-game-live-from-mobile.html
+- Summary: Unbeaten Bears, Tigers meet for Class 3A title and first football state championship in program history.
 
-### S110. Norse pagan group opens Ohio church and draws scrutiny over racial beliefs
+### S100. WWE star Roman Reigns’ cancer battle: ‘Down to the wire, fighting’
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 11:00 AM
-- Link: https://www.al.com/news/2026/12/whites-only-norse-pagan-group-opens-ohio-church-heres-what-it-believes.html
-- Summary: A whites-only Norse pagan group has opened a church near Youngstown, Ohio, drawing scrutiny over its racial beliefs and growing U.S. network.
+- Published: Sat Dec 05, 9:30 AM
+- Link: https://www.al.com/life/2026/12/wwe-star-roman-reigns-cancer-battle-down-to-the-wire-fighting.html
+- Summary: The star has been open about his fight against the disease.
 
-### S111. Pepsi unveils its latest flavor — and it's a dessert
+### S101. Polymarket Promo Code AL25BONUS unlocks a $25 bonus to use on Wake Forest vs. Miami
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 10:55 AM
-- Link: https://www.al.com/news/2026/12/pepsi-is-dropping-a-new-flavor-available-as-soon-as-early-next-year.html
-- Summary: Pepsi is dropping a new flavor and you can get it as soon as February 2027
+- Published: Sat Dec 05, 9:30 AM
+- Link: https://www.al.com/betting/2026/12/polymarket-promo-code-al25bonus-unlocks-a-25-bonus-to-use-on-wake-forest-vs-miami.html
+- Summary: Sign up with Polymarket promo code AL25BONUS and get a first-deposit bonus of $25 after making a first deposit of at least $10.
 
-### S112. Huntsville area commercial property sells for $3.6 million
+### S102. Today’s Kalshi Promo Code AL55 launches a $55 bonus for Wake Forest vs. Miami in ACC title game
 - Outlet: AL.com (via AL.com)
-- Published: Fri Dec 04, 10:54 AM
-- Link: https://www.al.com/news/huntsville/2026/12/huntsville-area-commercial-property-sells-for-36-million.html
-- Summary: The property at 8503 Old Madison Pike is a 10,125-square-foot retail property on a 1.34-acre lot.
+- Published: Sat Dec 05, 9:30 AM
+- Link: https://www.al.com/betting/2026/12/todays-kalshi-promo-code-al55-launches-a-55-bonus-for-wake-forest-vs-miami-in-acc-title-game.html
+- Summary: New users can claim a $55 trading bonus when they sign up with the latest Kalshi promo code AL55 before or during the ACC championship game.
 
-### S113. Mother, stepfather charged with child abuse in Walker County
+### S103. Weather Aware Sunday: Stronger Storms Possible Across Central Alabama, With a Few Strong Tornadoes
+- Outlet: CBS 42 (via CBS 42)
+- Published: Sat Dec 05, 10:45 AM
+- Link: https://www.alabamas42.com/weather-birmingham-forecast/weather-aware-sunday-stronger-storms-possible-across-central-alabama-with-a-few-strong-tornadoes/
+- Summary: Alabama's 42 Weather Live Channel: Weekend Outlook: Saturday will be mostly cloudy, with a few peaks of sun. We will stay unseasonably warm and humid, with a breeze. Highs will be in the mid-70s. You need to be Weather Aware on Sunday, as this next system is forecast to be stronger than Friday's and has [...]
+
+### S104. 1 dead following Lincoln crash
+- Outlet: CBS 42 (via CBS 42)
+- Published: Sat Dec 05, 10:23 AM
+- Link: https://www.alabamas42.com/news/traffic-news/1-dead-following-lincoln-crash/
+- Summary: A person died following a single-vehicle crash in Lincoln on Friday night.
+
+### S105. Army firing squad set to execute Nidal Hasan at Fort Hood
+- Outlet: CBS 42 (via CBS 42)
+- Published: Sat Dec 05, 9:52 AM
+- Link: https://www.alabamas42.com/news/national/army-firing-squad-set-to-execute-nidal-hasan-at-fort-hood/
+- Summary: The U.S. Army is set to execute former Maj. Nidal Hasan by firing squad Saturday at Fort Hood, the same military base where he killed 13 people in an attack on soldiers preparing for deployment in 2009.
+
+### S106. Emergency officials urge residents to prepare ahead of Sunday severe weather threats
+- Outlet: CBS 42 (via CBS 42)
+- Published: Fri Dec 04, 8:04 PM
+- Link: https://www.alabamas42.com/news/emergency-officials-urge-residents-to-prepare-ahead-of-sunday-severe-weather-threats/
+- Summary: JEFFERSON COUNTY, Ala. (WIAT) — With a Level 3 out of 5 enhanced risk for severe weather forecast across Central Alabama on Sunday, Dec. 6, emergency management officials are urging residents to take precautions now — including securing outdoor Christmas decorations. According to the National Weather Service in Birmingham, scattered to numerous severe thunderstorms are expected [...]
+
+### S107. Jax State Wins CUSA Title Over Liberty with Walk Off Field Goal
+- Outlet: CBS 42 (via CBS 42)
+- Published: Sat Dec 05, 8:26 AM
+- Link: https://www.alabamas42.com/sports/ap-sports/jax-state-wins-cusa-title-over-liberty-with-walk-off-field-goal/
+- Summary: LYNCHBURG, Va. (AP) - Garrison Rippa made a 37-yard field goal as time expired to give Jacksonville State a 20-17 victory over No. 22 Liberty in the Conference USA championship game Friday night, dashing the Flames’ playoff hopes. Caden Creel accounted for 244 yards as Jacksonville State (10-3) scored the final 17 points after trailing [...]
+
+### S108. Gov. Kay Ivey lights Capitol Christmas tree for final time
+- Outlet: CBS 42 (via CBS 42)
+- Published: Fri Dec 04, 9:50 PM
+- Link: https://www.alabamas42.com/news/gov-kay-ivey-lights-capitol-christmas-tree-for-final-time/
+- Summary: The Alabama State Capitol Christmas tree is officially lit, with 400,000 lights shining in a ceremony centered on a message of peace, hope and remembrance.
+
+### S109. Trump names Waltz as new White House press secretary
+- Outlet: CBS 42 (via CBS 42)
+- Published: Sat Dec 05, 8:25 AM
+- Link: https://www.alabamas42.com/hill-politics/trump-names-waltz-as-new-white-house-press-secretary/
+- Summary: President Trump said Friday that Mike Waltz, ambassador to the United Nations, will be the next White House press secretary, starting in the new year. “I am pleased to announce that Michael Waltz, our distinguished United States Ambassador to the United Nations, will become White House Press Secretary, one of the most prestigious positions, anywhere [...]
+
+### S110. Iran says it captured unmanned US vessel during military operation
+- Outlet: CBS 42 (via CBS 42)
+- Published: Sat Dec 05, 8:24 AM
+- Link: https://www.alabamas42.com/news/u-s-world/iran-says-it-captured-unmanned-us-vessel-during-military-operation/
+- Summary: The claim comes one day after a U.S. pilot was rescued near the coast of Oman.
+
+### S111. Man shot by ICE agent in San Antonio, police say
+- Outlet: CBS 42 (via CBS 42)
+- Published: Sat Dec 05, 8:24 AM
+- Link: https://www.alabamas42.com/news/national/man-shot-by-ice-agent-in-san-antonio-police-say/
+- Summary: The San Antonio Police Department said someone was shot and injured by an ICE officer Friday.
+
+### S112. Trussville man charged with home repair fraud, building without license
+- Outlet: CBS 42 (via CBS 42)
+- Published: Sat Dec 05, 12:03 PM
+- Link: https://www.alabamas42.com/trussville-tribune/trussville-man-charged-with-home-repair-fraud-building-without-license/
+- Summary: A 57-year-old Trussville man was charged with home repair fraud and four counts of residential building without a license, according to Jefferson County Jail records.
+
+### S113. Irondale posts draft policy on Flock license plate reader cameras
+- Outlet: CBS 42 (via CBS 42)
+- Published: Sat Dec 05, 9:19 AM
+- Link: https://www.alabamas42.com/trussville-tribune/irondale-posts-draft-policy-on-flock-license-plate-reader-cameras/
+- Summary: The City of Irondale has posted a draft policy that would set written limits on how its police use license plate reader cameras, including deleting most data after 30 days and requiring a case number for every search.
+
+### S114. Judge temporarily bars Leeds from enforcing apartment moratorium
+- Outlet: CBS 42 (via CBS 42)
+- Published: Sat Dec 05, 9:06 AM
+- Link: https://www.alabamas42.com/news/judge-temporarily-bars-leeds-from-enforcing-apartment-moratorium/
+- Summary: A Jefferson County Circuit judge has temporarily barred Leeds from enforcing its multifamily housing zoning moratorium against The Grove at Leeds Station, a proposed 144-unit apartment complex, and has ordered the city to accept and review the developer’s building permit and related applications.
+
+### S115. Parker wins 5A title 14-7 over Hillcrest-Tuscaloosa
+- Outlet: CBS 42 (via CBS 42)
+- Published: Fri Dec 04, 10:40 PM
+- Link: https://www.alabamas42.com/sports/local-sports/high-school-sports/parker-wins-5a-title-14-7-over-hillcrest-tuscaloosa/
+- Summary: MOBILE, Ala. (WIAT) — Parker and Hillcrest-Tuscaloosa hadn't met on the football field in more than 23 years before clashing on the state's biggest stage Friday night. Hillcrest entered the 5A championship, its first title game appearance in program history, undefeated at 13-0. Parker won the school's first state championship in 2024 and hadn't lost since [...]
+
+### S116. City of Pelham accepting police chief applications
+- Outlet: CBS 42 (via CBS 42)
+- Published: Fri Dec 04, 7:17 PM
+- Link: https://www.alabamas42.com/news/city-of-pelham-accepting-police-chief-applications/
+- Summary: PELHAM, Ala. (WIAT) – Pelham’s city manager is back on a special assignment following investigation, but the position itself remains in question while the city is actively looking to for a new police chief. The City of Pelham began accepting job application for police chief Thursday. This came for days after Police Chief Ed Delmore [...]
+
+### S117. Birmingham police announce arrest in connection to August homicide
+- Outlet: CBS 42 (via CBS 42)
+- Published: Fri Dec 04, 4:11 PM
+- Link: https://www.alabamas42.com/news/crime/birmingham-police-announce-arrest-in-connection-to-august-homicide/
+- Summary: BIRMINGHAM, Ala. (WIAT) -- Birmingham police announced the arrest of an 18-year-old for his alleged connection to a shooting in August. Quinderion Terry, of Birmingham, was charged with capital murder in connection to the death of 24-year-old Da'Vione Adams. The shooting occurred in the 600 block of Valley Crest Drive on Aug. 5. Terry was [...]
+
+### S118. Forrest Frank coming to Protective Stadium in July 2027
+- Outlet: CBS 42 (via CBS 42)
+- Published: Fri Dec 04, 4:06 PM
+- Link: https://www.alabamas42.com/news/forrest-frank-coming-to-protective-stadium-in-july-2027/
+- Summary: BIRMINGHAM, Ala. (WIAT) -- Forrest Frank is bringing his "The Jesus Generation World Tour" to Birmingham in July. The tour comes to Protective Stadium on July 7 with Phil Wickham and Chris Tomlin. Presale is Dec. 10 from 10 a.m. to 10 p.m. For more information, click here.
+
+### S119. Holiday events cancelled or postponed this weekend in central Alabama
+- Outlet: CBS 42 (via CBS 42)
+- Published: Fri Dec 04, 3:58 PM
+- Link: https://www.alabamas42.com/news/holiday-events-cancelled-or-postponed-this-weekend-in-central-alabama/
+- Summary: BIRMINGHAM, Ala. (WIAT) -- Some holiday events around central Alabama are being cancelled or postponed this weekend due to possible storms. Alabaster Water Tower Lighting -- Cancelled City of Birmingham Christmas Tree Lighting -- Postponed Vestavia Hills Christmas Parade -- Postponed
+
+### S120. Birmingham Police Department investigating homicide in Wylam neighborhood
+- Outlet: CBS 42 (via CBS 42)
+- Published: Fri Dec 04, 2:37 PM
+- Link: https://www.alabamas42.com/news/crime/birmingham-police-department-investigating-homicide-in-wylam-neighborhood/
+- Summary: BIRMINGHAM, Ala. (WIAT) -- The Birmingham Police Department is conducting a homicide investigation Friday afternoon. According to the BPD, the investigation is underway in the 3700 block of 5th Avenue Wylam. Officers were called to the scene at around 1:20 p.m. on a report of a person shot. Police said an adult male victim was [...]
+
+### S121. Mother, stepfather charged with child abuse in Walker County
 - Outlet: CBS 42 (via CBS 42)
 - Published: Fri Dec 04, 11:39 AM
 - Link: https://www.alabamas42.com/news/crime/mother-stepfather-charged-with-child-abuse-in-walker-county/
 - Summary: WALKER COUNTY, Ala. (WIAT) -- A mother and stepfather in Walker County face multiple felony charges after court documents allege they abused two young children. Taz Beatley and Chyna Dodd are each charged with aggravated child abuse, chemical endangerment of a child and aggravated child abuse of a child under 6. According to court documents, [...]
 
-### S114. Wade suspension part of SEC deal to avert LSU’s expulsion after player eligibility dispute
+### S122. Wade suspension part of SEC deal to avert LSU’s expulsion after player eligibility dispute
 - Outlet: CBS 42 (via CBS 42)
 - Published: Fri Dec 04, 9:52 AM
 - Link: https://www.alabamas42.com/college-sports/wade-suspension-part-of-sec-deal-to-avert-lsus-expulsion-after-player-eligibility-dispute/
 - Summary: LSU men’s basketball coach Will Wade will serve a multigame suspension as part of the agreement that settled the acrimonius dispute between the Southeastern Conference and the school over eligibility standards, a person familiar with the terms told The Associated Press on Friday. Wade will be suspended for more than one game and that there [...]
 
-### S115. Parker and Hillcrest set for 5A title game clash
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 9:43 PM
-- Link: https://www.alabamas42.com/sports/local-sports/high-school-sports/parker-and-hillcrest-set-for-5a-title-game-clash/
-- Summary: MOBILE, Ala. (WIAT) — The AHSAA State Football Championships continue Friday with Gordo facing Reeltown in the 2A title game before Parker and Hillcrest-Tuscaloosa meet in the 5A final. Parker, seeking its second state championship in the last three years, hasn't lost since the opening week of the season. The Thundering Herd survived an overtime [...]
-
-### S116. Alabama hemp retailers, customers concerned about upcoming federal restrictions
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 9:34 PM
-- Link: https://www.alabamas42.com/news/alabama-hemp-retailers-customers-concerned-about-upcoming-federal-restrictions/
-- Summary: BIRMINGHAM, Ala. (WIAT) — Hemp retailers across Alabama are preparing for a major change in federal law that could force many products currently sold in stores off the shelves. The change is part of a federal spending law passed by Congress in 2025. It revises the definition of hemp and sets a limit of 0.4 [...]
-
-### S117. Birmingham Fire and Rescue on scene of large fire
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 8:40 PM
-- Link: https://www.alabamas42.com/news/birmingham-fire-and-rescue-on-scene-of-large-fire/
-- Summary: BIRMINGHAM, Ala. (WIAT) -- The Birmingham Fire and Rescue Service is on the scene of a structure fire Thursday evening in the 600 block of 3rd Avenue North. The structure appears to be a Furniture Gallery store. No further details are known at this time. This story will be updated as information becomes available.
-
-### S118. Police make arrest in connection to east Birmingham homicide investigation
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 5:25 PM
-- Link: https://www.alabamas42.com/news/local/police-make-arrest-in-connection-to-east-birmingham-homicide-investigation/
-- Summary: BIRMINGHAM, Ala. (WIAT) -- The Birmingham Police Department arrested a 24-year-old man in connection to a homicide that occurred on Interlaken Avenue. According to the BPD, the incident occurred on Wednesday, Dec. 2, shortly after 5:15 p.m. The victim was identified as 47-year-old Daniel Kremer. The suspect was identified as Josh Leonard Smith Jr., of [...]
-
-### S119. Barricaded suspect prompts road closure in Tuscaloosa
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 10:38 AM
-- Link: https://www.alabamas42.com/news/local/kicker-road-in-tuscaloosa-closed-due-to-barricaded-suspect/
-- Summary: TUSCALOOSA, Ala. (WIAT) -- Tuscaloosa police announced that Kicker Road, just north of Veterans Memorial Parkway, is temporarily closed because of a barricaded suspect. The road is closed to traffic, and motorists are being asked to avoid the area and use alternate routes until further notice. Capt. Jack Kennedy says authorities were executing a search [...]
-
-### S120. Severe Storm Chances Return to Alabama: Two Rounds Possible Friday, Higher Threat Sunday
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 4:53 PM
-- Link: https://www.alabamas42.com/news/local/severe-storm-chances-return-to-alabama-two-rounds-possible-friday-higher-threat-sunday/
-- Summary: Alabama's 42 Weather Live Channel: Tonight, a warm front will move into Alabama from the west, bringing scattered showers and storms. Some could be strong and possibly severe. SPC has issued a Level 1/5 Marginal Risk starting at 7 AM for much of Central Alabama for storms capable of gusty winds and possibly a brief [...]
-
-### S121. Maplesville wins back-to-back 1A State Championships
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 4:37 PM
-- Link: https://www.alabamas42.com/sports/maplesville-wins-back-to-back-1a-state-championships/
-- Summary: MOBILE, Al. (WIAT) - Maplesville defeated Addison 28-7 to win its second straight 1A State Championship. The Red Devils led 14-7 at the start of the fourth quarter but senior Vonn Woods forced a Bulldog fumble. On the ensuing offensive play, Jedaiah Works took a direct snap and punched it in to extend the Maplesville [...]
-
-### S122. SEC and LSU strike deal to avert expulsion threat after player eligibility dispute
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 4:02 PM
-- Link: https://www.alabamas42.com/news/local/sec-and-lsu-strike-deal-to-avert-expulsion-threat-after-player-eligibility-dispute/
-- Summary: The Southeastern Conference and LSU announced an agreement Thursday that will keep the school in good standing with the league it helped co-found and included what the SEC said were “meaningful measures to address the seriousness of the issues.” The move does away with the need for next Monday’s meeting at which the SEC was [...]
-
-### S123. Concerts coming to Birmingham area in December
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 3:38 PM
-- Link: https://www.alabamas42.com/news/concerts-coming-to-birmingham-area-in-december-2/
-- Summary: BIRMINGHAM, Ala. (WIAT) -- As 2026 comes to an end, there are still a few more chances to catch a concert at one of Birmingham's music venues. Here's a list of concerts to look out for in the Birmingham area in December: Legacy Arena BJCC Concert Hall Saturn Iron City Avondale Brewing Workplay Alabama Theatre
-
-### S124. Briarwood caps unbeaten season with AA title
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 3:28 PM
-- Link: https://www.alabamas42.com/sports/local-sports/high-school-sports/briarwood-caps-unbeaten-season-with-aa-title/
-- Summary: MOBILE, Ala. (WIAT) — Briarwood Christian claimed its sixth state championship in school history Wednesday night, defeating UMS-Wright 35-31 in the AA title game. The Lions trailed 31-21 entering the fourth quarter, but two late touchdowns propelled them to a comeback victory. Quarterback Jamison Barnes was the game's MVP, throwing for 129 yards and rushing [...]
-
-### S125. Birmingham City Schools teacher placed on administrative leave following allegations of improper conduct with student
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 2:44 PM
-- Link: https://www.alabamas42.com/news/local/birmingham-city-schools-teacher-placed-on-administrative-leave-following-allegations-of-improper-conduct-with-student/
-- Summary: BIRMINGHAM, Ala. (WIAT) -- A Birmingham City Schools teacher has been placed on administrative leave following allegations of improper conduct involving a student. BCS says the district reported the allegation to appropriate authorities and is cooperating with the investigation. The teacher was identified as Kera Dudley, 25, of Gadsden. “The safety and well-being of our [...]
-
-### S126. Alabama adds 21 players to 2027 recruiting class on first day of early signing period
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 11:46 AM
-- Link: https://www.alabamas42.com/sports/alabama/alabama-adds-21-players-to-2027-recruiting-class-on-first-day-of-early-signing-period/
-- Summary: TUSCALOOSA, Ala. (WIAT) -- Alabama football announced the addition of 21 student-athletes to its 2027 recruiting class Wednesday. Wednesday marked the first day of the early signing period. Alabama coach Kalen DeBoer said this year's class was smaller and lower-ranked because of roster retention and the program's desire to become "an older team." The Crimson [...]
-
-### S127. Auburn football announces 26 signees on National Signing Day
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 11:16 AM
-- Link: https://www.alabamas42.com/sports/auburn/auburn-football-announces-26-signees-on-national-signing-day/
-- Summary: AUBURN, Ala. (WIAT) -- Auburn football announced the addition of 26 new student-athletes during National Signing Day Wednesday. 22 of the newest signees will enroll in January and go through spring practice. Auburn can still add players through the transfer portal, which opens Jan. 4, and the regular signing period, which begins Feb. 3. Here's [...]
-
-### S128. Ella Langley bringing 'The Dandelion Tour' to Birmingham in 2027
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 10:35 AM
-- Link: https://www.alabamas42.com/news/ella-langley-bringing-the-dandelion-tour-to-birmingham-in-2027/
-- Summary: BIRMINGHAM, Ala. (WIAT) -- Ella Langley is bringing her "The Dandelion Tour" to Birmingham in 2027, the BJCC announced Thursday. The country singer and Alabama native will perform at Legacy Arena on May 20 and 21, alongside Muscadine Bloodline and Taylor Hunnicutt. Tickets go on sale Thursday, Dec. 10.
-
-### S129. 1 victim identified in Birmingham double homicide
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 10:16 AM
-- Link: https://www.alabamas42.com/news/1-victim-identified-in-birmingham-double-homicide/
-- Summary: BIRMINGHAM, Ala. (WIAT) -- The Jefferson County Coroner's Office identified one of the victims killed in a double homicide Wednesday. Detric Young, 29, of Birmingham, was identified as one of the victims. The second victim has not been identified. Officers were dispatched to the 4200 block of 12th Court North around noon after reports of [...]
-
-### S130. Birmingham police investigating homicide on Interlaken Avenue
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 8:52 AM
-- Link: https://www.alabamas42.com/news/crime/birmingham-police-investigating-homicide-on-interlaken-avenue/
-- Summary: BIRMINGHAM, Ala. (WIAT) -- Birmingham police are conducting a homicide investigation after a man was shot and killed Wednesday. Officers responded to Interlaken Avenue at Georgia Road around 5:15 p.m. after reports of gunfire in the area. When they arrived, officers found Daniel Kremer, 47, of Birmingham, inside a vehicle suffering from a gunshot wound. [...]
-
-### S131. Parker High School gets community support ahead of state championship game
-- Outlet: CBS 42 (via CBS 42)
-- Published: Thu Dec 03, 8:29 AM
-- Link: https://www.alabamas42.com/news/parker-high-school-gets-community-support-ahead-of-state-championship-game/
-- Summary: BIRMINGHAM, Ala. (WIAT) -- Parker High School is preparing for another shot at a state championship, and the Thundering Herd is getting support from across Birmingham before heading to Mobile. As the team prepares for its third state championship appearance, other Birmingham City Schools are stepping up to help. Parker Head Football Coach Frank Warren [...]
-
-### S132. Supreme Court denies man's request for injunction against Maine's school vaccine requirements
+### S123. Officials to use new DNA technology in Evansdale case starting in January
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 12:08 PM
-- Link: https://www.wvtm13.com/article/supreme-court-maine-school-vaccine-requirement/74614645
-- Summary: The U.S. Supreme Court has rejected a Maine man's request for an injunction to stop the state from enforcing its school vaccine requirements against his son on religious grounds.
+- Published: Sat Dec 05, 11:46 AM
+- Link: https://www.wvtm13.com/article/evansdale-cousins-iowa-cold-case-lyric-cook-morrissey-elizabeth-collins/74620099
+- Summary: New DNA technology brings renewed hope in the Evansdale case, in which two cousins were kidnapped and found dead in 2012.
 
-### S133. NFL and players’ union launch independent investigation into handling of Jalen Hurts’ diagnosis
+### S124. Even without a livestream, military execution of Nidal Hasan for killing 13 people is a media event
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 12:07 PM
-- Link: https://www.wvtm13.com/article/jalen-hurts-diagnosis-independent-review-nfl-eagles/74614649
-- Summary: Independent medical experts will examine the timeline of Jalen Hurts’ blood clot diagnosis and his participation in football activities.
+- Published: Sat Dec 05, 11:38 AM
+- Link: https://www.wvtm13.com/article/no-livestream-execution-of-fort-hood-shooter-media-event/74620112
+- Summary: Even without a livestream, hidden behind military prison walls, the execution of Fort Hood shooter Nidal Hasan is a media event.
 
-### S134. 'Totally unacceptable': Watch Alabama's U.S. Sen. Katie Britt press Nvidia's CEO on national security
+### S125. Severe storms Sunday with tornadoes and damaging winds
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 12:05 PM
-- Link: https://www.wvtm13.com/article/nvidia-ceo-senate-hearing-katie-britt/74602891
-- Summary: Watch Alabama's U.S. Sen. Katie Britt question Nvidia CEO Jensen Huang during a Senate hearing on chip smuggling and national security concerns.
-
-### S135. Judge allows Kennedy Center to close for two years for renovations
-- Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 11:51 AM
-- Link: https://www.wvtm13.com/article/kennedy-center-renovations-judge-allows-closure/74614550
-- Summary: A federal judge has ruled to allow the Kennedy Center for the Performing Arts to close for two years for renovation.
-
-### S136. First Warning Impact Days: Low risk of severe storms Friday, higher threat on Sunday
-- Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 11:45 AM
-- Link: https://www.wvtm13.com/article/alabama-weather-forecast-storms-rain-severe-flooding/74602119
-- Summary: Alabama's weather forecast brings strong winds and heavy storms on Sunday
-
-### S137. Federal judge blocks ICE from deporting $1 million lottery winner
-- Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 11:34 AM
-- Link: https://www.wvtm13.com/article/boston-judge-blocks-ice-deportation-lottery-winner/74614159
-- Summary: A federal judge blocked the deportation of a lottery winner in Boston who was arrested by ICE after he claimed a $1 million prize.
-
-### S138. Off-duty police chief shot and killed in Minneapolis: Reports
-- Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 11:33 AM
-- Link: https://www.wvtm13.com/article/minneapolis-off-duty-police-chief-shot-killed/74614332
-- Summary: An off-duty police chief from a nearby Minnesota city was shot and killed in Minneapolis on Friday morning, according to reports.
-
-### S139. Severe storms Sunday with tornadoes and damaging winds
-- Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 11:26 AM
+- Published: Sat Dec 05, 11:11 AM
 - Link: https://www.wvtm13.com/article/alabama-weather-forecast-severe-storms-tornadoes/74614394
 - Summary: Alabama's forecast: Tracking a disturbed December pattern with rounds of storms ahead.
 
-### S140. Former UAB standout among 3 dismissed from Florida women’s basketball team
+### S126. Democrats see new leverage to restrict Trump’s war in Iran as a possible government shutdown looms
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 11:01 AM
-- Link: https://www.wvtm13.com/article/former-uab-player-florida-dismissal-fight-basketball/74613760
-- Summary: A former UAB standout is among three players dismissed from Florida’s women’s basketball team after an alleged fight. She denies assaulting anyone.
+- Published: Sat Dec 05, 11:04 AM
+- Link: https://www.wvtm13.com/article/democrats-seek-iran-war-restrictions-shutdown-talks/74620006
+- Summary: Democrats are pushing legislation that would cut off funding for offensive military operations against Iran, including the blockade of Iranian ports.
 
-### S141. Woman plans to leave Birmingham neighborhood after shootout kills her daughter’s father
+### S127. First Warning Alert Day Sunday: Alabama faces a risk for severe storms
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 10:26 AM
-- Link: https://www.wvtm13.com/article/birmingham-shootout-infant-father-killed/74605431
-- Summary: A mother describes the terrifying moments before a shooting killed two people and changed her family’s future.
+- Published: Sat Dec 05, 10:59 AM
+- Link: https://www.wvtm13.com/article/alabama-weather-forecast-storms-rain-severe-flooding/74602119
+- Summary: Alabama's weather forecast brings strong winds and possible severe storms on Sunday
 
-### S142. $30 minimum wage will appear on 2028 ballot in Oakland, California
+### S128. Why a cybersecurity scare sent bitcoin and other cryptocurrencies down sharply
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 10:02 AM
-- Link: https://www.wvtm13.com/article/oakland-voters-minimum-wage/74613317
-- Summary: In the next election, voters will decide whether to raise the minimum wage in Oakland, California, to $30 by 2030.
+- Published: Sat Dec 05, 10:56 AM
+- Link: https://www.wvtm13.com/article/bitcoin-crypto-quantum-security-fears/74619738
+- Summary: Bitcoin and other cryptocurrencies fell sharply this week, after U.S. officials warned the math keeping them secure may not hold up forever. Here's what we know.
 
-### S143. School bus involved in crash in East Alabama
+### S129. New guidelines will result in more Americans being diagnosed with iron deficiency
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 10:00 AM
-- Link: https://www.wvtm13.com/article/school-bus-crash-sardis-city-alabama/74601386
-- Summary: The Etowah County Sheriff's Office confirmed a school bus crash in Sardis City Thursday morning.
+- Published: Sat Dec 05, 9:55 AM
+- Link: https://www.wvtm13.com/article/americans-more-likely-diagnosed-with-iron-deficiency/74619882
+- Summary: New medical guidelines are expected to increase the number of Americans diagnosed with iron deficiency, a condition that often goes undiagnosed. Here's a look at iron deficiency and the guideline changes.
 
-### S144. Hanukkah 2026: A guide to events across Central Alabama
+### S130. Swiss officials seek help identifying a heavily mummified alpinist found in a glacier
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 9:54 AM
-- Link: https://www.wvtm13.com/article/hanukkah-events-menorah-lighting-alabama-2026/74612374
-- Summary: With the holiday season underway, there are a number of Hanukkah events across Central Alabama for you and your family to celebrate the Festival of Lights.
+- Published: Sat Dec 05, 9:30 AM
+- Link: https://www.wvtm13.com/article/switzerland-glacier-alpinist-remains-found/74619820
+- Summary: Officials in central Switzerland have issued an unusual appeal for public help to identify a mummified body, found in a glacier, of an alpinist believed to have died about 75 to 100 years ago.
 
-### S145. US soldiers' accounts contradict Army's finding that it made 'every effort' to deter Iranian strike
+### S131. Who is Trump's new press secretary? Trump names Mike Waltz in late night social media post
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 9:48 AM
-- Link: https://www.wvtm13.com/article/iran-war-port-shuaiba-soldiers-say-army-fell-short/74612191
-- Summary: Here are takeaways from the sworn statements of surviving soldiers whose identities were redacted in the Army's report:
+- Published: Sat Dec 05, 9:16 AM
+- Link: https://www.wvtm13.com/article/who-is-trump-press-secretary-mike-waltz/74619312
+- Summary: President Donald Trump tapped UN Ambassador Mike Waltz as his next press secretary, despite Signal chat scandal during his previous role as national security advisor.
 
-### S146. Firefighter disappears overboard on cruise during family Thanksgiving trip
+### S132. Man United forced to delay Premier League game after training-ground protest by fans
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 9:36 AM
-- Link: https://www.wvtm13.com/article/savannah-firefighter-dies-fall-cruise-ship-fell-leo-conlon/74612522
-- Summary: The family of a Savannah firefighter is preparing to meet with Royal Caribbean after he went overboard during a Thanksgiving cruise.
+- Published: Sat Dec 05, 9:07 AM
+- Link: https://www.wvtm13.com/article/manchester-united-delay-premier-league-game-protest-fans/74619789
+- Summary: Man United coach Mauricio Pochettino, the former USMNT coach, came out to speak to the protesters, with police and security personnel getting involved, according to reporters.
 
-### S147. Flock Safety cuts 28% of workforce, vows new safeguards amid 'most challenging year'
+### S133. An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 8:50 AM
-- Link: https://www.wvtm13.com/article/flock-safety-lays-off-391-workers/74612546
-- Summary: Flock Safety is cutting nearly 400 jobs, and the company also said it plans to introduce new safeguards against misuse of its license plate reader technology.
+- Published: Sat Dec 05, 8:10 AM
+- Link: https://www.wvtm13.com/article/army-firing-squad-nidal-hasan-fort-hood-shooter/74619666
+- Summary: The U.S. Army was set to execute former Maj. Nidal Hasan by firing squad Saturday at Fort Hood, the same military base where he killed 13 people in an attack on fellow soldiers in 2009.
 
-### S148. Motor vehicle deaths are down nationally, but some states rose
+### S134. READ: Transcript of Nvidia CEO Jensen Huang's closed-door interview with congressional lawmakers
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 8:30 AM
-- Link: https://www.wvtm13.com/article/motor-vehicle-deaths-decline-17-states-report-more/74592810
-- Summary: Motor vehicle deaths are still falling nationwide, but 17 states and DC saw increases in the first nine months of the year.
+- Published: Sat Dec 05, 7:46 AM
+- Link: https://www.wvtm13.com/article/transcript-nvidia-jensen-huangs-closed-door-interview-congress/74619603
+- Summary: Embattled Nvidia CEO Jensen Huang spoke behind closed doors with Republican and Democratic House committee leaders in a marathon meeting Tuesday.
 
-### S149. Video shows carriage horse collapsing in New York City street
+### S135. Cause of F-16 jet crash in Mideast under investigation, CENTCOM says
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 7:53 AM
-- Link: https://www.wvtm13.com/article/carriage-horse-collapses-new-york-city/74611958
-- Summary: Video shows a carriage horse collapse in Midtown, New York, on its way to work. The horse was able to get back up.
+- Published: Sat Dec 05, 7:30 AM
+- Link: https://www.wvtm13.com/article/cause-of-f-16-crash-mideast-under-investigation/74619423
+- Summary: U.S. Central Command said the rescued American pilot is in "good condition," but the cause of the crash wasn't immediately clear.
 
-### S150. Library book returned that's 43 years overdue: 'I apologize for the agony'
+### S136. A look back at the SEC Championship's beginnings ahead of the final chapter
 - Outlet: WVTM 13 (via WVTM 13)
-- Published: Fri Dec 04, 7:51 AM
-- Link: https://www.wvtm13.com/article/library-1983-book-returned/74612090
-- Summary: Decades after a novel was checked out of a Massachusetts library, it was slipped into a return slot last week along with an over-the-top letter of confession.
+- Published: Fri Dec 04, 11:04 PM
+- Link: https://www.wvtm13.com/article/sec-championship-final-chapter-special-alabama-football/74606037
+- Summary: For more than three decades, the SEC Championship Game has delivered unforgettable moments.
 
-### S151. What does it take to grow a small business in Birmingham? Start with these 4 tips
+### S137. Trump picks UN Ambassador Mike Waltz as press secretary
+- Outlet: WVTM 13 (via WVTM 13)
+- Published: Fri Dec 04, 10:35 PM
+- Link: https://www.wvtm13.com/article/trump-mike-waltz-press-secretary/74618448
+- Summary: Trump made the announcement on social media Friday night, saying, “Mike is Highly Respected by all, and has done a FANTASTIC job in every capacity.”
+
+### S138. Police body cam: Detective crashes car, refuses field sobriety test
+- Outlet: WVTM 13 (via WVTM 13)
+- Published: Fri Dec 04, 10:25 PM
+- Link: https://www.wvtm13.com/article/police-body-cam-detective-crashes-car-refuses-field-sobriety-test/74618361
+- Summary: The detective is a key witness in a domestic violence case.
+
+### S139. Jacksonville State rallies to beat No. 22 Liberty 20-17 in Conference USA title game
+- Outlet: WVTM 13 (via WVTM 13)
+- Published: Fri Dec 04, 10:25 PM
+- Link: https://www.wvtm13.com/article/jacksonville-state-liberty-cusa-title/74618365
+- Summary: Garrison Rippa made a 37-yard field goal as time expired to give Jacksonville State a 20-17 victory over No. 22 Liberty in the Conference USA championship game Friday night, dashing the Flames’ playoff hopes.
+
+### S140. Deputy arrested one day after being sworn in
+- Outlet: WVTM 13 (via WVTM 13)
+- Published: Fri Dec 04, 9:38 PM
+- Link: https://www.wvtm13.com/article/deputy-arrested-oklahoma-city-first-day-of-work/74618265
+- Summary: A newly sworn-in deputy was taken into custody after documents said he was allegedly driving a patrol unit while intoxicated
+
+### S141. Homicide investigation underway in Birmingham neighborhood
+- Outlet: WVTM 13 (via WVTM 13)
+- Published: Fri Dec 04, 9:37 PM
+- Link: https://www.wvtm13.com/article/birmingham-wylam-homicide-investigation/74616305
+- Summary: The Birmingham Police Department is investigating a homicide in the Wylam neighborhood.
+
+### S142. Top 5 things to do in Birmingham before Christmas
+- Outlet: WVTM 13 (via WVTM 13)
+- Published: Fri Dec 04, 9:29 PM
+- Link: https://www.wvtm13.com/article/top-5-holiday-experiences-birmingham-alabama/74614161
+- Summary: Looking for holiday fun near Birmingham? Start with these 5 spots
+
+### S143. Storms push Birmingham, Vestavia Christmas events to Dec. 13
+- Outlet: Bham Now (via Bham Now)
+- Published: Fri Dec 04, 12:37 PM
+- Link: https://bhamnow.com/2026/12/04/storms-push-birmingham-vestavia-christmas-events-to-dec-13/#utm_source=rss&utm_medium=rss&utm_campaign=storms-push-birmingham-vestavia-christmas-events-to-dec-13
+- Summary: CHRISTMAS PLANS JUST SHIFTED: Storms threatening Sunday, Dec. 6 pushed Birmingham's tree lighting and Vestavia Hills' Parade in the Park to Dec. 13. Mountain Brook's parade is still up in the air.
+
+### S144. What does it take to grow a small business in Birmingham? Start with these 4 tips
 - Outlet: Bham Now (via Bham Now)
 - Published: Fri Dec 04, 10:01 AM
 - Link: https://bhamnow.com/2026/12/04/what-does-it-take-to-grow-a-small-business-in-birmingham-start-with-these-4-tips/#utm_source=rss&utm_medium=rss&utm_campaign=what-does-it-take-to-grow-a-small-business-in-birmingham-start-with-these-4-tips
 - Summary: 📈 STARTING A BIZ IN BHAM: If you're just getting started or looking to grow your small business, several factors can shape what comes next—here's what one local biz owner recommends👇 NowPartner
 
-### S152. $3M awarded to 2 Birmingham nonprofits by Bezos Day One Fund
+### S145. Mountain Brook boutique Willow 31 closing Dec. 19
+- Outlet: Bham Now (via Bham Now)
+- Published: Fri Dec 04, 9:43 AM
+- Link: https://bhamnow.com/2026/12/04/mountain-brook-boutique-willow-31-closing-dec-19/#utm_source=rss&utm_medium=rss&utm_campaign=mountain-brook-boutique-willow-31-closing-dec-19
+- Summary: 🛍️ HALF OFF BEFORE GOODBYE: Willow 31's Mountain Brook boutique is closing for good after Saturday, Dec. 19, and every dress, shoe and piece of jewelry is 50% off until then. Who's going?
+
+### S146. $3M awarded to 2 Birmingham nonprofits by Bezos Day One Fund
 - Outlet: Bham Now (via Bham Now)
 - Published: Fri Dec 04, 8:47 AM
 - Link: https://bhamnow.com/2026/12/04/bezos-day-one-fund-awards-3m-to-2-birmingham-nonprofits/#utm_source=rss&utm_medium=rss&utm_campaign=bezos-day-one-fund-awards-3m-to-2-birmingham-nonprofits
 - Summary: 💸 $3M FOR BIRMINGHAM FAMILIES: Pathways just got the biggest gift in its history, and One Roof is staffing 10 new family shelter rooms, both thanks to the Bezos Day One Fund.
 
-### S153. How you can support inclusive early learning for Birmingham children
+### S147. 12 Birmingham-area homes on the market now
 - Outlet: Bham Now (via Bham Now)
-- Published: Thu Dec 03, 1:28 PM
-- Link: https://bhamnow.com/2026/12/03/how-you-can-support-inclusive-early-learning-for-birmingham-children/#utm_source=rss&utm_medium=rss&utm_campaign=how-you-can-support-inclusive-early-learning-for-birmingham-children
-- Summary: 👯 TWIN SISTERS, ONE CLASSROOM: After a daycare couldn't meet her needs, Mary Alyce hit major milestones with her twin sister Lola at this inclusive Bham preschool.👇 NowPartner
+- Published: Fri Dec 04, 8:21 AM
+- Link: https://bhamnow.com/2026/12/04/12-birmingham-area-homes-on-the-market-now/#utm_source=rss&utm_medium=rss&utm_campaign=12-birmingham-area-homes-on-the-market-now
+- Summary: 🏡 ON THE MARKET: See exciting new + coming soon homes around Birmingham. NowPartner 👇
 
-### S154. Little Donkey rebrands as Consuelo, now open in Homewood
-- Outlet: Bham Now (via Bham Now)
-- Published: Thu Dec 03, 12:42 PM
-- Link: https://bhamnow.com/2026/12/03/little-donkey-rebrands-as-consuelo-now-open-in-homewood/#utm_source=rss&utm_medium=rss&utm_campaign=little-donkey-rebrands-as-consuelo-now-open-in-homewood
-- Summary: After 14 years in Homewood, beloved Southern-influenced Mexican restaurant Little Donkey is beginning an exciting new chapter. On Thursday, December 3, 2026 the restaurant officially rebranded as Consuelo, a new Continue Reading ...
-
-### S155. Birmingham-Area Christmas Parades moved for rain: New dates
-- Outlet: Bham Now (via Bham Now)
-- Published: Thu Dec 03, 12:11 PM
-- Link: https://bhamnow.com/2026/12/03/birmingham-area-christmas-parades-moved-for-rain-new-dates/#utm_source=rss&utm_medium=rss&utm_campaign=birmingham-area-christmas-parades-moved-for-rain-new-dates
-- Summary: 🌧️ CHRISTMAS PARADES ON THE MOVE: Rain is crashing Friday's plans. See who has rescheduled their parade. Still waiting for news on Sunday parades too.
-
-### S156. Trussville Promenade shopping center sells for $47.4 million
-- Outlet: Bham Now (via Bham Now)
-- Published: Thu Dec 03, 12:09 PM
-- Link: https://bhamnow.com/2026/12/03/trussville-promenade-shopping-center-sells-for-47-4-million/#utm_source=rss&utm_medium=rss&utm_campaign=trussville-promenade-shopping-center-sells-for-47-4-million
-- Summary: 🛒 TRUSSVILLE PROMENADE HAS A NEW OWNER: A major shopping center in Trussville has a new owner following a $47.4 million real estate deal.
-
-### S157. Repeat After Me brings affordable dress rentals to Crestline Village
-- Outlet: Bham Now (via Bham Now)
-- Published: Thu Dec 03, 9:37 AM
-- Link: https://bhamnow.com/2026/12/03/repeat-after-me-brings-affordable-dress-rentals-to-crestline-village/#utm_source=rss&utm_medium=rss&utm_campaign=repeat-after-me-brings-affordable-dress-rentals-to-crestline-village
-- Summary: 💸 YOUR CLOSET COULD PAY YOU: That dress you wore once? A rental spot in Mountain Brook's Crestline Village will list it, clean it and send you 75% of what it earns (after processing fees), and you still own it.
-
-### S158. Birmingham’s free Japanese garden: discover samurai waterfalls, bamboo + zen
-- Outlet: Bham Now (via Bham Now)
-- Published: Thu Dec 03, 8:48 AM
-- Link: https://bhamnow.com/2026/12/03/birminghams-free-japanese-garden/#utm_source=rss&utm_medium=rss&utm_campaign=birminghams-free-japanese-garden
-- Summary: ⛩️ 7 WATERFALLS, 7 VIRTUES: Each cascade in the Japanese Garden at the free Birmingham Botanical Gardens honors a samurai virtue, from honor to courage, and it's a peaceful stroll in any season. 👇 NowPartner
-
-### S159. JeffCo funds Innovation Depot, brownfield cleanup at U.S. Pipe
-- Outlet: Birmingham Watch (via Birmingham Watch)
-- Published: Thu Dec 03, 5:16 PM
-- Link: https://birminghamwatch.org/2026/12/03/jeffco-funds-innovation-depot-brownfield-cleanup-at-u-s-pipe/
-- Summary: County commissioners approved $400K for the tech incubator and startup hub. The post JeffCo funds Innovation Depot, brownfield cleanup at U.S. Pipe appeared first on BirminghamWatch .
-
-### S160. Fill Up on Good Art and Good Food This Weekend at the Birmingham Museum of Art
+### S148. Parker High School Topples Hillcrest-Tuscaloosa to Win Second State Title
 - Outlet: Birmingham Times (via Birmingham Times)
-- Published: Thu Dec 03, 11:12 PM
-- Link: https://www.birminghamtimes.com/2026/12/fill-up-on-good-art-and-good-food-this-weekend-at-the-birmingham-museum-of-art/
-- Summary: By Chanda Temple &#124; City of Birmingham The Birmingham Museum of Art is encouraging people to take time to visit them before the end of 2026. They have a lot in store, including Cafe BMA By Kathy G, which will host a Sunday jazz brunch on Dec. 6 from 11 a.m. to 2:30 p.m. The [&#8230;]
+- Published: Fri Dec 04, 11:39 PM
+- Link: https://www.birminghamtimes.com/2026/12/parker-high-school-topples-hillcrest-tuscaloosa-to-win-second-state-title/
+- Summary: Birmingham City Schools In its quest for the second football state championship in school history, the Parker Thundering Herd led Hillcrest-Tuscaloosa 14-7 Friday night in the fourth quarter of the AHSAA 5A Football Championship Game. And that&#8217;s all it took. Parker survived a scoreless second half to bring the Blue Map back to Birmingham. Parker [&#8230;]
 
-### S161. Crystal T. Ash: Mentor is Helping Light a Path for First-Generation Young Professionals
+### S149. December 3, 2026
 - Outlet: Birmingham Times (via Birmingham Times)
-- Published: Thu Dec 03, 4:50 PM
-- Link: https://www.birminghamtimes.com/2026/12/crystal-t-ash-mentor-is-helping-light-a-path-for-first-generation-young-professionals/
-- Summary: By Javacia Harris Bowser &#124; The Birmingham Times For years, Crystal T. Ash considered mentorship a hobby. Eventually, she turned it into her career. Now, she knows it is her calling. “I have a heart for mentoring young people,” she said. “And I&#8217;ve been mentoring in the City of Birmingham now for probably over 15 [&#8230;]
-
-### S162. Opinion: The Story of Chanukah Teaches That Darkness is Only Defeated by Light
-- Outlet: Birmingham Times (via Birmingham Times)
-- Published: Thu Dec 03, 1:07 PM
-- Link: https://www.birminghamtimes.com/2026/12/opinion-the-story-of-chanukah-teaches-that-darkness-is-only-defeated-by-light/
-- Summary: By Rabbi Levi Weinbaum &#124; Special to The Times A year ago, on the first night of Chanukah, Jews gathered on Bondi Beach in Sydney to light a candle. They came with their children, to sing, to eat, to be together. Gunmen opened fire on them. Fifteen people were killed, including a 10-year-old girl and [&#8230;]
+- Published: Fri Dec 04, 1:13 PM
+- Link: https://www.birminghamtimes.com/2026/12/december-3-2026/
+- Summary: &#160; ______________________________ EMPLOYMENT ______________________________ Application System Analyst/Programmer III Blue Cross and Blue Shield of Alabama seeks Application Systems Analyst/Programmer III in Birmingham, AL. Min req of Masters deg or frgn deg equiv in Comp Sci, Data Sci, or clsly rltd fld + 5 yrs exp in job offered. Telecommuting is an option. To apply, email [&#8230;]
 
 ## Upcoming events and public meetings (city calendars and agendas — dates may be the event date or the posting date; open the link to confirm)
 
-### S163. Shelby County Planning Commission Meeting Agenda for December 21, 2026
+### S150. Hoover Investment Committee
+- Outlet: Hoover public meetings (via Hoover public meetings)
+- Published: Fri Dec 04, 12:58 PM
+- Link: https://www.hooveralabama.gov/Calendar.aspx?EID=11594
+- Summary: Event date: December 17, 2026 Event Time: 03:00 PM - 11:59 PM Location: 100 Municipal Lane Hoover, AL 35216
+
+### S151. Shelby County Planning Commission Meeting Agenda for December 21, 2026
 - Outlet: Shelby County agendas (via Shelby County agendas)
 - Published: Thu Dec 03, 3:57 PM
 - Link: https://www.shelbyal.com/AgendaCenter/PreviousVersions/747
@@ -989,29 +917,29 @@ Collected 12:12 PM CT · 162 news stories from the last 28 hours, plus 1 upcomin
 
 ## Feed health
 - ✅ Hoover Sun: 3 kept
-- ✅ 280 Living: 2 kept
-- ✅ Shelby County Reporter: 11 kept
-- ✅ Village Living: 3 kept
+- ✅ 280 Living: 0 kept
+- ✅ Shelby County Reporter: 14 kept
+- ✅ Village Living: 0 kept
 - ✅ Vestavia Voice: 2 kept
-- ✅ The Homewood Star: 4 kept
+- ✅ The Homewood Star: 2 kept
 - ✅ City of Homewood: 0 kept
 - ✅ City of Vestavia Hills: 0 kept
-- ✅ Hoover public meetings: 0 kept
+- ✅ Hoover public meetings: 1 kept
 - ✅ Hoover city calendar: 0 kept
 - ✅ Pelham city meetings: 0 kept
 - ✅ Chelsea council agendas: 0 kept
 - ✅ Shelby County agendas: 1 kept
 - ✅ Google News: Hoover: 8 kept
-- ✅ Google News: Shelby County: 8 kept
+- ✅ Google News: Shelby County: 5 kept
 - ✅ Google News: Pelham/Alabaster/Helena: 8 kept
 - ✅ Google News: Oak Mountain/280: 7 kept
 - ✅ Google News: Vestavia/Mountain Brook: 8 kept
-- ✅ Google News: local schools: 3 kept
+- ✅ Google News: local schools: 0 kept
 - ✅ WBRC Fox 6: 20 kept
 - ✅ AL.com: 25 kept
-- ✅ CBS 42: 19 kept
-- ✅ WVTM 13: 19 kept
-- ✅ Bham Now: 8 kept
-- ✅ Birmingham Watch: 1 kept
-- ✅ Birmingham Times: 3 kept
+- ✅ CBS 42: 20 kept
+- ✅ WVTM 13: 20 kept
+- ✅ Bham Now: 5 kept
+- ✅ Birmingham Watch: 0 kept
+- ✅ Birmingham Times: 2 kept
 - ✅ BirminghamMommy: 0 kept
